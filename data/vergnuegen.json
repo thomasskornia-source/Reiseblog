@@ -1569,123 +1569,183 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-271481f0e8",
+  "id": "tv-56bdd51f35",
   "rubrik": "tv",
-  "titel": "24 Türchen zu dir",
-  "ort": "Das Erste",
+  "titel": "Leonardo da Vinci",
+  "ort": "ARTE",
   "adresse": "",
-  "datum": "2026-11-27",
+  "datum": "2026-11-28",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "21:40",
   "preis": "",
   "dauer": "",
-  "kurz": "Eine rund 90-minütige Filmkomödie zur Hauptsendezeit im Ersten. Programm kann sich ändern.",
+  "kurz": "US-amerikanische Kulturdokumentation aus dem Jahr 2024. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Doku"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-11-27",
-  "thema": "Das Erste"
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-11-28",
+  "thema": "ARTE"
  },
  {
-  "id": "tv-3ed5dd88aa",
+  "id": "tv-a47298d5fa",
   "rubrik": "tv",
-  "titel": "Jenseits der Spree",
-  "ort": "ZDF",
+  "titel": "O Palmenbaum",
+  "ort": "BR",
   "adresse": "",
-  "datum": "2026-11-27",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Einstündige Kriminalserie am Freitagabend im ZDF. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-11-27",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-55f55df3fc",
-  "rubrik": "tv",
-  "titel": "Kurier Romy Gala 2026 - Der Österreichische Film- und Fernsehpreis",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-11-27",
+  "datum": "2026-11-28",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Verleihungsgala des österreichischen Film- und Fernsehpreises aus Österreich und Deutschland. Programm kann sich ändern.",
+  "kurz": "Komödie aus Österreich und Deutschland aus dem Jahr 2000. Programm kann sich ändern.",
   "tags": [
-   "Show"
+   "Film"
   ],
   "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-11-27",
-  "thema": "3sat"
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-11-28",
+  "thema": "BR"
  },
  {
-  "id": "tv-21d71c2f88",
+  "id": "tv-65bdec10a2",
   "rubrik": "tv",
-  "titel": "SOKO Leipzig",
-  "ort": "ZDF",
+  "titel": "Das Adventsfest der 100.000 Lichter",
+  "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-11-27",
-  "datum_bis": "",
-  "zeit": "21:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimiserie im Anschluss an Jenseits der Spree. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-11-27",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-573b8c2083",
-  "rubrik": "tv",
-  "titel": "Zora schmeckt's!",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-11-27",
-  "datum_bis": "",
-  "zeit": "21:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kulinarische Sendung mit Zora zu Besuch in Goslar. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-11-27",
-  "thema": "NDR"
- },
- {
-  "id": "tv-f87c56cc98",
-  "rubrik": "tv",
-  "titel": "die nordstory - Ein Herz für Holz",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-11-27",
+  "datum": "2026-11-28",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentation über das vorausschauende Pflanzen von Bäumen der Zukunft. Programm kann sich ändern.",
+  "kurz": "Florian Silbereisen präsentiert live aus Suhl die festliche Show zur Eröffnung der Weihnachtsmärkte. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-11-28",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-775dc90821",
+  "rubrik": "tv",
+  "titel": "UDO Rebell. Rockstar. Ikone.",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über Udo Lindenberg mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
   "quelle": "ndr.de",
   "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-11-27",
+  "stand": "2026-11-28",
   "thema": "NDR"
+ },
+ {
+  "id": "tv-3568dd2c1d",
+  "rubrik": "tv",
+  "titel": "Rio Reiser - Rebell, Poet, König",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarisches Künstlerporträt über den Sänger Rio Reiser von Natascha Geier. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-11-28",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-0c0458764a",
+  "rubrik": "tv",
+  "titel": "Der Bozen-Krimi",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "21:50",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Krimiserie aus dem Jahr 2022. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-11-28",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-bb9e4eccff",
+  "rubrik": "tv",
+  "titel": "Best of Ingrid Kühne",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kabarettprogramm aus Deutschland aus dem Jahr 2026 mit einer Dauer von 60 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-11-28",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-c9a65f72e2",
+  "rubrik": "tv",
+  "titel": "Thüringenkrimi - Heilung",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller mit einer Laufzeit von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-11-28",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-f261fafa47",
+  "rubrik": "tv",
+  "titel": "Der Staatsanwalt - Glücksbringer",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "22:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Nach dem gewaltsamen Tod eines Vermögensverwalters im Park ermittelt Reuther im Umfeld einer Beteiligungsgesellschaft. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-11-28",
+  "thema": "ZDF"
  }
 ]
