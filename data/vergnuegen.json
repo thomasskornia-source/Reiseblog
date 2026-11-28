@@ -797,6 +797,52 @@
   "stand": "2026-11-27"
  },
  {
+  "id": "events-1dcfccb27d",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Der Brandner Kaspar und das ewig' Leben",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "18:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der bayerische Theaterklassiker von Franz von Kobell und Kurt Wilhelm in der Inszenierung von Christian Stückl auf Bühne 1.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-65146f9f4e",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Philophobia",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Uraufführung von Heiki Riipinen und Ensemble mit dem Untertitel 'Intergalaktisches Cruisen im dunklen Wald' auf Bühne 2.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
   "id": "events-f9ab8ee524",
   "lat": 48.13819,
   "lon": 11.5824,
@@ -841,6 +887,29 @@
   "quelle": "Münchner Kammerspiele",
   "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-11-27"
+ },
+ {
+  "id": "events-7d66152561",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Münchner Poetry Slam-Stadtmeisterschaft 2026",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-11-29",
+  "datum_bis": "",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Wortakrobatik und Dichterwettstreit um den Münchner Meistertitel auf Bühne 1 des Volkstheaters.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
  },
  {
   "id": "events-6d93bca283",
@@ -913,6 +982,97 @@
   "stand": "2026-10-31"
  },
  {
+  "id": "events-76175d4632",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Mona Ameziane & Christine Westermann Lesung",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-11-30",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Lesung und Gespräch über das Leben und seine Geheimnisse unter dem Titel 'Wann wusstest du, dass es gut wird?'.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-620e8f2e16",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Volkstour Führung",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-11-30",
+  "datum_bis": "",
+  "zeit": "16:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein geführter Rundgang mit spannenden Einblicken hinter die Kulissen des neuen Münchner Volkstheaters.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-5af0461c4e",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Catarina oder Von der Schönheit, Faschisten zu töten",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-01",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Schauspiel von Tiago Rodrigues unter der Regie von Christian Stückl auf der großen Bühne des Volkstheaters.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-943fdd2450",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Appropriate (Was sich gehört)",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-02",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Familiendrama von Branden Jacobs-Jenkins über verdrängte Geheimnisse, inszeniert von Christian Stückl.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
   "id": "events-4009cbecb3",
   "lat": 48.13819,
   "lon": 11.5824,
@@ -957,6 +1117,77 @@
   "quelle": "Münchner Kammerspiele",
   "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-11-27"
+ },
+ {
+  "id": "events-f4f730870c",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Alien Disko #7",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-04",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Das Musikfestival 'Alien Disko' geht im Volkstheater in seine siebte Runde mit vielseitigen Konzerten.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-83989e8565",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Dominik Eulberg Konzert",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-06",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Musiker und Naturschützer Dominik Eulberg gastiert mit seiner Tour 'PRACHTLIEBE & WUNDERFAKTEN 2026' auf Bühne 1.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
+ },
+ {
+  "id": "events-1d8bc13a59",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Ein Volksfeind",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Das gesellschaftskritische Drama von Henrik Ibsen über Wahrheit und Macht, inszeniert von Regisseurin Sapir Heller.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-11-28"
  },
  {
   "id": "food-bdfa06e2a6",
@@ -1569,6 +1800,86 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "tv-bb9e4eccff",
+  "rubrik": "tv",
+  "titel": "Best of Ingrid Kühne",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kabarettprogramm aus Deutschland aus dem Jahr 2026 mit einer Dauer von 60 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-11-28",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-65bdec10a2",
+  "rubrik": "tv",
+  "titel": "Das Adventsfest der 100.000 Lichter",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Florian Silbereisen präsentiert live aus Suhl die festliche Show zur Eröffnung der Weihnachtsmärkte. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-11-28",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-0c0458764a",
+  "rubrik": "tv",
+  "titel": "Der Bozen-Krimi",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "21:50",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Krimiserie aus dem Jahr 2022. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-11-28",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-f261fafa47",
+  "rubrik": "tv",
+  "titel": "Der Staatsanwalt - Glücksbringer",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-11-28",
+  "datum_bis": "",
+  "zeit": "22:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Nach dem gewaltsamen Tod eines Vermögensverwalters im Park ermittelt Reuther im Umfeld einer Beteiligungsgesellschaft. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-11-28",
+  "thema": "ZDF"
+ },
+ {
   "id": "tv-56bdd51f35",
   "rubrik": "tv",
   "titel": "Leonardo da Vinci",
@@ -1609,46 +1920,6 @@
   "thema": "BR"
  },
  {
-  "id": "tv-65bdec10a2",
-  "rubrik": "tv",
-  "titel": "Das Adventsfest der 100.000 Lichter",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Florian Silbereisen präsentiert live aus Suhl die festliche Show zur Eröffnung der Weihnachtsmärkte. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-11-28",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-775dc90821",
-  "rubrik": "tv",
-  "titel": "UDO Rebell. Rockstar. Ikone.",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Udo Lindenberg mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "NDR"
- },
- {
   "id": "tv-3568dd2c1d",
   "rubrik": "tv",
   "titel": "Rio Reiser - Rebell, Poet, König",
@@ -1667,46 +1938,6 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-11-28",
   "thema": "NDR"
- },
- {
-  "id": "tv-0c0458764a",
-  "rubrik": "tv",
-  "titel": "Der Bozen-Krimi",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:50",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Krimiserie aus dem Jahr 2022. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-11-28",
-  "thema": "SWR"
- },
- {
-  "id": "tv-bb9e4eccff",
-  "rubrik": "tv",
-  "titel": "Best of Ingrid Kühne",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kabarettprogramm aus Deutschland aus dem Jahr 2026 mit einer Dauer von 60 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "WDR"
  },
  {
   "id": "tv-c9a65f72e2",
@@ -1729,23 +1960,23 @@
   "thema": "ZDF"
  },
  {
-  "id": "tv-f261fafa47",
+  "id": "tv-775dc90821",
   "rubrik": "tv",
-  "titel": "Der Staatsanwalt - Glücksbringer",
-  "ort": "ZDF",
+  "titel": "UDO Rebell. Rockstar. Ikone.",
+  "ort": "NDR",
   "adresse": "",
   "datum": "2026-11-28",
   "datum_bis": "",
-  "zeit": "22:00",
+  "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Nach dem gewaltsamen Tod eines Vermögensverwalters im Park ermittelt Reuther im Umfeld einer Beteiligungsgesellschaft. Programm kann sich ändern.",
+  "kurz": "Dokumentation über Udo Lindenberg mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
-   "Serie"
+   "Doku"
   ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-11-28",
-  "thema": "ZDF"
+  "thema": "NDR"
  }
 ]
