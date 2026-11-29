@@ -88,10 +88,10 @@
 
 /* Trendbruch-Warnung (Thomas, 05.10.2026): schmaler Hinweis unter der Kopfleiste, wenn der S&P 500 unter die 21-Tage-Linie fällt.
    Stufe 1 gelb: nur die 21er; Stufe 2 orange: ein weiteres Zeichen; Stufe 3 rot: zwei oder mehr. Weitere Zeichen: 8er unter 21er,
-   Wochen-MACD unter der Signallinie, Kurs unter dem 8-Wochen-EMA, Kurs unter der 50er. Nur auf Startseite und WCJ. Keine Anlageberatung. */
+   Wochen-MACD unter der Signallinie, Kurs unter dem 8-Wochen-EMA, Kurs unter der 50er. Nur auf WCJ. Keine Anlageberatung. */
 (function () {
   var p = location.pathname.split('/').pop() || 'index.html';
-  if (p !== 'index.html' && p !== 'aktien.html' && p !== '') return;
+  if (p !== 'aktien.html') return; // Startseite ohne Banner (Thomas, 29.11.2026: Stillhalter-Cockpit reicht)
   var test = (location.search.match(/warntest=([123])/) || [])[1];
   function zeigen(stufe, zeichen, stand) {
     var bar = document.getElementById('topbar'); if (!bar || document.getElementById('trendwarnung')) return;
