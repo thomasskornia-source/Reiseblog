@@ -1,6 +1,87 @@
 {
  "beitraege": [
   {
+   "id": "JFhO5pguIwA",
+   "titel": "Nasdaq −5% an einem Tag: Marktanalyse und wo ich jetzt Chancen sehe",
+   "datum": "2026-11-22",
+   "zeit": "2026-11-22T11:00:00+00:00",
+   "thema": "Einordnung des starken Kursrückgangs im Technologiesektor, der extrem gestiegenen Volatilität und das Vorgehen beim Verkauf von Puts.",
+   "marktlage": "Der Gesamtmarkt und insbesondere KI- und Halbleitertitel verzeichnen starke Korrekturen bei sprunghaft gestiegener Volatilität. Nichtzyklische Werte zeigen sich hingegen stabil, und die erhöhten Prämien bieten historisch attraktive Einstiegskurse bei kontrolliertem Risiko.",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Positionsgröße und Risikomanagement strikt begrenzen, um weitere Wash-Out-Tage oder stärkere Kursrückgänge aushalten zu können.",
+     "zahl": "-20 %",
+     "begruendung": "In Panikphasen kann die Volatilität weiter explodieren und Kurse noch deutlich tiefer drücken.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Bei Buchverlusten auf verkaufte Optionen nicht panisch vorzeitig rollen, sondern Ruhe bewahren und erst bei extremen Verlusten handeln.",
+     "zahl": "-100 % bis -180 %",
+     "begruendung": "Panisches Rollen in die Marktspitze hinein verschlechtert oft die Position und realisiert unnötig hohe Verluste.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Investitionen auf mehrere verschiedene Einzeltitel und unkorrelierte Sektoren wie nichtzyklische Konsumgüter verteilen, statt alles in eine Branche zu investieren.",
+     "zahl": "5-6 Werte",
+     "begruendung": "Breite Diversifikation federt branchenspezifische Schocks wie im Tech-Sektor ab.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Marktphasen mit Panik und hohen Volatilitätsspitzen gezielt für den Verkauf von Put-Optionen nutzen.",
+     "zahl": "",
+     "begruendung": "Die implizite Volatilität ist überproportional hoch, wodurch Stillhalter besonders attraktive Prämien vereinnahmen.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Misst die erwartete Schwankungsbreite des US-Gesamtmarkts.",
+     "lage": "Spitze bei 40, nachbörslich Rückgang auf 35-36"
+    },
+    {
+     "name": "VXN",
+     "art": "Index",
+     "wozu": "Misst die implizite Volatilität des Nasdaq 100.",
+     "lage": "Extrem hoch bei über 45"
+    },
+    {
+     "name": "VVIX",
+     "art": "Index",
+     "wozu": "Misst die Volatilität der Volatilität (VIX).",
+     "lage": "Hoch bei ca. 138-145"
+    },
+    {
+     "name": "VXGOG",
+     "art": "Index",
+     "wozu": "Misst die implizite Volatilität von Alphabet/Google als Einzelaktien-Volatilitätsmaßstab.",
+     "lage": "Deutlich erhöht bei über 50"
+    }
+   ],
+   "quellen": [
+    {
+     "name": "IG",
+     "wozu": "Beobachtung von Wochenend-Indizes wie dem Weekend US Tech 100 vor Börsenöffnung."
+    },
+    {
+     "name": "X (Twitter)",
+     "wozu": "Verfolgung von offiziellen Unternehmensmitteilungen und Ad-hoc-Meldungen (z. B. Oracle)."
+    }
+   ],
+   "zitate": [
+    "Positionsgröße, Money Management ist das A und O.",
+    "Ich rolle da nicht in Panik hinein."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 85970
+  },
+  {
    "id": "zOh0_vN-g_U",
    "titel": "SPY Call Calendar: 3 Rules for Selling Time",
    "datum": "2026-11-20",
@@ -1002,7 +1083,8 @@
   "FtfuxFn-M-8",
   "Op5_Ls61UjE",
   "lA6vmZSQh_E",
-  "zOh0_vN-g_U"
+  "zOh0_vN-g_U",
+  "JFhO5pguIwA"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1019,5 +1101,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-11-28T14:34Z"
+ "stand": "2026-11-29T15:04Z"
 }
