@@ -7,7 +7,7 @@
 <title>Unterwegs und zuhause – Thomas und Andrea</title>
 <link rel="stylesheet" href="styles.css?v=13">
 <link rel="stylesheet" href="site.css?v=29">
-<link rel="stylesheet" href="home.css?v=28">
+<link rel="stylesheet" href="home.css?v=29">
 <link rel="stylesheet" href="konzert.css?v=2">
 <link rel="stylesheet" href="lesebuehne.css?v=6">
 <link rel="manifest" href="manifest.json">
@@ -84,6 +84,12 @@
   <a class="sb-link" id="wh-link" href="welterbe.html" aria-label="Welterbe der Woche öffnen"><small>UNESCO-Welterbe der Woche</small><b id="wh-title"></b><span id="wh-by"></span></a>
   <button type="button" class="sb-note" id="wh-play" aria-label="Welterbe vorlesen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><rect class="st" x="7" y="7" width="10" height="10" rx="1.6"/></svg></button>
 </div>
+
+  <a class="gw-bar" id="gw-bar" href="gewinnspiele.html" aria-label="Gewinnspiele öffnen">
+  <span class="gw-ico" aria-hidden="true">🎁</span>
+  <span class="gw-t"><small id="gw-k">Gewinnspiele</small><b id="gw-title"></b><span id="gw-by"></span></span>
+  <span class="gw-pfeil" aria-hidden="true">›</span>
+</a>
 
   <div class="fav-bar" id="fav-bar"></div>
   <div class="kz-home" id="konzert-home" hidden></div>
@@ -448,6 +454,26 @@
     }).catch(function () {});
   }
   renderWelterbe();
+  function renderGewinn() {
+    var box = $('gw-bar'); if (!box || !window.fetch) return;
+    var h = new Date(); h.setHours(0, 0, 0, 0);
+    function tg(x) { x = x.split('-'); return new Date(+x[0], x[1] - 1, +x[2]); }
+    fetch('data/gewinnspiele.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+      var l = (d.eintraege || []).filter(function (e) { return e && e.url && tg(e.bis) >= h; });
+      if (!l.length) return;
+      var lauf = l.filter(function (e) { return !e.start || tg(e.start) <= h; });
+      var adv = l.filter(function (e) { return e.art === 'advent'; });
+      var knapp = lauf.filter(function (e) { return (tg(e.bis) - h) / 864e5 <= 2; }).sort(function (a, b) { return a.bis < b.bis ? -1 : 1; });
+      var neu = lauf.filter(function (e) { return e.neu && tg(e.neu) >= h; });
+      var e = knapp[0] || neu[0] || lauf[0] || l[0];
+      var vor = (h.getMonth() === 10 && adv.length) ? adv.length + ' Adventskalender ab 1.12.' : '';
+      $('gw-k').textContent = 'Gewinnspiele · ' + l.length + ' laufen';
+      $('gw-title').textContent = (knapp[0] === e ? '⏰ ' : '') + e.titel;
+      $('gw-by').textContent = vor || (e.veranstalter + (e.loesung ? ' · Lösung dabei' : ''));
+      box.classList.add('on');
+    }).catch(function () {});
+  }
+  renderGewinn();
 
   // Sonderseite Bologna (data/bologna.json, "aktiv": false blendet den Streifen aus)
   var boData = null, boSpeak = false, boAudio = null;

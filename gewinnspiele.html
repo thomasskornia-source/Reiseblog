@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+<title>Gewinnspiele – Unterwegs und zuhause</title>
+<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="site.css?v=29">
+<style>
+.gw-kopf{margin:6px 0 14px}.gw-kopf h1{font-family:'Fraunces',serif;font-weight:500;margin:0 0 4px}.gw-kopf p{margin:0;color:var(--ink-soft);font-size:15px}
+.gw-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}.gw-chips::-webkit-scrollbar{display:none}
+.gw-chips button{all:unset;cursor:pointer;flex:none;white-space:nowrap;padding:8px 14px;border-radius:999px;background:#F1E7D6;color:#5A3A1E;font:600 14px 'Work Sans',sans-serif}
+.gw-chips button.an{background:#B5502E;color:#fff}
+.gw-liste{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.gw-karte{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 4px 14px rgba(60,30,10,.08);border-left:5px solid #B5502E}
+.gw-karte.advent{border-left-color:#2E6F73}.gw-karte.erledigt{opacity:.55}
+.gw-top{display:flex;gap:12px;align-items:flex-start}.gw-emo{flex:none;font-size:30px;line-height:1}
+.gw-txt{flex:1;min-width:0}.gw-txt b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:18px;line-height:1.25}
+.gw-txt small{display:block;color:var(--ink-soft);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gw-frist{flex:none;font:600 12px 'Work Sans',sans-serif;padding:4px 8px;border-radius:8px;background:#F1E7D6;color:#5A3A1E;white-space:nowrap}
+.gw-frist.knapp{background:#B5502E;color:#fff}.gw-frist.bald{background:#2E6F73;color:#fff}
+.gw-hin{font-size:14px;margin:8px 0 0;color:var(--ink-soft)}
+.gw-loe{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#FFF5D6;font-size:14px}.gw-loe b{font-family:inherit;font-size:16px}
+.gw-akt{display:flex;gap:10px;margin-top:12px;align-items:center}
+.gw-mit{flex:1;text-align:center;text-decoration:none;padding:11px 14px;border-radius:12px;background:#B5502E;color:#fff;font:600 15px 'Work Sans',sans-serif}
+.gw-karte.advent .gw-mit{background:#2E6F73}
+.gw-ok{all:unset;cursor:pointer;flex:none;padding:10px 12px;border-radius:12px;border:2px solid #E3D5BE;font:600 14px 'Work Sans',sans-serif;color:#5A3A1E;white-space:nowrap}
+.gw-karte.erledigt .gw-ok{background:#E3D5BE}
+.gw-leer{color:var(--ink-soft)}
+@media(min-width:1100px){.gw-liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:700px) and (max-width:1099px){.gw-liste{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png?v=4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Unterwegs und zuhause">
+</head>
+<body class="page-song pc">
+<nav class="topbar" id="topbar"><div class="topin">
+    <a class="brand" href="index.html"><img src="icon-180.png?v=4" alt=""><span class="bt">Unterwegs und zuhause</span></a>
+    <div class="topnav">
+      <a href="aktien.html">WCJ</a>
+      <a href="quiz.html">München</a>
+      <a href="reisen.html">Reisen</a>
+      <a href="rezepte.html">Rezepte</a>
+      <a href="finanzplanung.html">Finanzplanung</a>
+      <a href="ernaehrung.html">Ernährung</a>
+      <a href="notfallvorrat.html">Notfallvorrat</a>
+      <a href="musik.html">Musik</a>
+    </div>
+  </div></nav>
+<div class="wrap">
+  <div class="entry-topbar"><a class="back-link" href="index.html">← Zur Startseite</a></div>
+  <header class="gw-kopf">
+    <h1>Gewinnspiele</h1>
+    <p id="gw-stand">Auto, PS5, Geld, Reisen und Adventskalender. Nur seriöse Veranstalter, Gewinne ab 100 €.</p>
+  </header>
+  <div class="gw-chips" id="gw-chips" role="tablist"></div>
+  <ul class="gw-liste" id="gw-liste"></ul>
+  <p class="gw-leer" id="gw-leer" hidden>Gerade nichts in dieser Rubrik.</p>
+  <footer class="site-footer"><p>Jeden Morgen ab 6 Uhr aktualisiert. Lösungen ohne Gewähr, Teilnahmebedingungen gelten beim Veranstalter. Nie Kontodaten angeben.</p></footer>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var ART = { alle: ['Alle', ''], advent: ['Advent', '🎄'], auto: ['Auto', '🚗'], ps5: ['PS5', '🎮'], geld: ['Geld', '💶'], reise: ['Reise', '✈️'] };
+  var heute = new Date(); heute.setHours(0, 0, 0, 0);
+  var tagKey = heute.getFullYear() + '-' + (heute.getMonth() + 1) + '-' + heute.getDate();
+  function tag(s) { var x = s.split('-'); return new Date(+x[0], x[1] - 1, +x[2]); }
+  function kurz(d) { return d.getDate() + '.' + (d.getMonth() + 1) + '.'; }
+  function lesen() { try { return JSON.parse(localStorage.getItem('gw-mit') || '{}'); } catch (e) { return {}; } }
+  function schreiben(o) { try { localStorage.setItem('gw-mit', JSON.stringify(o)); } catch (e) {} }
+  var mit = lesen(), alle = [], filter = 'alle';
+  try { var q = new URLSearchParams(location.search).get('r'); if (q && ART[q]) filter = q; } catch (e) {}
+  // Adventskalender: "mitgemacht" gilt nur für heute, sonst für immer
+  function erledigt(e) { var v = mit[e.id]; return e.art === 'advent' ? v === tagKey : !!v; }
+  function chips() {
+    var c = $('gw-chips'); c.innerHTML = '';
+    Object.keys(ART).forEach(function (k) {
+      var n = k === 'alle' ? alle.length : alle.filter(function (e) { return e.art === k || e.preisart === k; }).length;
+      if (k !== 'alle' && !n) return;
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = (ART[k][1] ? ART[k][1] + ' ' : '') + ART[k][0] + ' ' + n;
+      if (k === filter) b.className = 'an';
+      b.onclick = function () { filter = k; chips(); liste(); }; c.appendChild(b);
+    });
+  }
+  function liste() {
+    var ul = $('gw-liste'); ul.innerHTML = '';
+    var l = alle.filter(function (e) { return filter === 'alle' || e.art === filter || e.preisart === filter; });
+    $('gw-leer').hidden = !!l.length;
+    l.forEach(function (e) {
+      var li = document.createElement('li'); li.className = 'gw-karte' + (e.art === 'advent' ? ' advent' : '') + (erledigt(e) ? ' erledigt' : '');
+      var bis = tag(e.bis), rest = Math.round((bis - heute) / 864e5), start = e.start ? tag(e.start) : null;
+      var fr, kl = '';
+      if (start && start > heute) { fr = 'ab ' + kurz(start); kl = ' bald'; }
+      else if (rest <= 0) { fr = 'nur heute'; kl = ' knapp'; }
+      else if (rest <= 3) { fr = 'noch ' + rest + (rest === 1 ? ' Tag' : ' Tage'); kl = ' knapp'; }
+      else fr = 'bis ' + kurz(bis);
+      var emo = ART[e.art === 'advent' ? (e.preisart || 'advent') : e.art][1];
+      li.innerHTML = '<div class="gw-top"><span class="gw-emo" aria-hidden="true"></span><div class="gw-txt"><b></b><small></small></div><span class="gw-frist' + kl + '"></span></div>';
+      li.querySelector('.gw-emo').textContent = e.art === 'advent' ? '🎄' : emo;
+      li.querySelector('b').textContent = e.titel;
+      li.querySelector('small').textContent = e.veranstalter + (e.art === 'advent' ? ' · Adventskalender' : '');
+      li.querySelector('.gw-frist').textContent = fr;
+      if (e.hinweis) { var h = document.createElement('p'); h.className = 'gw-hin'; h.textContent = e.hinweis; li.appendChild(h); }
+      var lo = e.loesung, fq = e.frage;
+      if (e.tag && e.tag.datum === heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0')) { lo = e.tag.loesung; fq = e.tag.frage; }
+      if (lo) {
+        var d = document.createElement('div'); d.className = 'gw-loe';
+        if (fq) { var f = document.createElement('div'); f.textContent = (e.tag && lo === e.tag.loesung ? 'Heute: ' : '') + fq; d.appendChild(f); }
+        var a = document.createElement('div'); a.innerHTML = '💡 Lösung: <b></b>'; a.querySelector('b').textContent = lo; d.appendChild(a); li.appendChild(d);
+      }
+      var ak = document.createElement('div'); ak.className = 'gw-akt';
+      var m = document.createElement('a'); m.className = 'gw-mit'; m.href = e.url; m.target = '_blank'; m.rel = 'noopener'; m.textContent = (start && start > heute) ? 'Schon mal ansehen ↗' : 'Mitmachen ↗';
+      var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'gw-ok'; ok.textContent = erledigt(e) ? '✓ Erledigt' : 'Erledigt?';
+      ok.onclick = function () { if (erledigt(e)) delete mit[e.id]; else mit[e.id] = e.art === 'advent' ? tagKey : 1; schreiben(mit); liste(); };
+      ak.appendChild(m); ak.appendChild(ok); li.appendChild(ak); ul.appendChild(li);
+    });
+  }
+  fetch('data/gewinnspiele.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+    alle = (d.eintraege || []).filter(function (e) { return e && e.url && tag(e.bis) >= heute; });
+    alle.sort(function (a, b) {
+      var as = a.start && tag(a.start) > heute, bs = b.start && tag(b.start) > heute;
+      if (as !== bs) return as ? 1 : -1;
+      return a.bis < b.bis ? -1 : a.bis > b.bis ? 1 : 0;
+    });
+    if (d.stand) { var s = tag(d.stand); $('gw-stand').textContent = 'Stand ' + kurz(s) + s.getFullYear() + ' · ' + alle.length + ' laufen. Nur seriöse Veranstalter, Gewinne ab 100 €.'; }
+    chips(); liste();
+  }).catch(function () { $('gw-leer').hidden = false; $('gw-leer').textContent = 'Die Gewinnspiele konnten gerade nicht geladen werden.'; });
+})();
+</script>
+<script src="nav.js?v=21" defer></script>
+</body>
+</html>
