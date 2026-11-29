@@ -859,5 +859,32 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-presseportal-ard-dez",
+  "rubrik": "stream",
+  "name": "ARD Presseportal: Mediathek-Highlights Dezember 2026",
+  "url": "https://presseportal.de/pm/153003/6383540",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-sj-netflix-dez",
+  "rubrik": "stream",
+  "name": "Serienjunkies: Netflix Dezember 2026",
+  "url": "https://www.serienjunkies.de/news/serien/netflix-neue-serien-und-filme-im-dezember-2026-94597017.html",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-filmdienst-mediatheken-2",
+  "rubrik": "stream",
+  "name": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.filmdienst.de/heimkino/tv-mediatheken/2",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
