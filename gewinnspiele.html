@@ -120,7 +120,8 @@
     });
   }
   fetch('data/gewinnspiele.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
-    alle = (d.eintraege || []).filter(function (e) { return e && e.url && tag(e.bis) >= heute; });
+    // nur laufende: nicht abgelaufen und schon gestartet (Thomas, 29.11.2026)
+    alle = (d.eintraege || []).filter(function (e) { return e && e.url && tag(e.bis) >= heute && (!e.start || tag(e.start) <= heute); });
     alle.sort(function (a, b) {
       var as = a.start && tag(a.start) > heute, bs = b.start && tag(b.start) > heute;
       if (as !== bs) return as ? 1 : -1;

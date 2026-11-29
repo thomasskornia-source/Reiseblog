@@ -12,6 +12,8 @@ Täglich ab 06:00 deutsche Zeit per geplanter Aufgabe (Thomas, 29.11.2026).
 - `loesung` nur, wenn es eine Frage gibt und die Antwort belegt ist (Veranstalterseite oder zwei Quellen). Sonst weglassen.
 - Kauf nötig (Kassenbon, Code)? Im `hinweis` sagen. App nötig? Auch.
 
+- Seite und Startseiten-Streifen zeigen nur **laufende** Spiele: `bis` ≥ heute und `start` ≤ heute. Künftige Spiele mit `start` eintragen, sie erscheinen dann automatisch am Starttag.
+
 ## Schritte
 1. Repo mit Schreibrecht verfügbar machen (`add_repo`, `access: push`), flach klonen.
 2. `data/gewinnspiele.json` lesen. `stand` schon heute? Dann nichts tun.
