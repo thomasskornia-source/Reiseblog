@@ -23,6 +23,7 @@
     else if (f === 'muenchen-quiz.html' || f === 'vergnuegen.html' || f === 'quiz.html') w = 'quiz';
     else if (/^(ernaehrung|cholesterin|lebensmittel-basics|podcast-richtig-essen)\.html$/.test(f)) w = 'essen';
     else if (f === 'notfallvorrat.html') w = 'nacht';
+    else if (f === 'gewinnspiele.html') w = 'gewinn';
     if (w && document.querySelector('.entry-header')) document.body.setAttribute('data-welt', w);
   })();
   function onScroll() { bar.classList.toggle('stuck', window.scrollY > 6); }

@@ -5,37 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
 <title>Gewinnspiele – Unterwegs und zuhause</title>
 <link rel="stylesheet" href="styles.css?v=13">
-<link rel="stylesheet" href="site.css?v=29">
+<link rel="stylesheet" href="site.css?v=30">
 <style>
-.gw-kopf{margin:6px 0 14px}.gw-kopf h1{font-family:'Fraunces',serif;font-weight:500;margin:0 0 4px}.gw-kopf p{margin:0;color:var(--ink-soft);font-size:15px}
-.gw-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none}.gw-chips::-webkit-scrollbar{display:none}
-.gw-chips button{all:unset;cursor:pointer;flex:none;white-space:nowrap;padding:8px 14px;border-radius:999px;background:#F1E7D6;color:#5A3A1E;font:600 14px 'Work Sans',sans-serif}
-.gw-chips button.an{background:#B5502E;color:#fff}
-.gw-liste{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0;padding:0;list-style:none}
-.gw-karte{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 4px 14px rgba(60,30,10,.08);border-left:5px solid #B5502E}
-.gw-karte.advent{border-left-color:#2E6F73}.gw-karte.erledigt{opacity:.55}
-.gw-top{display:flex;gap:12px;align-items:flex-start}.gw-emo{flex:none;font-size:30px;line-height:1}
-.gw-txt{flex:1;min-width:0}.gw-txt b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:18px;line-height:1.25}
-.gw-txt small{display:block;color:var(--ink-soft);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.gw-frist{flex:none;font:600 12px 'Work Sans',sans-serif;padding:4px 8px;border-radius:8px;background:#F1E7D6;color:#5A3A1E;white-space:nowrap}
-.gw-frist.knapp{background:#B5502E;color:#fff}.gw-frist.bald{background:#2E6F73;color:#fff}
-.gw-hin{font-size:14px;margin:8px 0 0;color:var(--ink-soft)}
-.gw-loe{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#FFF5D6;font-size:14px}.gw-loe b{font-family:inherit;font-size:16px}
-.gw-akt{display:flex;gap:10px;margin-top:12px;align-items:center}
-.gw-mit{flex:1;text-align:center;text-decoration:none;padding:11px 14px;border-radius:12px;background:#B5502E;color:#fff;font:600 15px 'Work Sans',sans-serif}
-.gw-karte.advent .gw-mit{background:#2E6F73}
-.gw-ok{all:unset;cursor:pointer;flex:none;padding:10px 12px;border-radius:12px;border:2px solid #E3D5BE;font:600 14px 'Work Sans',sans-serif;color:#5A3A1E;white-space:nowrap}
-.gw-karte.erledigt .gw-ok{background:#E3D5BE}
-.gw-leer{color:var(--ink-soft)}
-@media(min-width:1100px){.gw-liste{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(min-width:700px) and (max-width:1099px){.gw-liste{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .gw-tabs button { all: unset; cursor: pointer; display: inline-block; padding: 8px 16px; border-radius: 99px; font-size: 15px; font-weight: 600; color: #fff; background: rgba(255,255,255,.2); border: 1.5px solid rgba(255,255,255,.55); white-space: nowrap; }
+  .gw-tabs button.an { background: #fff; color: #9c3a1c; border-color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
+  .gw-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -22px; padding-right: 22px; }
+  .gw-tabs::-webkit-scrollbar { display: none; }
+  .gw-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 18px; margin: 18px 0 8px; padding: 0; list-style: none; }
+  @media (min-width: 700px) { .gw-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; } }
+  @media (min-width: 1060px) { .gw-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+  .gw { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 10px 26px rgba(46,58,50,.10); transition: opacity .2s; }
+  .gw.erledigt { opacity: .5; }
+  .gw-top { position: relative; height: 96px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: flex-end; background: linear-gradient(135deg, var(--c1), var(--c2)); overflow: hidden; }
+  .gw-top::before { content: ''; position: absolute; right: -30px; top: -40px; width: 150px; height: 150px; border-radius: 50%; background: rgba(255,255,255,.18); }
+  .gw-top::after { content: ''; position: absolute; left: 36%; bottom: -60px; width: 120px; height: 120px; border-radius: 50%; background: rgba(255,255,255,.12); }
+  .gw-ic { position: relative; z-index: 1; font-size: 48px; line-height: 1; filter: drop-shadow(0 4px 6px rgba(0,0,0,.22)); }
+  .gw-pills { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .gw-pill { font-size: 12.5px; font-weight: 600; color: #fff; background: rgba(0,0,0,.22); padding: 4px 11px; border-radius: 99px; white-space: nowrap; }
+  .gw-pill.knapp { background: #fff; color: #9c3a1c; }
+  .gw-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .gw-body h2 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 22px; line-height: 1.2; margin: 0; color: var(--ink); }
+  .gw-body h2 small { display: block; font-family: 'Work Sans', sans-serif; font-size: 13.5px; font-weight: 500; color: var(--c1); margin-top: 3px; }
+  .gw-body p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-soft); }
+  .gw-loe { margin: 6px 0 2px; padding: 10px 12px; border-radius: 12px; background: #FBF3E4; font-size: 14px; line-height: 1.45; color: var(--ink-soft); }
+  .gw-loe b { display: block; margin-top: 2px; font-family: 'Fraunces', serif; font-weight: 500; font-size: 19px; color: var(--ink); }
+  .gw-fuss { margin-top: auto; padding-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .gw-go { font-size: 15px; font-weight: 600; color: var(--c1); text-decoration: none; }
+  .gw-ok { all: unset; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--ink-soft); padding: 5px 12px; border-radius: 99px; background: #F1EADF; white-space: nowrap; }
+  .gw.erledigt .gw-ok { background: var(--c1); color: #fff; }
+  .gw-leer { color: var(--ink-soft); }
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png?v=4">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Unterwegs und zuhause">
 </head>
-<body class="page-song pc">
+<body class="page-list pc">
 <nav class="topbar" id="topbar"><div class="topin">
     <a class="brand" href="index.html"><img src="icon-180.png?v=4" alt=""><span class="bt">Unterwegs und zuhause</span></a>
     <div class="topnav">
@@ -50,13 +55,13 @@
     </div>
   </div></nav>
 <div class="wrap">
-  <div class="entry-topbar"><a class="back-link" href="index.html">← Zur Startseite</a></div>
-  <header class="gw-kopf">
+  <header class="entry-header">
     <h1>Gewinnspiele</h1>
-    <p id="gw-stand">Auto, PS5, Geld, Reisen und Adventskalender. Nur seriöse Veranstalter, Gewinne ab 100 €.</p>
+    <nav class="sub-tabs gw-tabs" id="gw-chips" aria-label="Rubriken"></nav>
+    <hr class="rule">
   </header>
-  <div class="gw-chips" id="gw-chips" role="tablist"></div>
-  <ul class="gw-liste" id="gw-liste"></ul>
+  <div class="entry-body"><p id="gw-stand">Auto, PS5, Geld, Reisen und Adventskalender. Nur seriöse Veranstalter, Gewinne ab 100&nbsp;€.</p></div>
+  <ul class="gw-grid" id="gw-liste"></ul>
   <p class="gw-leer" id="gw-leer" hidden>Gerade nichts in dieser Rubrik.</p>
   <footer class="site-footer"><p>Jeden Morgen ab 6 Uhr aktualisiert. Lösungen ohne Gewähr, Teilnahmebedingungen gelten beim Veranstalter. Nie Kontodaten angeben.</p></footer>
 </div>
@@ -79,42 +84,39 @@
     Object.keys(ART).forEach(function (k) {
       var n = k === 'alle' ? alle.length : alle.filter(function (e) { return e.art === k || e.preisart === k; }).length;
       if (k !== 'alle' && !n) return;
-      var b = document.createElement('button'); b.type = 'button'; b.textContent = (ART[k][1] ? ART[k][1] + ' ' : '') + ART[k][0] + ' ' + n;
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = ART[k][0];
       if (k === filter) b.className = 'an';
       b.onclick = function () { filter = k; chips(); liste(); }; c.appendChild(b);
     });
   }
+  var FARBE = { auto: ['#1F7A8C', '#9AD1D4'], ps5: ['#3A57C4', '#9DB0F0'], geld: ['#2F6B4F', '#A8CDB0'], reise: ['#A8512F', '#E6B97A'], advent: ['#8F2F1F', '#E07A5F'] };
+  function heuteStr() { return heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0'); }
+  function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
   function liste() {
     var ul = $('gw-liste'); ul.innerHTML = '';
     var l = alle.filter(function (e) { return filter === 'alle' || e.art === filter || e.preisart === filter; });
     $('gw-leer').hidden = !!l.length;
     l.forEach(function (e) {
-      var li = document.createElement('li'); li.className = 'gw-karte' + (e.art === 'advent' ? ' advent' : '') + (erledigt(e) ? ' erledigt' : '');
-      var bis = tag(e.bis), rest = Math.round((bis - heute) / 864e5), start = e.start ? tag(e.start) : null;
-      var fr, kl = '';
-      if (start && start > heute) { fr = 'ab ' + kurz(start); kl = ' bald'; }
-      else if (rest <= 0) { fr = 'nur heute'; kl = ' knapp'; }
-      else if (rest <= 3) { fr = 'noch ' + rest + (rest === 1 ? ' Tag' : ' Tage'); kl = ' knapp'; }
+      var adv = e.art === 'advent', pa = adv ? (e.preisart || 'reise') : e.art, f = FARBE[adv ? 'advent' : pa] || FARBE.reise;
+      var li = el('li', 'gw' + (erledigt(e) ? ' erledigt' : '')); li.style.setProperty('--c1', f[0]); li.style.setProperty('--c2', f[1]);
+      var bis = tag(e.bis), rest = Math.round((bis - heute) / 864e5), start = e.start ? tag(e.start) : null, fr, knapp = false;
+      if (start && start > heute) fr = 'ab ' + kurz(start);
+      else if (rest <= 0) { fr = 'nur noch heute'; knapp = true; }
+      else if (rest <= 3) { fr = 'noch ' + rest + (rest === 1 ? ' Tag' : ' Tage'); knapp = true; }
       else fr = 'bis ' + kurz(bis);
-      var emo = ART[e.art === 'advent' ? (e.preisart || 'advent') : e.art][1];
-      li.innerHTML = '<div class="gw-top"><span class="gw-emo" aria-hidden="true"></span><div class="gw-txt"><b></b><small></small></div><span class="gw-frist' + kl + '"></span></div>';
-      li.querySelector('.gw-emo').textContent = e.art === 'advent' ? '🎄' : emo;
-      li.querySelector('b').textContent = e.titel;
-      li.querySelector('small').textContent = e.veranstalter + (e.art === 'advent' ? ' · Adventskalender' : '');
-      li.querySelector('.gw-frist').textContent = fr;
-      if (e.hinweis) { var h = document.createElement('p'); h.className = 'gw-hin'; h.textContent = e.hinweis; li.appendChild(h); }
-      var lo = e.loesung, fq = e.frage;
-      if (e.tag && e.tag.datum === heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0')) { lo = e.tag.loesung; fq = e.tag.frage; }
-      if (lo) {
-        var d = document.createElement('div'); d.className = 'gw-loe';
-        if (fq) { var f = document.createElement('div'); f.textContent = (e.tag && lo === e.tag.loesung ? 'Heute: ' : '') + fq; d.appendChild(f); }
-        var a = document.createElement('div'); a.innerHTML = '💡 Lösung: <b></b>'; a.querySelector('b').textContent = lo; d.appendChild(a); li.appendChild(d);
-      }
-      var ak = document.createElement('div'); ak.className = 'gw-akt';
-      var m = document.createElement('a'); m.className = 'gw-mit'; m.href = e.url; m.target = '_blank'; m.rel = 'noopener'; m.textContent = (start && start > heute) ? 'Schon mal ansehen ↗' : 'Mitmachen ↗';
-      var ok = document.createElement('button'); ok.type = 'button'; ok.className = 'gw-ok'; ok.textContent = erledigt(e) ? '✓ Erledigt' : 'Erledigt?';
-      ok.onclick = function () { if (erledigt(e)) delete mit[e.id]; else mit[e.id] = e.art === 'advent' ? tagKey : 1; schreiben(mit); liste(); };
-      ak.appendChild(m); ak.appendChild(ok); li.appendChild(ak); ul.appendChild(li);
+      var top = el('div', 'gw-top'); top.appendChild(el('span', 'gw-ic', ART[pa][1]));
+      var pills = el('div', 'gw-pills'); if (adv) pills.appendChild(el('span', 'gw-pill', '🎄 Adventskalender'));
+      pills.appendChild(el('span', 'gw-pill' + (knapp ? ' knapp' : ''), fr)); top.appendChild(pills); li.appendChild(top);
+      var body = el('div', 'gw-body'), h = el('h2', null, e.titel); h.appendChild(el('small', null, e.veranstalter)); body.appendChild(h);
+      if (e.hinweis) body.appendChild(el('p', null, e.hinweis));
+      var lo = e.loesung, fq = e.frage, tg = e.tag && e.tag.datum === heuteStr();
+      if (tg) { lo = e.tag.loesung; fq = e.tag.frage; }
+      if (lo) { var d = el('div', 'gw-loe', (tg ? 'Heute: ' : '') + (fq || 'Lösung')); d.appendChild(el('b', null, '💡 ' + lo)); body.appendChild(d); }
+      var fu = el('div', 'gw-fuss'), go = el('a', 'gw-go', (start && start > heute ? 'Schon mal ansehen' : 'Mitmachen') + ' →');
+      go.href = e.url; go.target = '_blank'; go.rel = 'noopener';
+      var ok = el('button', 'gw-ok', erledigt(e) ? '✓ erledigt' : 'erledigt?'); ok.type = 'button';
+      ok.onclick = function () { if (erledigt(e)) delete mit[e.id]; else mit[e.id] = adv ? tagKey : 1; schreiben(mit); liste(); };
+      fu.appendChild(go); fu.appendChild(ok); body.appendChild(fu); li.appendChild(body); ul.appendChild(li);
     });
   }
   fetch('data/gewinnspiele.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
@@ -129,6 +131,6 @@
   }).catch(function () { $('gw-leer').hidden = false; $('gw-leer').textContent = 'Die Gewinnspiele konnten gerade nicht geladen werden.'; });
 })();
 </script>
-<script src="nav.js?v=21" defer></script>
+<script src="nav.js?v=22" defer></script>
 </body>
 </html>

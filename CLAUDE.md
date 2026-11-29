@@ -94,3 +94,4 @@ Chart-Korrekturen nach Analystenprüfung (Thomas, 15.11.2026): Fibonacci in `akt
 
 Gewinnspiele (Thomas, 29.11.2026): `gewinnspiele.html` (Karten mit Frist, Lösung, Mitmachen-Link, „Erledigt“ nur lokal, bei Adventskalendern nur für heute), Streifen `#gw-bar` auf `index.html` unter dem Welterbe, Daten `data/gewinnspiele.json`, täglich ab 06:00 per geplanter Aufgabe, Ablauf `GEWINNSPIEL-ABLAUF.md` (Gewinne ab 100 €, nur seriöse Veranstalter, direkte Links).
 Trendbruch-Banner (Thomas, 29.11.2026): nicht mehr auf der Startseite, nur noch auf `aktien.html` (Stillhalter-Cockpit reicht ihm).
+Gewinnspiele-Optik (Thomas, 29.11.2026): Farbwelt `gewinn` (nav.js/site.css, Geschenk), Karten im Stil von `reisen.html` (`.gw-top` mit Farbverlauf je Art, Frist als Pille).
