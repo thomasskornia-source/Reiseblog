@@ -136,5 +136,79 @@
     "s": "Und heute? Das Kraftwerk läuft noch immer und leistet einhundertvierundzwanzig Megawatt. Ein Teil davon ist Bahnstrom, der die Züge antreibt. Seit neunzehnhundertdreiundachtzig steht es unter Denkmalschutz. Im Besucherzentrum kann man sich alles ansehen, es kommen knapp einhunderttausend Gäste im Jahr. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
+ },
+ {
+  "id": "wendelsteinbahn",
+  "date": "2026-11-30",
+  "titel": "Mit Zahnrad auf den Gipfel",
+  "teaser": "Wie kam vor über hundert Jahren eine Bahn auf den Wendelstein?",
+  "ort": "Brannenburg, Wendelstein, Oberbayern",
+  "quelle": {
+   "titel": "Wikipedia: Wendelsteinbahn",
+   "url": "https://de.wikipedia.org/wiki/Wendelsteinbahn"
+  },
+  "segmente": [
+   {
+    "k": "t",
+    "t": "Das Bayern-Rätsel der Woche: Die Wendelsteinbahn. Mit Zahnrad auf den Gipfel.",
+    "s": "Das Bayern-Rätsel der Woche: Die Wendelsteinbahn. Mit Zahnrad auf den Gipfel."
+   },
+   {
+    "k": "t",
+    "t": "Stell dir vor, du stehst in Brannenburg im Inntal und schaust hinauf zum Wendelstein in Oberbayern. Der Berg ist 1838 Meter hoch. Vor über hundert Jahren hatte ein Industrieller namens Otto von Steinbeis einen kühnen Plan: Eine elektrische Zahnradbahn sollte die Gäste direkt hinaufbringen. Steinbeis kannte sich mit Bahnen aus, er baute sonst Schmalspurbahnen für den Holztransport.",
+    "s": "Stell dir vor, du stehst in Brannenburg im Inntal und schaust hinauf zum Wendelstein in Oberbayern. Der Berg ist achtzehnhundertachtunddreißig Meter hoch. Vor über hundert Jahren hatte ein Industrieller namens Otto von Steinbeis einen kühnen Plan: Eine elektrische Zahnradbahn sollte die Gäste direkt hinaufbringen. Steinbeis kannte sich mit Bahnen aus, er baute sonst Schmalspurbahnen für den Holztransport."
+   },
+   {
+    "k": "f",
+    "t": "Erste Frage: Wie groß ist der Höhenunterschied, den die Bahn überwindet? Etwa 300, 1200 oder 2500 Meter? Denk kurz nach.",
+    "pause": 8,
+    "s": "Erste Frage: Wie groß ist der Höhenunterschied, den die Bahn überwindet? Etwa dreihundert, zwölfhundert oder zweitausendfünfhundert Meter? Denk kurz nach."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: rund 1200 Meter, genau 1217. Das ist ein ordentlicher Aufstieg, und deshalb braucht die Bahn ihre Zahnstange.",
+    "s": "Die Antwort: rund zwölfhundert Meter, genau zwölfhundertsiebzehn. Das ist ein ordentlicher Aufstieg, und deshalb braucht die Bahn ihre Zahnstange.",
+    "pause": null
+   },
+   {
+    "k": "t",
+    "t": "Im Jahr 1910 unterschrieb Prinzregent Luitpold die Urkunde für den Bau. Am 29. März 1910 ging es los. Die Baukosten von etwa drei Millionen Goldmark zahlte Steinbeis ganz aus eigener Tasche. Die Strecke bekam sieben Tunnel, acht Galerien und zwölf Brücken.",
+    "s": "Im Jahr neunzehnhundertzehn unterschrieb Prinzregent Luitpold die Urkunde für den Bau. Am neunundzwanzigsten März neunzehnhundertzehn ging es los. Die Baukosten von etwa drei Millionen Goldmark zahlte Steinbeis ganz aus eigener Tasche. Die Strecke bekam sieben Tunnel, acht Galerien und zwölf Brücken."
+   },
+   {
+    "k": "f",
+    "t": "Zweite Frage: Wie viele Arbeiter waren über zwei Jahre auf der Baustelle im Einsatz? Etwa 80, 800 oder 8000? Schätze mal.",
+    "pause": 8,
+    "s": "Zweite Frage: Wie viele Arbeiter waren über zwei Jahre auf der Baustelle im Einsatz? Etwa achtzig, achthundert oder achttausend? Schätze mal."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: rund 800. Sie kamen überwiegend aus Bosnien und Italien und arbeiteten unter schwersten Bedingungen. Allein 35 Tonnen Sprengstoff wurden verbraucht.",
+    "s": "Die Antwort: rund achthundert. Sie kamen überwiegend aus Bosnien und Italien und arbeiteten unter schwersten Bedingungen. Allein fünfunddreißig Tonnen Sprengstoff wurden verbraucht.",
+    "pause": null
+   },
+   {
+    "k": "t",
+    "t": "Nun zur Streckenführung. Es gab eine leichte Route über die sanften Hänge der Almen. Gewählt wurde aber eine viel aufwändigere Trasse entlang steiler Felswände.",
+    "s": "Nun zur Streckenführung. Es gab eine leichte Route über die sanften Hänge der Almen. Gewählt wurde aber eine viel aufwändigere Trasse entlang steiler Felswände."
+   },
+   {
+    "k": "f",
+    "t": "Dritte Frage: Was glaubst du, warum baute man die schwierigere Strecke? Denk kurz nach.",
+    "pause": 8,
+    "s": "Dritte Frage: Was glaubst du, warum baute man die schwierigere Strecke? Denk kurz nach."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: Die Bahn sollte auch im Winter fahren. An den Felswänden war das sicherer, dazu kam eine 514 Meter lange Lawinenverbauung.",
+    "s": "Die Antwort: Die Bahn sollte auch im Winter fahren. An den Felswänden war das sicherer, dazu kam eine fünfhundertvierzehn Meter lange Lawinenverbauung.",
+    "pause": null
+   },
+   {
+    "k": "t",
+    "t": "Und heute? Am 12. Mai 1912 fuhr der erste Zug über die ganze Strecke. Die Wendelsteinbahn ist die älteste aktive Zahnradbahn Bayerns und steht unter Denkmalschutz. Seit einer Modernisierung braucht der Zug nur noch 25 Minuten bergauf. Oben wartet das Gipfelerlebnis mit Blick weit über die Alpen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
+    "s": "Und heute? Am zwölften Mai neunzehnhundertzwölf fuhr der erste Zug über die ganze Strecke. Die Wendelsteinbahn ist die älteste aktive Zahnradbahn Bayerns und steht unter Denkmalschutz. Seit einer Modernisierung braucht der Zug nur noch fünfundzwanzig Minuten bergauf. Oben wartet das Gipfelerlebnis mit Blick weit über die Alpen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+   }
+  ]
  }
 ]
