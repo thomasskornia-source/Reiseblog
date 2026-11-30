@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   lt3fZrDYq0Q 2026-11-30 None Min #156: Optionsausübung einfach erklärt: Was am Verfallstag wirklich pas
    IZmI36XyHP8 2026-11-29 None Min Covered Call im Geld: Zusatzdividende mit eingebautem Schutz
    8sMBgMW42Cg 2026-11-26 None Min +750% mit einem Put: So hat Michael Burry auf den Nvidia-Absturz gewet
    ZA9DABpBe-M 2026-11-25 None Min #Future-#Option ausgeübt: Diese Falle kennen viele nicht
@@ -6,41 +7,6 @@ Feed: 15 Videos
    JFhO5pguIwA 2026-11-22 None Min Nasdaq −5% an einem Tag: Marktanalyse und wo ich jetzt Chancen sehe
    zOh0_vN-g_U 2026-11-20 None Min SPY Call Calendar: 3 Rules for Selling Time
    lA6vmZSQh_E 2026-11-19 None Min TWS für Optionshändler: 6 Einstellungen, die ich jedem Einsteiger zeig
-   Op5_Ls61UjE 2026-11-18 None Min #22: Huang raus, Anthropic rein
-Werte aus: JFhO5pguIwA Nasdaq −5% an einem Tag: Marktanalyse und wo ich jetzt Chancen sehe 2026-11-22
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  4 Regeln, 4 Indikatoren (85970 Tokens)
 Werte aus: 0k_Pihv59vE #155 Tech-Crash: Was ich als Stillhalter jetzt mache 2026-11-23
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -58,7 +24,22 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-gemini-3.7-flash: The read operation timed out
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 gemini-flash-latest: HTTP 503 {
   "error": {
     "code": 503,
@@ -67,8 +48,19 @@ gemini-flash-latest: HTTP 503 {
   }
 }
 
-gemini-flash-latest: The read operation timed out
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: The read operation timed out
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
 Werte aus: ZA9DABpBe-M #Future-#Option ausgeübt: Diese Falle kennen viele nicht 2026-11-25
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -78,8 +70,7 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-gemini-3.8-flash: The read operation timed out
-gemini-3.7-flash: HTTP 503 {
+gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -95,5 +86,77 @@ gemini-3.7-flash: HTTP 503 {
   }
 }
 
-gemini-flash-latest: The read operation timed out
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: The read operation timed out
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
+Werte aus: 8sMBgMW42Cg +750% mit einem Put: So hat Michael Burry auf den Nvidia-Absturz gewettet 2026-11-26
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
