@@ -40,13 +40,3 @@ gemini-flash-latest: HTTP 403 {
   }
 }
 
-Werte aus: m7kcYEuaFZg Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet? 2026-11-30 opening
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Score 35 Pfeil hoch (142990 Tokens)
