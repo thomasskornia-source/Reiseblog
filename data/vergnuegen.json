@@ -45,29 +45,6 @@
   "stand": "2026-10-08"
  },
  {
-  "id": "events-119aaf5eb1",
-  "lat": 48.14236,
-  "lon": 11.57053,
-  "rubrik": "events",
-  "titel": "Comedy Kills",
-  "ort": "Discobox",
-  "adresse": "",
-  "datum": "2026-10-10",
-  "datum_bis": "2026-11-28",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "2 Std.",
-  "kurz": "Reguläres Open Mic für Stand-Up-Comedy mit Nachwuchstalenten und Profis in der Discobox.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-10"
- },
- {
   "id": "events-db7a8f8ea4",
   "lat": 48.24531,
   "lon": 11.55586,
@@ -293,29 +270,6 @@
   "stand": "2026-10-17"
  },
  {
-  "id": "events-22b28d9ccd",
-  "lat": 48.14236,
-  "lon": 11.57053,
-  "rubrik": "events",
-  "titel": "Comedy Kills",
-  "ort": "Discobox",
-  "adresse": "",
-  "datum": "2026-10-17",
-  "datum_bis": "2026-11-28",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Offene Bühne für Stand-Up-Comedy, bei der Comedians neue Gags und frisches Material präsentieren.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-17"
- },
- {
   "id": "events-fb8f4e24f4",
   "lat": 48.24531,
   "lon": 11.55586,
@@ -521,29 +475,6 @@
   "stand": "2026-10-21"
  },
  {
-  "id": "events-4d3c90eba6",
-  "lat": 48.14236,
-  "lon": 11.57053,
-  "rubrik": "events",
-  "titel": "Comedy Kills",
-  "ort": "Discobox",
-  "adresse": "",
-  "datum": "2026-10-23",
-  "datum_bis": "2026-11-28",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein Stand-Up-Comedy-Open-Mic bietet Bühne für verschiedene Comedians und sorgt für einen unterhaltsamen Abend.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-21"
- },
- {
   "id": "events-bdc6a277c3",
   "lat": 48.11144,
   "lon": 11.55369,
@@ -659,29 +590,6 @@
   "stand": "2026-10-29"
  },
  {
-  "id": "events-d70bc770fa",
-  "lat": 48.14236,
-  "lon": 11.57053,
-  "rubrik": "events",
-  "titel": "Comedy Kills",
-  "ort": "Discobox",
-  "adresse": "",
-  "datum": "2026-10-30",
-  "datum_bis": "2026-11-28",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Open-Mic-Abend für Stand-up-Comedy in der Münchner Discobox.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-29"
- },
- {
   "id": "events-be31924dcf",
   "lat": 48.14614,
   "lon": 11.55945,
@@ -703,98 +611,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-10-29"
- },
- {
-  "id": "events-7fd43a5e96",
-  "lat": 48.13767,
-  "lon": 11.58188,
-  "rubrik": "events",
-  "titel": "Community Dance – Tanz für Alle",
-  "ort": "Münchner Kammerspiele (Werkraum)",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "12:30",
-  "preis": "kostenlos",
-  "dauer": "1,5 Std.",
-  "kurz": "Offenes Tanzangebot für alle Interessierten im Werkraum der Münchner Kammerspiele zum Mitmachen und Bewegen.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-11-27"
- },
- {
-  "id": "events-1dcfccb27d",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Der Brandner Kaspar und das ewig' Leben",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "18:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der bayerische Theaterklassiker von Franz von Kobell und Kurt Wilhelm in der Inszenierung von Christian Stückl auf Bühne 1.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-11-28"
- },
- {
-  "id": "events-65146f9f4e",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Philophobia",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Uraufführung von Heiki Riipinen und Ensemble mit dem Untertitel 'Intergalaktisches Cruisen im dunklen Wald' auf Bühne 2.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-11-28"
- },
- {
-  "id": "events-f9ab8ee524",
-  "lat": 48.13819,
-  "lon": 11.5824,
-  "rubrik": "events",
-  "titel": "Wallenstein",
-  "ort": "Münchner Kammerspiele (Schauspielhaus)",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "15:00",
-  "preis": "",
-  "dauer": "7 Std. 15 Min.",
-  "kurz": "Schillers Historiendrama als mehrstündiges Theaterspektakel unter der Regie von Jan-Christoph Gockel, gefolgt von Preisübergabe und Feier.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-11-27"
  },
  {
   "id": "events-5486372cf5",
@@ -1514,206 +1330,48 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "tv-bb9e4eccff",
-  "rubrik": "tv",
-  "titel": "Best of Ingrid Kühne",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kabarettprogramm aus Deutschland aus dem Jahr 2026 mit einer Dauer von 60 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "WDR"
- },
- {
-  "id": "tv-65bdec10a2",
-  "rubrik": "tv",
-  "titel": "Das Adventsfest der 100.000 Lichter",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Florian Silbereisen präsentiert live aus Suhl die festliche Show zur Eröffnung der Weihnachtsmärkte. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-11-28",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-0c0458764a",
-  "rubrik": "tv",
-  "titel": "Der Bozen-Krimi",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:50",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Krimiserie aus dem Jahr 2022. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-11-28",
-  "thema": "SWR"
- },
- {
-  "id": "tv-f261fafa47",
-  "rubrik": "tv",
-  "titel": "Der Staatsanwalt - Glücksbringer",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "22:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Nach dem gewaltsamen Tod eines Vermögensverwalters im Park ermittelt Reuther im Umfeld einer Beteiligungsgesellschaft. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-11-28",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-56bdd51f35",
-  "rubrik": "tv",
-  "titel": "Leonardo da Vinci",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "US-amerikanische Kulturdokumentation aus dem Jahr 2024. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-11-28",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-a47298d5fa",
-  "rubrik": "tv",
-  "titel": "O Palmenbaum",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Komödie aus Österreich und Deutschland aus dem Jahr 2000. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "BR"
- },
- {
-  "id": "tv-3568dd2c1d",
-  "rubrik": "tv",
-  "titel": "Rio Reiser - Rebell, Poet, König",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentarisches Künstlerporträt über den Sänger Rio Reiser von Natascha Geier. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "NDR"
- },
- {
-  "id": "tv-c9a65f72e2",
-  "rubrik": "tv",
-  "titel": "Thüringenkrimi - Heilung",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller mit einer Laufzeit von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-11-28",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-775dc90821",
-  "rubrik": "tv",
-  "titel": "UDO Rebell. Rockstar. Ikone.",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-11-28",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Udo Lindenberg mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-11-28",
-  "thema": "NDR"
- },
- {
-  "id": "stream-z-anatomie-eines-politischen-mordes",
+  "id": "stream-ard-crime-time-der-skrupellose-apotheker",
   "rubrik": "stream",
-  "titel": "Z – Anatomie eines politischen Mordes",
-  "ort": "ARTE Mediathek",
+  "titel": "ARD Crime Time: Der skrupellose Apotheker",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
-  "datum_bis": "2027-03-31",
+  "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Politthriller von Costa-Gavras (1968) über die Vertuschung eines politischen Mordes; Klassiker des Genres.",
+  "kurz": "True-Crime-Serie über den Bottroper Apotheker, der Krebsmedikamente streckte. Ab 16.12. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Thriller",
-   "Historie"
+   "Serie",
+   "Doku",
+   "Krimi"
+  ],
+  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-01",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-das-vergessen-spurlos-im-moor",
+  "rubrik": "stream",
+  "titel": "Das Vergessen – Spurlos im Moor",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimiserie: Eine Dorfpolizistin mit Alzheimer ermittelt in einem brisanten Mordfall. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
   ],
   "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.arte.tv/de/",
+  "url": "https://www.ardmediathek.de",
   "stand": "2026-12-01",
-  "thema": "ARTE Mediathek"
+  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-das-verschwundene-kind",
@@ -1737,31 +1395,9 @@
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-wer-ohne-schuld-ist",
+  "id": "stream-die-are-morde-staffel-2",
   "rubrik": "stream",
-  "titel": "Wer ohne Schuld ist",
-  "ort": "3sat Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama um einen Kindergärtner, der unter Mordverdacht gerät (2024). Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Thriller"
-  ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-01",
-  "thema": "3sat Mediathek"
- },
- {
-  "id": "stream-krampus",
-  "rubrik": "stream",
-  "titel": "Krampus",
+  "titel": "Die Åre-Morde, Staffel 2",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -1769,11 +1405,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Weihnachts-Horrorkomödie: Eine zerstrittene Familie wird vom düsteren Gegenspieler des Nikolaus heimgesucht. Ab 10.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Zweite Staffel der schwedischen Krimiserie. Start 20.12. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Horror",
-   "Komödie"
+   "Serie",
+   "Krimi",
+   "Thriller"
   ],
   "quelle": "serienjunkies.de (Netflix Dezember 2026)",
   "url": "https://www.netflix.com/de",
@@ -1802,9 +1438,9 @@
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-das-vergessen-spurlos-im-moor",
+  "id": "stream-im-rausch-stell-dich-deiner-sucht",
   "rubrik": "stream",
-  "titel": "Das Vergessen – Spurlos im Moor",
+  "titel": "Im Rausch – Stell Dich Deiner Sucht!",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -1812,16 +1448,37 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimiserie: Eine Dorfpolizistin mit Alzheimer ermittelt in einem brisanten Mordfall. Verfügbarkeit bitte prüfen.",
+  "kurz": "Doku-Serie: Fünf Menschen mit Verhaltenssüchten wie Shopping oder Social Media suchen einen Ausweg. Ab 8.12. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
-   "Krimi",
-   "Drama"
+   "Doku"
   ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
+  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-01",
   "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-krampus",
+  "rubrik": "stream",
+  "titel": "Krampus",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachts-Horrorkomödie: Eine zerstrittene Familie wird vom düsteren Gegenspieler des Nikolaus heimgesucht. Ab 10.12. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Horror",
+   "Komödie"
+  ],
+  "quelle": "serienjunkies.de (Netflix Dezember 2026)",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-01",
+  "thema": "Netflix"
  },
  {
   "id": "stream-portobello",
@@ -1846,68 +1503,47 @@
   "thema": "ARTE Mediathek"
  },
  {
-  "id": "stream-im-rausch-stell-dich-deiner-sucht",
+  "id": "stream-wer-ohne-schuld-ist",
   "rubrik": "stream",
-  "titel": "Im Rausch – Stell Dich Deiner Sucht!",
-  "ort": "ARD Mediathek",
+  "titel": "Wer ohne Schuld ist",
+  "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Doku-Serie: Fünf Menschen mit Verhaltenssüchten wie Shopping oder Social Media suchen einen Ausweg. Ab 8.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Drama um einen Kindergärtner, der unter Mordverdacht gerät (2024). Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Doku"
-  ],
-  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-01",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-die-are-morde-staffel-2",
-  "rubrik": "stream",
-  "titel": "Die Åre-Morde, Staffel 2",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zweite Staffel der schwedischen Krimiserie. Start 20.12. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
+   "Film",
+   "Drama",
    "Thriller"
   ],
-  "quelle": "serienjunkies.de (Netflix Dezember 2026)",
-  "url": "https://www.netflix.com/de",
+  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
+  "url": "https://www.3sat.de/mediathek",
   "stand": "2026-12-01",
-  "thema": "Netflix"
+  "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-ard-crime-time-der-skrupellose-apotheker",
+  "id": "stream-z-anatomie-eines-politischen-mordes",
   "rubrik": "stream",
-  "titel": "ARD Crime Time: Der skrupellose Apotheker",
-  "ort": "ARD Mediathek",
+  "titel": "Z – Anatomie eines politischen Mordes",
+  "ort": "ARTE Mediathek",
   "adresse": "",
   "datum": "",
-  "datum_bis": "",
+  "datum_bis": "2027-03-31",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "True-Crime-Serie über den Bottroper Apotheker, der Krebsmedikamente streckte. Ab 16.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Politthriller von Costa-Gavras (1968) über die Vertuschung eines politischen Mordes; Klassiker des Genres.",
   "tags": [
-   "Serie",
-   "Doku",
-   "Krimi"
+   "Film",
+   "Thriller",
+   "Historie"
   ],
-  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
+  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
+  "url": "https://www.arte.tv/de/",
   "stand": "2026-12-01",
-  "thema": "ARD Mediathek"
+  "thema": "ARTE Mediathek"
  }
 ]
