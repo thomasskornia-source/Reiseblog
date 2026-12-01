@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28",
+ "stand": "2026-12-01",
  "gesamt": {
   "score": 0,
   "pfeil": "seitwaerts",
@@ -10,7 +10,7 @@
   {
    "id": "vix",
    "name": "VIX (Angstbarometer)",
-   "wert": 23.81,
+   "wert": 20.68,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "normal bis nervös",
@@ -18,8 +18,6 @@
    "quelle": "Cboe über Yahoo (^VIX)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "reihe": [
-    15.3,
-    15.72,
     16.46,
     17.84,
     15.84,
@@ -77,15 +75,17 @@
     26.36,
     28.29,
     26.8,
-    23.81
+    23.81,
+    21.96,
+    20.68
    ],
-   "datum": "2026-11-27",
-   "alter_tage": 1
+   "datum": "2026-12-01",
+   "alter_tage": 0
   },
   {
    "id": "kurve",
    "name": "VIX-Kurve (VIX / VIX3M)",
-   "wert": 1.0,
+   "wert": 0.97,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "neutral",
@@ -93,7 +93,6 @@
    "quelle": "Cboe über Yahoo (^VIX, ^VIX3M)",
    "url": "https://finance.yahoo.com/quote/%5EVIX3M",
    "reihe": [
-    0.822,
     0.825,
     0.855,
     0.872,
@@ -152,15 +151,16 @@
     1.044,
     1.035,
     1.076,
-    1.0
+    1.0,
+    0.97
    ],
-   "datum": "2026-11-27",
+   "datum": "2026-11-30",
    "alter_tage": 1
   },
   {
    "id": "breite",
    "name": "Marktbreite (RSP gegen SPY)",
-   "wert": 5.56,
+   "wert": 4.43,
    "einheit": " %",
    "pfeil": "hoch",
    "text": "breit getragen",
@@ -168,7 +168,6 @@
    "quelle": "Yahoo (RSP, SPY)",
    "url": "https://finance.yahoo.com/quote/RSP",
    "reihe": [
-    0.285,
     0.284,
     0.283,
     0.282,
@@ -227,9 +226,10 @@
     0.295,
     0.298,
     0.301,
-    0.3
+    0.3,
+    0.297
    ],
-   "datum": "2026-11-27",
+   "datum": "2026-11-30",
    "alter_tage": 1
   },
   {
@@ -305,13 +305,13 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2612,
+   "alter_tage": 2615,
    "veraltet": true
   },
   {
    "id": "fg",
    "name": "Fear & Greed (CNN)",
-   "wert": 25,
+   "wert": 29,
    "einheit": "",
    "pfeil": "runter",
    "text": "Angst",
@@ -319,8 +319,6 @@
    "quelle": "CNN Business",
    "url": "https://edition.cnn.com/markets/fear-and-greed",
    "reihe": [
-    39.143,
-    38.2,
     31.914,
     33.114,
     32.086,
@@ -377,27 +375,27 @@
     10.961,
     20.914,
     21.343,
-    24.886,
-    24.886
+    29.457,
+    28.829,
+    28.829,
+    28.829
    ],
-   "datum": "2026-11-27",
-   "alter_tage": 1
+   "datum": "2026-12-01",
+   "alter_tage": 0
   }
  ],
  "makro": [
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 83.08,
+   "wert": 83.14,
    "einheit": " $",
    "pfeil": "hoch",
-   "text": "20 Tage: -18,5 %",
+   "text": "20 Tage: -13,8 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
    "reihe": [
-    91.3,
-    91.48,
     93.03,
     96.05,
     102.48,
@@ -455,11 +453,13 @@
     80.17,
     82.05,
     83.68,
-    83.08
+    83.08,
+    82.4,
+    83.14
    ],
-   "datum": "2026-11-27",
+   "datum": "2026-12-01",
    "max_alter": 7,
-   "alter_tage": 1
+   "alter_tage": 0
   }
  ],
  "verlauf": [
@@ -585,6 +585,10 @@
   },
   {
    "d": "2026-11-28",
+   "score": 0
+  },
+  {
+   "d": "2026-12-01",
    "score": 0
   }
  ],
