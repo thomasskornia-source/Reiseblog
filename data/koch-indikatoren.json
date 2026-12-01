@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-25",
+ "stand": "2026-11-30",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -1127,9 +1127,9 @@
   {
    "kategorie": "Sonstiges",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-08",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-11-30",
    "name": "Tech-Investitionszyklus (CapEx)",
    "namen": [
     "Tech-Investitionszyklus (CapEx)",
@@ -1137,7 +1137,7 @@
     "Aktienrückkäufe",
     "US-Infrastrukturausfälle (IT Outages)"
    ],
-   "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally.",
+   "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor.",
    "tage": {
     "2026-10-08": {
      "p": 1,
@@ -1308,6 +1308,13 @@
       "Tech-Investitionszyklus (CapEx)"
      ],
      "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
     }
    }
   },
@@ -1492,9 +1499,9 @@
   {
    "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
-   "tage_anzahl": 20,
+   "tage_anzahl": 21,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-11-30",
    "name": "Q4-Saisonalität & Positionierung",
    "namen": [
     "Q4-Saisonalität & Positionierung",
@@ -1504,7 +1511,7 @@
     "Technische Überverkauftheit",
     "200-Tage-Linie im S&P 500"
    ],
-   "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung.",
+   "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1649,20 +1656,27 @@
       "Charttechnik: Test der bisherigen Tiefs"
      ],
      "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
     }
    }
   },
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 19,
+   "tage_anzahl": 20,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-11-30",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird.",
+   "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1796,6 +1810,152 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    }
+   }
+  },
+  {
+   "kategorie": "Konjunktur",
+   "status": "bestaetigt",
+   "tage_anzahl": 17,
+   "erstmals": "2026-10-01",
+   "zuletzt": "2026-11-30",
+   "name": "Industrie- und Exportdaten (Asien & USA)",
+   "namen": [
+    "Industrie- und Exportdaten (Asien & USA)",
+    "Atlanta-Fed GDPNow-Indikator",
+    "Atlanta-Fed-GDPNow-Schätzung",
+    "Konjunktur & Kapitalverfügbarkeit",
+    "US-Einzelhandelsumsätze",
+    "Atlanta Fed GDPNow"
+   ],
+   "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben.",
+   "tage": {
+    "2026-10-01": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Eine robuste Wirtschaft stützt zwar die Umsätze, hält aber auch den Zinsdruck hoch."
+    },
+    "2026-10-05": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Die anstehenden Daten entscheiden kurzfristig über die Richtung des Handelstages."
+    },
+    "2026-10-06": {
+     "p": -1,
+     "namen": [
+      "Atlanta-Fed GDPNow-Indikator"
+     ],
+     "rolle": "Der Rückgang illustriert die abkühlende Wirtschaftsdynamik infolge des restriktiven Zinsniveaus."
+    },
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "Atlanta-Fed-GDPNow-Schätzung"
+     ],
+     "rolle": "Der spürbare Rückgang signalisiert eine nachlassende Wachstumsdynamik im laufenden Quartal."
+    },
+    "2026-10-08": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)",
+      "Konjunktur & Kapitalverfügbarkeit"
+     ],
+     "rolle": "Wenn Kapital nur in eine Nische fließt, schwächt dies die breite wirtschaftliche Entwicklung."
+    },
+    "2026-10-13": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Als historischer Frühindikator für das Gewinnwachstum des S&P 500 deutet dieser Anstieg auf eine robuste Tech-Nachfrage hin."
+    },
+    "2026-10-15": {
+     "p": -1,
+     "namen": [
+      "US-Einzelhandelsumsätze"
+     ],
+     "rolle": "Nachlassende Konsumlaune droht die US-Konjunktur im Zusammenspiel mit gestrafften Finanzierungsbedingungen abzuwürgen."
+    },
+    "2026-10-20": {
+     "p": -2,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Er sieht darin ein Warnsignal, dass die hohen Zinsen und Finanzierungskosten die US-Wirtschaft ausbremsen."
+    },
+    "2026-10-22": {
+     "p": -1,
+     "namen": [
+      "Atlanta Fed GDPNow"
+     ],
+     "rolle": "Wachsende Sorgen vor einer wirtschaftlichen Flaute drücken einerseits auf die Zinsen, dämpfen aber die Konjunkturzuversicht."
+    },
+    "2026-10-28": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Der Rückgang der Konjunkturschätzungen signalisiert eine spürbare Abkühlung der US-Wirtschaft infolge der straffen Geldpolitik."
+    },
+    "2026-11-02": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Robuste Daten aus dem Industriesektor stützen traditionelle Substanz- und Qualitätswerte."
+    },
+    "2026-11-03": {
+     "p": -1,
+     "namen": [
+      "US-Kreditnachfrage (Loan Officer Survey)"
+     ],
+     "rolle": "Die nachlassende Bereitschaft zur Kreditaufnahme signalisiert konjunkturelle Abkühlung und bremst das Wirtschaftswachstum."
+    },
+    "2026-11-13": {
+     "p": -1,
+     "namen": [
+      "US-Immobilienmarkt"
+     ],
+     "rolle": "Die mangelnde Erschwinglichkeit und hohe Zinsen bremsen den US-Immobiliensektor spürbar aus."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "US-Einzelhandelsdaten"
+     ],
+     "rolle": "Ein widerstandsfähiger US-Konsument hält die konjunkturelle Basis stabil."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "Einkaufsmanagerindex (Flash PMI)"
+     ],
+     "rolle": "Nachlassende Inflationsdaten und abkühlende Dynamik nähren Hoffnungen auf eine Beruhigung der Zinsfront."
+    },
+    "2026-11-24": {
+     "p": -1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Schwächere Einkaufsmanagerindizes deuten auf einen nachlassenden Schwung der US-Wirtschaft hin."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Konsumausgaben (Black Friday)"
+     ],
+     "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
     }
    }
   },
@@ -1943,149 +2103,17 @@
    }
   },
   {
-   "kategorie": "Konjunktur",
+   "kategorie": "Inflation",
    "status": "bestaetigt",
    "tage_anzahl": 16,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-11-24",
-   "name": "Industrie- und Exportdaten (Asien & USA)",
-   "namen": [
-    "Industrie- und Exportdaten (Asien & USA)",
-    "Atlanta-Fed GDPNow-Indikator",
-    "Atlanta-Fed-GDPNow-Schätzung",
-    "Konjunktur & Kapitalverfügbarkeit",
-    "US-Einzelhandelsumsätze",
-    "Atlanta Fed GDPNow"
-   ],
-   "rolle": "Schwächere Einkaufsmanagerindizes deuten auf einen nachlassenden Schwung der US-Wirtschaft hin.",
-   "tage": {
-    "2026-10-01": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Eine robuste Wirtschaft stützt zwar die Umsätze, hält aber auch den Zinsdruck hoch."
-    },
-    "2026-10-05": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Die anstehenden Daten entscheiden kurzfristig über die Richtung des Handelstages."
-    },
-    "2026-10-06": {
-     "p": -1,
-     "namen": [
-      "Atlanta-Fed GDPNow-Indikator"
-     ],
-     "rolle": "Der Rückgang illustriert die abkühlende Wirtschaftsdynamik infolge des restriktiven Zinsniveaus."
-    },
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "Atlanta-Fed-GDPNow-Schätzung"
-     ],
-     "rolle": "Der spürbare Rückgang signalisiert eine nachlassende Wachstumsdynamik im laufenden Quartal."
-    },
-    "2026-10-08": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)",
-      "Konjunktur & Kapitalverfügbarkeit"
-     ],
-     "rolle": "Wenn Kapital nur in eine Nische fließt, schwächt dies die breite wirtschaftliche Entwicklung."
-    },
-    "2026-10-13": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Als historischer Frühindikator für das Gewinnwachstum des S&P 500 deutet dieser Anstieg auf eine robuste Tech-Nachfrage hin."
-    },
-    "2026-10-15": {
-     "p": -1,
-     "namen": [
-      "US-Einzelhandelsumsätze"
-     ],
-     "rolle": "Nachlassende Konsumlaune droht die US-Konjunktur im Zusammenspiel mit gestrafften Finanzierungsbedingungen abzuwürgen."
-    },
-    "2026-10-20": {
-     "p": -2,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Er sieht darin ein Warnsignal, dass die hohen Zinsen und Finanzierungskosten die US-Wirtschaft ausbremsen."
-    },
-    "2026-10-22": {
-     "p": -1,
-     "namen": [
-      "Atlanta Fed GDPNow"
-     ],
-     "rolle": "Wachsende Sorgen vor einer wirtschaftlichen Flaute drücken einerseits auf die Zinsen, dämpfen aber die Konjunkturzuversicht."
-    },
-    "2026-10-28": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Der Rückgang der Konjunkturschätzungen signalisiert eine spürbare Abkühlung der US-Wirtschaft infolge der straffen Geldpolitik."
-    },
-    "2026-11-02": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Robuste Daten aus dem Industriesektor stützen traditionelle Substanz- und Qualitätswerte."
-    },
-    "2026-11-03": {
-     "p": -1,
-     "namen": [
-      "US-Kreditnachfrage (Loan Officer Survey)"
-     ],
-     "rolle": "Die nachlassende Bereitschaft zur Kreditaufnahme signalisiert konjunkturelle Abkühlung und bremst das Wirtschaftswachstum."
-    },
-    "2026-11-13": {
-     "p": -1,
-     "namen": [
-      "US-Immobilienmarkt"
-     ],
-     "rolle": "Die mangelnde Erschwinglichkeit und hohe Zinsen bremsen den US-Immobiliensektor spürbar aus."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "US-Einzelhandelsdaten"
-     ],
-     "rolle": "Ein widerstandsfähiger US-Konsument hält die konjunkturelle Basis stabil."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "Einkaufsmanagerindex (Flash PMI)"
-     ],
-     "rolle": "Nachlassende Inflationsdaten und abkühlende Dynamik nähren Hoffnungen auf eine Beruhigung der Zinsfront."
-    },
-    "2026-11-24": {
-     "p": -1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Schwächere Einkaufsmanagerindizes deuten auf einen nachlassenden Schwung der US-Wirtschaft hin."
-    }
-   }
-  },
-  {
-   "kategorie": "Inflation",
-   "status": "bestaetigt",
-   "tage_anzahl": 15,
-   "erstmals": "2026-10-01",
-   "zuletzt": "2026-11-24",
+   "zuletzt": "2026-11-30",
    "name": "Inflationsdynamik",
    "namen": [
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Ein abklingender Inflationsdruck dämpft die Zinsängste und hilft zyklisch-defensiven Konsumwerten.",
+   "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2191,20 +2219,27 @@
       "Inflationsdynamik"
      ],
      "rolle": "Ein abklingender Inflationsdruck dämpft die Zinsängste und hilft zyklisch-defensiven Konsumwerten."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte."
     }
    }
   },
   {
    "kategorie": "Arbeitsmarkt",
    "status": "bestaetigt",
-   "tage_anzahl": 5,
+   "tage_anzahl": 6,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-11-06",
+   "zuletzt": "2026-11-30",
    "name": "US-Arbeitsmarktdaten",
    "namen": [
     "US-Arbeitsmarktdaten"
    ],
-   "rolle": "Die starken Zahlen zerstreuen Sorgen vor einer abrupten Konjunkturabkühlung, ohne laut Notenbankern sofort neuen Inflationsdruck zu signalisieren.",
+   "rolle": "Der anstehende Arbeitsmarktbericht wird zeigen, ob die Dynamik der US-Wirtschaft weiter kontrolliert nachlässt.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -2240,6 +2275,13 @@
       "US-Arbeitsmarktdaten"
      ],
      "rolle": "Die starken Zahlen zerstreuen Sorgen vor einer abrupten Konjunkturabkühlung, ohne laut Notenbankern sofort neuen Inflationsdruck zu signalisieren."
+    },
+    "2026-11-30": {
+     "p": 0,
+     "namen": [
+      "US-Arbeitsmarktdaten"
+     ],
+     "rolle": "Der anstehende Arbeitsmarktbericht wird zeigen, ob die Dynamik der US-Wirtschaft weiter kontrolliert nachlässt."
     }
    }
   },

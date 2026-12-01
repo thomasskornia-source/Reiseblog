@@ -1,6 +1,69 @@
 {
  "beitraege": [
   {
+   "id": "m7kcYEuaFZg",
+   "titel": "Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?",
+   "datum": "2026-11-30",
+   "zeit": "2026-11-30T14:37:17+00:00",
+   "art": "opening",
+   "score": 35,
+   "pfeil": "hoch",
+   "thema": "Nach einer extrem starken Handelswoche blickt die Wall Street auf eine anstehende Jahresendrallye, gestützt von robusten Black-Friday-Umsätzen und abkühlender Inflation, während Tech-CapEx-Sorgen fortbestehen.",
+   "gesamtstimmung": "Markus Koch bewertet das kurzfristige Börsenumfeld positiv und sieht gute Chancen für Rückenwind bis zum Jahresende. Gleichzeitig warnt er vor überzogenen Erwartungen bei KI-Investitionen und den anhaltenden Zinsanhebungsrisiken der Notenbanken.",
+   "begruendung": "Die kräftige Erholung der Vorwoche, solide Konsumdaten zum Start des Weihnachtsgeschäfts und weltweit nachlassende Inflationsdaten stützen die Marktstimmung spürbar. Dämpfend wirken jedoch die anhaltende Zinsstraffung der Zentralbanken sowie drohende Abwärtsrevisionen bei Halbleitergewinnen durch mögliche Kürzungen der Tech-CapEx.",
+   "indikatoren": [
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Starkes Intraday-Reversal und beste Handelswoche seit Jahren",
+     "pfeil": "hoch",
+     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Deutliche Abkühlung in Europa und Japan",
+     "pfeil": "hoch",
+     "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Konsumausgaben (Black Friday)",
+     "lage": "Überraschend stark, insbesondere im E-Commerce",
+     "pfeil": "hoch",
+     "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Zinsschritte im Dezember fest eingeplant",
+     "pfeil": "runter",
+     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    },
+    {
+     "kategorie": "Arbeitsmarkt",
+     "name": "US-Arbeitsmarktdaten",
+     "lage": "Erwartung einer Abkühlung auf ca. 90.000 Stellen",
+     "pfeil": "seitwaerts",
+     "rolle": "Der anstehende Arbeitsmarktbericht wird zeigen, ob die Dynamik der US-Wirtschaft weiter kontrolliert nachlässt."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Wachsende Sorge vor CapEx-Plateau und Kürzungen",
+     "pfeil": "runter",
+     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
+    }
+   ],
+   "zitate": [
+    "Das Umfeld hat sich geändert.",
+    "Die Messlatte der Erwartungen so hoch hängt."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 142990
+  },
+  {
    "id": "PgpG5KHGWNU",
    "titel": "Tiefs vom Freitag getestet! Ist der Boden nun drin?",
    "datum": "2026-11-25",
@@ -4530,9 +4593,10 @@
   "aXSmdBRy3ZA",
   "xIAZYah8Xbw",
   "PgpG5KHGWNU",
-  "V7Wj-CTJYBQ"
+  "V7Wj-CTJYBQ",
+  "m7kcYEuaFZg"
  ],
- "stand": "2026-11-26T23:25Z",
+ "stand": "2026-12-01T09:36Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
