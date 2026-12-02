@@ -1,6 +1,107 @@
 {
  "beitraege": [
   {
+   "id": "0k_Pihv59vE",
+   "titel": "#155 Tech-Crash: Was ich als Stillhalter jetzt mache",
+   "datum": "2026-11-23",
+   "zeit": "2026-11-23T11:00:35+00:00",
+   "thema": "Alexander Eichhorn reflektiert die Marktentwicklung des Jahres und gibt Einblicke in den Umgang mit hoher Volatilität und Tech-/KI-Aktien für Stillhalter.",
+   "marktlage": "Der Gesamtmarkt zeigt sich nach Volatilitätsspitzen nervös mit starker Panik und Abverkäufen bei KI-Aktien. Historisch und statistisch ist ein hoher VIX bzw. VVIX mittelfristig jedoch ein bullisches Signal für Aktien.",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Positionsgrößen konservativ wählen, um Margin Calls bei starken Volatilitätsspitzen zu vermeiden.",
+     "zahl": "",
+     "begruendung": "Selbst bei gut gewählten Einstiegen können Positionen bei schnellen Marktbewegungen temporär tief ins Minus laufen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Bei Buchverlusten nicht panikartig an schwachen Tagen sofort rollen, sondern zunächst einige Tage abwarten.",
+     "zahl": "2-3 Tage",
+     "begruendung": "Panisches Rollen führt oft zu schlechteren Preisen, während sich Kurse und Volatilität nach wenigen Tagen beruhigen können.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Gefährdete oder tief im Verlust stehende Puts mit längerer Restlaufzeit nach vorne rollen.",
+     "zahl": "",
+     "begruendung": "Durch eine längere Laufzeit lässt sich wieder signifikant Prämie einnehmen und Zeit gewinnen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Hohe Volatilität gezielt zum Verkauf von Puts nutzen, anstatt aktiv Volatilität zu traden.",
+     "zahl": "",
+     "begruendung": "In Phasen hoher impliziter Volatilität winken überdurchschnittlich hohe Prämieneinnahmen bei soliden Basiswerten.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Das Portfolio über mehrere verschiedene Branchen diversifizieren und nicht alles auf einen Sektor setzen.",
+     "zahl": "",
+     "begruendung": "Während Tech-Werte stark einbrechen, bleiben defensive Konsumgüter oder andere Branchen oft stabil.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Gewinnpositionen schließen, um Liquidität und Risikopuffer bei Marktturbulenzen zu schaffen.",
+     "zahl": "",
+     "begruendung": "Das Schließen von Gewinnern entspannt die Margin und reduziert das Gesamtrisiko im Konto.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Wird zur Messung der Marktvolatilität genutzt; Niveaus um 40 gelten historisch als starkes mittelfristiges Kaufsignal für Aktien.",
+     "lage": "erhöht mit schnellen Spikes"
+    },
+    {
+     "name": "VVIX",
+     "art": "Index",
+     "wozu": "Zeigt die Volatilität der Volatilität an und signalisiert in extremen Höhen mittelfristig bullische Wendepunkte.",
+     "lage": "stark angestiegen"
+    },
+    {
+     "name": "VXEQ",
+     "art": "Index",
+     "wozu": "Misst die implizite Volatilität von Einzeltiteln und lag längere Zeit deutlich über dem Index-VIX.",
+     "lage": "zeitweise deutlich über VIX"
+    },
+    {
+     "name": "VIX-Terminstruktur",
+     "art": "Kennzahl",
+     "wozu": "Zeigt Backwardation als Warnsignal für akute Marktanspannung und kurzfristige Abwärtsbewegungen an.",
+     "lage": "zuletzt in Backwardation"
+    },
+    {
+     "name": "Saisonalität",
+     "art": "Kennzahl",
+     "wozu": "Dient der Einschätzung typischer saisonaler Rallyes wie der Thanksgiving- und Jahresendrallye im November und Dezember.",
+     "lage": "saisonal bullisch ab Jahresende"
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Sponsor des Podcasts und Broker für den Optionshandel"
+    },
+    {
+     "name": "Optionsbrief",
+     "wozu": "Eigener Börsendienst von Eichhorn Coaching mit konkreten Stillhalter-Trades"
+    }
+   ],
+   "zitate": [
+    "Tiefpunkt treffen wir nie.",
+    "Die Börse hasst einfach diese Ungewissheit."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 111101
+  },
+  {
    "id": "JFhO5pguIwA",
    "titel": "Nasdaq −5% an einem Tag: Marktanalyse und wo ich jetzt Chancen sehe",
    "datum": "2026-11-22",
@@ -1084,7 +1185,8 @@
   "Op5_Ls61UjE",
   "lA6vmZSQh_E",
   "zOh0_vN-g_U",
-  "JFhO5pguIwA"
+  "JFhO5pguIwA",
+  "0k_Pihv59vE"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1101,5 +1203,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-11-29T15:04Z"
+ "stand": "2026-12-02T00:05Z"
 }
