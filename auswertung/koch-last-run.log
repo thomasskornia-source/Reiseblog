@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   5Yn6BrDTjI0 2026-12-01 Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & I
    521zbGjWIiE 2026-11-30 Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?
    m7kcYEuaFZg 2026-11-30 Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?
    PgpG5KHGWNU 2026-11-25 Tiefs vom Freitag getestet! Ist der Boden nun drin?
@@ -6,7 +7,6 @@ Feed: 15 Videos
    aXSmdBRy3ZA 2026-11-24 Nasdaq 100 gibt 1/3 der Vortagsgewinne ab. Dell mit beeindruckenden Za
    xIAZYah8Xbw 2026-11-24 War die Rally nur ein technischer Bounce?
    MiSISR0ZaxY 2026-11-23 NVIDIA gewinnt 1,3 Billionen US-Dollar an Marktwert | Unfassbare Zeite
-   hTn7stPFO3E 2026-11-23 NVIDIA EXPLODIERT | HUANG ALS CEO ZURÜCK.
 Werte aus: 521zbGjWIiE Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet? 2026-11-30 opening
 gemini-3.8-flash: HTTP 403 {
   "error": {
@@ -40,3 +40,57 @@ gemini-flash-latest: HTTP 403 {
   }
 }
 
+Werte aus: 5Yn6BrDTjI0 Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & Investor Philipp Klöckner 2026-12-01 opening
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
