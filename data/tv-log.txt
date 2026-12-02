@@ -1,9 +1,9 @@
-Quelle ok 7000 Zeichen mit 20:15 https://www.tvinfo.de/tv-programm
+Quelle ok 7000 Zeichen ohne 20:15 https://www.tvinfo.de/tv-programm
 Quelle ok 7000 Zeichen mit 20:15 https://www.tv-programmheute.de/
 Quelle ok 7000 Zeichen mit 20:15 https://www.hoerzu.de/tv-programm/jetzt/
 Quelle fehlt https://www.tv.de/programm/ HTTP Error 403: Forbidden
 Quelle ok 7000 Zeichen mit 20:15 https://programm.ard.de/TV/Programm/Alle-Sender/
-Quelle ok 3132 Zeichen mit 20:15 https://www.ndr.de/fernsehen/programm/index.html
-gemini-3.8-flash: The read operation timed out
-gemini-flash-latest: The read operation timed out
-Gemini-Fehler: gemini-flash-latest: The read operation timed out
+Quelle ok 3188 Zeichen mit 20:15 https://www.ndr.de/fernsehen/programm/index.html
+gemini-3.8-flash: HTTP 503
+7 Sendungen für heute
+Sender heute: ['ARTE', 'Das Erste', 'NDR', 'ZDF'] | fehlend: ['3sat', 'BR', 'SWR', 'WDR', 'hr']
