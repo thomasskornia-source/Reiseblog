@@ -112,29 +112,6 @@
   "stand": "2026-10-10"
  },
  {
-  "id": "events-24d5ee7cc6",
-  "lat": 48.13004,
-  "lon": 11.58291,
-  "rubrik": "events",
-  "titel": "Freie Maschinen",
-  "ort": "Deutsches Museum München",
-  "adresse": "",
-  "datum": "2026-10-12",
-  "datum_bis": "2026-11-29",
-  "zeit": "09:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sonderausstellung im Deutschen Museum zu maschinellen Entwicklungen, Mechanik und technologischen Innovationen.",
-  "tags": [
-   "Kultur",
-   "Familie"
-  ],
-  "thema": "Ausstellung & Museum",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-12"
- },
- {
   "id": "events-76c3a9bd31",
   "lat": 48.15104,
   "lon": 11.46128,
@@ -313,29 +290,6 @@
   "thema": "Familie & Kinder",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-10-17"
- },
- {
-  "id": "events-066a9a7b1c",
-  "lat": 48.13825,
-  "lon": 11.58448,
-  "rubrik": "events",
-  "titel": "Ö_Werkstatt: Moving Materials",
-  "ort": "MaximiliansForum",
-  "adresse": "",
-  "datum": "2026-10-17",
-  "datum_bis": "2026-11-29",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Offene Werkstatt des Kollektivs Raumfragen begleitend zur laufenden Ausstellung im MaximiliansForum.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Ausstellung & Museum",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
   "stand": "2026-10-17"
  },
  {
@@ -611,75 +565,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-10-29"
- },
- {
-  "id": "events-5486372cf5",
-  "rubrik": "events",
-  "titel": "Ahnung einer Utopie",
-  "ort": "Münchner Kammerspiele (TAM TAM Treppenbar)",
-  "adresse": "",
-  "datum": "2026-11-29",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "kostenlos",
-  "dauer": "1 Std. 50 Min.",
-  "kurz": "Konzert, Vortrag und Gespräch mit Frank Apunkt Schneider und Frau Kraushaar über Pop, Widerstand und gesellschaftliche Haltung.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-11-27"
- },
- {
-  "id": "events-7d66152561",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Münchner Poetry Slam-Stadtmeisterschaft 2026",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-11-29",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Wortakrobatik und Dichterwettstreit um den Münchner Meistertitel auf Bühne 1 des Volkstheaters.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-11-28"
- },
- {
-  "id": "events-6d93bca283",
-  "lat": 48.13845,
-  "lon": 11.58272,
-  "rubrik": "events",
-  "titel": "Sensing Sites: Koloniales Gedächtnis in Bayern",
-  "ort": "Münchner Kammerspiele (Habibi Kiosk)",
-  "adresse": "",
-  "datum": "2026-11-29",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "kostenlos",
-  "dauer": "",
-  "kurz": "Diskursabend mit Ibrahima Sene und Holger Stoecker über Wissensordnungen, Sammlungen und koloniale Leerstellen in Bayern.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-11-27"
  },
  {
   "id": "events-788508c842",
@@ -1330,26 +1215,26 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-smillas-gespuer-fuer-schnee",
+  "id": "stream-12-12-12",
   "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
+  "titel": "12 12 12",
+  "ort": "Apple TV",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Sechsteilige Miniserie: Eine Mathematikerin zweifelt am Unfalltod ihres Nachbarn und ermittelt selbst. Ab 11.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Achtteiliger Thriller über einen Bankraub in Zürich auf drei Zeitebenen, mit Anthony Mackie und Jamie Dornan. Seit 13.11.",
   "tags": [
    "Serie",
-   "Krimi",
-   "Thriller"
+   "Thriller",
+   "Krimi"
   ],
-  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
+  "quelle": "ifun.de (Apple TV im November 2026)",
+  "url": "https://tv.apple.com/de",
   "stand": "2026-12-02",
-  "thema": "ARD Mediathek"
+  "thema": "Apple TV"
  },
  {
   "id": "stream-charite-1831",
@@ -1374,72 +1259,6 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-the-devils-hour-staffel-3",
-  "rubrik": "stream",
-  "titel": "The Devil's Hour, Staffel 3",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Britische Mysterythriller-Serie um eine Frau, die jede Nacht um 3:33 Uhr erwacht. Neue Staffel ab 4.12.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Fantasy"
-  ],
-  "quelle": "kino.de (Prime Video Dezember 2026)",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-02",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-12-12-12",
-  "rubrik": "stream",
-  "titel": "12 12 12",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Achtteiliger Thriller über einen Bankraub in Zürich auf drei Zeitebenen, mit Anthony Mackie und Jamie Dornan. Seit 13.11.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "ifun.de (Apple TV im November 2026)",
-  "url": "https://tv.apple.com/de",
-  "stand": "2026-12-02",
-  "thema": "Apple TV"
- },
- {
-  "id": "stream-the-murder-of-jonbenet-ramsey",
-  "rubrik": "stream",
-  "titel": "The Murder of JonBenét Ramsey",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokuserie zum bis heute ungeklärten Fall der 1996 getöteten JonBenét Ramsey. Ab 10.12.",
-  "tags": [
-   "Serie",
-   "Doku",
-   "Krimi"
-  ],
-  "quelle": "Serienjunkies (Netflix Dezember 2026)",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-02",
-  "thema": "Netflix"
- },
- {
   "id": "stream-chinatown",
   "rubrik": "stream",
   "titel": "Chinatown",
@@ -1460,6 +1279,51 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-02",
   "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-dune-part-two",
+  "rubrik": "stream",
+  "titel": "Dune: Part Two",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zweiter Teil der Sci-Fi-Verfilmung: Paul Atreides verbündet sich mit den Fremen und sucht Rache. Ab 10.12.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Abenteuer",
+   "Action"
+  ],
+  "quelle": "kino.de (Prime Video Dezember 2026)",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-02",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-ein-ort-der-sich-zuhause-nennt",
+  "rubrik": "stream",
+  "titel": "Ein Ort, der sich Zuhause nennt",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zwei Filme: Zwei Generationen von Frauen ringen im Kaiserreich um Selbstbestimmung, nach einem Bestseller. Ab 18.12. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-02",
+  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-flow",
@@ -1507,9 +1371,9 @@
   "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-ein-ort-der-sich-zuhause-nennt",
+  "id": "stream-smillas-gespuer-fuer-schnee",
   "rubrik": "stream",
-  "titel": "Ein Ort, der sich Zuhause nennt",
+  "titel": "Smillas Gespür für Schnee",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -1517,11 +1381,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Zwei Filme: Zwei Generationen von Frauen ringen im Kaiserreich um Selbstbestimmung, nach einem Bestseller. Ab 18.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Sechsteilige Miniserie: Eine Mathematikerin zweifelt am Unfalltod ihres Nachbarn und ermittelt selbst. Ab 11.12. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Drama",
-   "Historie"
+   "Serie",
+   "Krimi",
+   "Thriller"
   ],
   "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
   "url": "https://www.ardmediathek.de",
@@ -1529,9 +1393,9 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-dune-part-two",
+  "id": "stream-the-devils-hour-staffel-3",
   "rubrik": "stream",
-  "titel": "Dune: Part Two",
+  "titel": "The Devil's Hour, Staffel 3",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -1539,16 +1403,37 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Zweiter Teil der Sci-Fi-Verfilmung: Paul Atreides verbündet sich mit den Fremen und sucht Rache. Ab 10.12.",
+  "kurz": "Britische Mysterythriller-Serie um eine Frau, die jede Nacht um 3:33 Uhr erwacht. Neue Staffel ab 4.12.",
   "tags": [
-   "Film",
-   "Sci-Fi",
-   "Abenteuer",
-   "Action"
+   "Serie",
+   "Thriller",
+   "Fantasy"
   ],
   "quelle": "kino.de (Prime Video Dezember 2026)",
   "url": "https://www.primevideo.com",
   "stand": "2026-12-02",
   "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-the-murder-of-jonbenet-ramsey",
+  "rubrik": "stream",
+  "titel": "The Murder of JonBenét Ramsey",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokuserie zum bis heute ungeklärten Fall der 1996 getöteten JonBenét Ramsey. Ab 10.12.",
+  "tags": [
+   "Serie",
+   "Doku",
+   "Krimi"
+  ],
+  "quelle": "Serienjunkies (Netflix Dezember 2026)",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-02",
+  "thema": "Netflix"
  }
 ]
