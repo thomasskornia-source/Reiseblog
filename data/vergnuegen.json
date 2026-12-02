@@ -1437,6 +1437,66 @@
   "thema": "Netflix"
  },
  {
+  "id": "tv-a9febcb29c",
+  "rubrik": "tv",
+  "titel": "Der Kommissar und der See - In besseren Kreisen",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Gesamtlaufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-02",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-cd85dddb01",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die Kanarischen Inseln - Felsenküste und Vulkane",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-02",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über Felsenküsten und Vulkane der Kanaren (45 Min.). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-02",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-501ecb64d8",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die Kanarischen Inseln - Nebelwald und Wüsten",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über Nebelwälder und Wüsten der Kanaren (45 Min.). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-02",
+  "thema": "NDR"
+ },
+ {
   "id": "tv-df5f732f55",
   "rubrik": "tv",
   "titel": "Mit offenen Karten - Im Fokus",
@@ -1477,26 +1537,6 @@
   "thema": "ARTE"
  },
  {
-  "id": "tv-425127cab7",
-  "rubrik": "tv",
-  "titel": "Wissen vor acht - Erde",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-02",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kurzes Wissensmagazin über Umwelt und Natur (Dauer: 5 Min.). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-02",
-  "thema": "Das Erste"
- },
- {
   "id": "tv-10ca98bdc2",
   "rubrik": "tv",
   "titel": "Sportschau",
@@ -1517,63 +1557,23 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-501ecb64d8",
+  "id": "tv-425127cab7",
   "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die Kanarischen Inseln - Nebelwald und Wüsten",
-  "ort": "NDR",
+  "titel": "Wissen vor acht - Erde",
+  "ort": "Das Erste",
   "adresse": "",
   "datum": "2026-12-02",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "19:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Naturdokumentation über Nebelwälder und Wüsten der Kanaren (45 Min.). Programm kann sich ändern.",
+  "kurz": "Kurzes Wissensmagazin über Umwelt und Natur (Dauer: 5 Min.). Programm kann sich ändern.",
   "tags": [
    "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-02",
-  "thema": "NDR"
- },
- {
-  "id": "tv-cd85dddb01",
-  "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die Kanarischen Inseln - Felsenküste und Vulkane",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-02",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über Felsenküsten und Vulkane der Kanaren (45 Min.). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-02",
-  "thema": "NDR"
- },
- {
-  "id": "tv-a9febcb29c",
-  "rubrik": "tv",
-  "titel": "Der Kommissar und der See - In besseren Kreisen",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-02",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimi mit einer Gesamtlaufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "url": "https://www.daserste.de/",
   "stand": "2026-12-02",
-  "thema": "ZDF"
+  "thema": "Das Erste"
  }
 ]
