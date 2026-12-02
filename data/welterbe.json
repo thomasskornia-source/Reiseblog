@@ -90,5 +90,22 @@
    "titel": "Wikipedia: Hạ Long Bay",
    "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
   }
+ },
+ {
+  "id": "bamberg",
+  "date": "2026-12-02",
+  "titel": "Die Altstadt von Bamberg",
+  "ort": "Bamberg, Oberfranken",
+  "land": "Deutschland",
+  "seit": 1993,
+  "kurz": "Eine Stadt auf sieben Hügeln mit Dom, Klein Venedig und Gärtnerviertel.",
+  "text": "Bamberg in Oberfranken ist eine Stadt, die man am besten zu Fuß entdeckt. Wer durch die Gassen schlendert, sieht Fachwerkhäuser, Barockpaläste und Kirchtürme, die über den Dächern aufragen. Die Altstadt ist erstaunlich unversehrt durch die Jahrhunderte gekommen, und genau das macht sie so besonders.\n\nDer Anfang liegt vor gut tausend Jahren: Kaiser Heinrich der Zweite machte Bamberg im Jahr 1007 zum Sitz eines neuen Bistums und wollte aus der Stadt ein zweites Rom machen. Wie Rom soll sie auf sieben Hügeln liegen, und tatsächlich schmiegen sich Kirchen und Klöster an die Hänge. Der Kaiserdom mit dem berühmten Bamberger Reiter, einer rätselhaften Steinfigur eines Reiters, wurde im dreizehnten Jahrhundert geweiht.\n\nDie Altstadt besteht aus drei Teilen, die ihren eigenen Charakter haben. Die Bergstadt mit Dom und Residenz war das Reich der Bischöfe. Die Inselstadt zwischen den Armen der Regnitz war das Viertel der Bürger und Kaufleute, mit dem Alten Rathaus, das mitten im Fluss auf einer künstlichen Insel steht, und dem Fischerviertel, das man Klein Venedig nennt. Und die Gärtnerstadt zeigt bis heute, wie Gärtner hier Gemüse anbauten, zum Beispiel Zwiebeln, und Bamberg dadurch zu Wohlstand kam.\n\nDie UNESCO nahm die Altstadt von Bamberg im Jahr 1993 ins Welterbe auf. Sie würdigt, dass hier mittelalterlicher Städtebau und die Baukunst späterer Jahrhunderte so gut erhalten nebeneinander stehen. Zum Abschluss ein Tipp: ein Rauchbier, die Spezialität der Stadt.",
+  "sprech": "Das UNESCO-Welterbe der Woche: Die Altstadt von Bamberg. Bamberg in Oberfranken ist eine Stadt, die man am besten zu Fuß entdeckt. Wer durch die Gassen schlendert, sieht Fachwerkhäuser, Barockpaläste und Kirchtürme, die über den Dächern aufragen. Die Altstadt ist erstaunlich unversehrt durch die Jahrhunderte gekommen, und genau das macht sie so besonders. Der Anfang liegt vor gut tausend Jahren: Kaiser Heinrich der Zweite machte Bamberg im Jahr eintausendsieben zum Sitz eines neuen Bistums und wollte aus der Stadt ein zweites Rom machen. Wie Rom soll sie auf sieben Hügeln liegen, und tatsächlich schmiegen sich Kirchen und Klöster an die Hänge. Der Kaiserdom mit dem berühmten Bamberger Reiter, einer rätselhaften Steinfigur eines Reiters, wurde im dreizehnten Jahrhundert geweiht. Die Altstadt besteht aus drei Teilen, die ihren eigenen Charakter haben. Die Bergstadt mit Dom und Residenz war das Reich der Bischöfe. Die Inselstadt zwischen den Armen der Regnitz war das Viertel der Bürger und Kaufleute, mit dem Alten Rathaus, das mitten im Fluss auf einer künstlichen Insel steht, und dem Fischerviertel, das man Klein Venedig nennt. Und die Gärtnerstadt zeigt bis heute, wie Gärtner hier Gemüse anbauten, zum Beispiel Zwiebeln, und Bamberg dadurch zu Wohlstand kam. Die UNESCO nahm die Altstadt von Bamberg im Jahr neunzehnhundertdreiundneunzig ins Welterbe auf. Sie würdigt, dass hier mittelalterlicher Städtebau und die Baukunst späterer Jahrhunderte so gut erhalten nebeneinander stehen. Zum Abschluss ein Tipp: ein Rauchbier, die Spezialität der Stadt.",
+  "lat": 49.8917,
+  "lon": 10.8917,
+  "quelle": {
+   "titel": "Wikipedia: Altstadt von Bamberg",
+   "url": "https://de.wikipedia.org/wiki/Altstadt_von_Bamberg"
+  }
  }
 ]
