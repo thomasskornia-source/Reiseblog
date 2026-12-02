@@ -886,5 +886,32 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-jw-arte-filme",
+  "rubrik": "stream",
+  "name": "JustWatch: Neu bei ARTE (Filme)",
+  "url": "https://www.justwatch.com/de/Anbieter/arte/Neu/Filme",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-kino-prime-dez",
+  "rubrik": "stream",
+  "name": "kino.de: Neu auf Prime Video Dezember 2026",
+  "url": "https://www.kino.de/streaming/neu-auf-amazon-prime-filme-und-serien-im-november-2026--01K1GE7C7SP1VP4TK1R9C8HXP4",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-sj-netflix-dez2",
+  "rubrik": "stream",
+  "name": "Serienjunkies: Netflix Dezember 2026 (Übersicht)",
+  "url": "https://www.serienjunkies.de/buzz/netflix-serien-filme-dezember-2026-128489.html",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]

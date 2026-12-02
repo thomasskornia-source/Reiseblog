@@ -1330,9 +1330,9 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-ard-crime-time-der-skrupellose-apotheker",
+  "id": "stream-smillas-gespuer-fuer-schnee",
   "rubrik": "stream",
-  "titel": "ARD Crime Time: Der skrupellose Apotheker",
+  "titel": "Smillas Gespür für Schnee",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -1340,107 +1340,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "True-Crime-Serie über den Bottroper Apotheker, der Krebsmedikamente streckte. Ab 16.12. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Doku",
-   "Krimi"
-  ],
-  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-01",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-das-vergessen-spurlos-im-moor",
-  "rubrik": "stream",
-  "titel": "Das Vergessen – Spurlos im Moor",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimiserie: Eine Dorfpolizistin mit Alzheimer ermittelt in einem brisanten Mordfall. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-01",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-das-verschwundene-kind",
-  "rubrik": "stream",
-  "titel": "Das verschwundene Kind",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "2027-10-09",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama mit Julia Koschitz: die Suche nach einem als schwierig abgestempelten Jungen. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama"
-  ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-01",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-die-are-morde-staffel-2",
-  "rubrik": "stream",
-  "titel": "Die Åre-Morde, Staffel 2",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zweite Staffel der schwedischen Krimiserie. Start 20.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Sechsteilige Miniserie: Eine Mathematikerin zweifelt am Unfalltod ihres Nachbarn und ermittelt selbst. Ab 11.12. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
    "Krimi",
    "Thriller"
   ],
-  "quelle": "serienjunkies.de (Netflix Dezember 2026)",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-01",
-  "thema": "Netflix"
+  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-02",
+  "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-ein-ganz-grosses-ding",
+  "id": "stream-charite-1831",
   "rubrik": "stream",
-  "titel": "Ein ganz großes Ding",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "2027-08-15",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Komödie mit Silke Bodenbender: Eine Kleinstadt wehrt sich gegen indische IT-Experten.",
-  "tags": [
-   "Film",
-   "Komödie"
-  ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-01",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-im-rausch-stell-dich-deiner-sucht",
-  "rubrik": "stream",
-  "titel": "Im Rausch – Stell Dich Deiner Sucht!",
+  "titel": "Charité 1831",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -1448,20 +1362,65 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Doku-Serie: Fünf Menschen mit Verhaltenssüchten wie Shopping oder Social Media suchen einen Ausweg. Ab 8.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Berlin 1831, die Cholera wütet: Eine junge Frau kämpft als Mann verkleidet um einen Platz in der Medizin. Ab 18.12. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
-   "Doku"
+   "Drama",
+   "Historie"
   ],
   "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
   "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-krampus",
+  "id": "stream-the-devils-hour-staffel-3",
   "rubrik": "stream",
-  "titel": "Krampus",
+  "titel": "The Devil's Hour, Staffel 3",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Britische Mysterythriller-Serie um eine Frau, die jede Nacht um 3:33 Uhr erwacht. Neue Staffel ab 4.12.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Fantasy"
+  ],
+  "quelle": "kino.de (Prime Video Dezember 2026)",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-02",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-12-12-12",
+  "rubrik": "stream",
+  "titel": "12 12 12",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Achtteiliger Thriller über einen Bankraub in Zürich auf drei Zeitebenen, mit Anthony Mackie und Jamie Dornan. Seit 13.11.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "ifun.de (Apple TV im November 2026)",
+  "url": "https://tv.apple.com/de",
+  "stand": "2026-12-02",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-the-murder-of-jonbenet-ramsey",
+  "rubrik": "stream",
+  "titel": "The Murder of JonBenét Ramsey",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -1469,21 +1428,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Weihnachts-Horrorkomödie: Eine zerstrittene Familie wird vom düsteren Gegenspieler des Nikolaus heimgesucht. Ab 10.12. Verfügbarkeit bitte prüfen.",
+  "kurz": "Dokuserie zum bis heute ungeklärten Fall der 1996 getöteten JonBenét Ramsey. Ab 10.12.",
   "tags": [
-   "Film",
-   "Horror",
-   "Komödie"
+   "Serie",
+   "Doku",
+   "Krimi"
   ],
-  "quelle": "serienjunkies.de (Netflix Dezember 2026)",
+  "quelle": "Serienjunkies (Netflix Dezember 2026)",
   "url": "https://www.netflix.com/de",
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "thema": "Netflix"
  },
  {
-  "id": "stream-portobello",
+  "id": "stream-chinatown",
   "rubrik": "stream",
-  "titel": "Portobello",
+  "titel": "Chinatown",
   "ort": "ARTE Mediathek",
   "adresse": "",
   "datum": "",
@@ -1491,21 +1450,44 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Miniserie von Marco Bellocchio über einen italienischen Justiz- und Medienskandal. Verfügbarkeit bitte prüfen.",
+  "kurz": "Roman Polanskis Noir-Klassiker (1974): Ein Privatdetektiv gerät in Los Angeles in eine Wasser- und Korruptionsaffäre. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Drama",
-   "Historie"
+   "Film",
+   "Krimi",
+   "Thriller"
   ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
+  "quelle": "JustWatch: Neu bei ARTE (Filme)",
   "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "thema": "ARTE Mediathek"
  },
  {
-  "id": "stream-wer-ohne-schuld-ist",
+  "id": "stream-flow",
   "rubrik": "stream",
-  "titel": "Wer ohne Schuld ist",
+  "titel": "Flow",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Animationsfilm ohne Dialoge: Eine Katze und andere Tiere überleben auf einem Boot eine große Flut. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Fantasy",
+   "Abenteuer",
+   "Familie"
+  ],
+  "quelle": "JustWatch: Neu bei ARTE (Filme)",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-02",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-nuernberg-45",
+  "rubrik": "stream",
+  "titel": "Nürnberg 45 – Im Angesicht des Bösen",
   "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
@@ -1513,37 +1495,60 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Drama um einen Kindergärtner, der unter Mordverdacht gerät (2024). Verfügbarkeit bitte prüfen.",
+  "kurz": "Film über die Nürnberger Prozesse nach dem Zweiten Weltkrieg. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Drama",
-   "Thriller"
+   "Historie",
+   "Doku"
   ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
+  "quelle": "JustWatch: Neu bei 3sat",
   "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-z-anatomie-eines-politischen-mordes",
+  "id": "stream-ein-ort-der-sich-zuhause-nennt",
   "rubrik": "stream",
-  "titel": "Z – Anatomie eines politischen Mordes",
-  "ort": "ARTE Mediathek",
+  "titel": "Ein Ort, der sich Zuhause nennt",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
-  "datum_bis": "2027-03-31",
+  "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Politthriller von Costa-Gavras (1968) über die Vertuschung eines politischen Mordes; Klassiker des Genres.",
+  "kurz": "Zwei Filme: Zwei Generationen von Frauen ringen im Kaiserreich um Selbstbestimmung, nach einem Bestseller. Ab 18.12. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Thriller",
+   "Drama",
    "Historie"
   ],
-  "quelle": "filmdienst.de (Sehenswert in Mediatheken)",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-01",
-  "thema": "ARTE Mediathek"
+  "quelle": "ARD Presseportal (Mediathek-Highlights Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-02",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-dune-part-two",
+  "rubrik": "stream",
+  "titel": "Dune: Part Two",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zweiter Teil der Sci-Fi-Verfilmung: Paul Atreides verbündet sich mit den Fremen und sucht Rache. Ab 10.12.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Abenteuer",
+   "Action"
+  ],
+  "quelle": "kino.de (Prime Video Dezember 2026)",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-02",
+  "thema": "Amazon Prime"
  }
 ]
