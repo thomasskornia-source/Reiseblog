@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   yhXKHET9oVc 2026-12-03 Bitcoin stürzt ab. Sicherheitsbedenken nehmen deutlich zu!
    yW6AfV3qvBQ 2026-12-02 KI-Bounce pausiert. Marvell und NVIDIA-Nachwehen belasten.
    4-SXZs2tOO0 2026-12-02 Markus Koch | Wall Street is live!
    5Yn6BrDTjI0 2026-12-01 Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & I
@@ -6,40 +7,6 @@ Feed: 15 Videos
    m7kcYEuaFZg 2026-11-30 Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?
    PgpG5KHGWNU 2026-11-25 Tiefs vom Freitag getestet! Ist der Boden nun drin?
    V7Wj-CTJYBQ 2026-11-25 Historischer Thanksgiving-Schock. Hält die Wall Street dem Druck stand
-   aXSmdBRy3ZA 2026-11-24 Nasdaq 100 gibt 1/3 der Vortagsgewinne ab. Dell mit beeindruckenden Za
-Werte aus: 521zbGjWIiE Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet? 2026-11-30 opening
-gemini-3.8-flash: HTTP 403 {
-  "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
-}
-
-gemini-3.7-flash: HTTP 403 {
-  "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
-}
-
-gemini-flash-latest: HTTP 403 {
-  "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
-}
-
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 403 {
-  "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
-}
-
 Werte aus: 5Yn6BrDTjI0 Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & Investor Philipp Klöckner 2026-12-01 opening
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -57,10 +24,14 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-gemini-3.7-flash: HTTP 429 {
+gemini-3.7-flash: HTTP 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 gemini-3.7-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -91,6 +62,43 @@ gemini-flash-latest: HTTP 503 {
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
 Werte aus: yW6AfV3qvBQ KI-Bounce pausiert. Marvell und NVIDIA-Nachwehen belasten. 2026-12-02 opening
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+Werte aus: 4-SXZs2tOO0 Markus Koch | Wall Street is live! 2026-12-02 opening
 gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
@@ -119,7 +127,7 @@ gemini-flash-latest: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
-Werte aus: 4-SXZs2tOO0 Markus Koch | Wall Street is live! 2026-12-02 opening
+Werte aus: yhXKHET9oVc Bitcoin stürzt ab. Sicherheitsbedenken nehmen deutlich zu! 2026-12-03 opening
 gemini-3.8-flash: HTTP 429 {
   "error": {
     "code": 429,
