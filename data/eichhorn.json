@@ -1,6 +1,39 @@
 {
  "beitraege": [
   {
+   "id": "ZA9DABpBe-M",
+   "titel": "#Future-#Option ausgeübt: Diese Falle kennen viele nicht",
+   "datum": "2026-11-25",
+   "zeit": "2026-11-25T14:29:41+00:00",
+   "thema": "Risiken und Besonderheiten bei der physischen Andienung von Future-Optionen im Vergleich zu Rohstoff-ETCs.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Bei Future-Optionen zwingend auf den Last Trading Day des Basiswerts achten, um physische Andienungen oder Zwangsliquidationen zu vermeiden.",
+     "zahl": "30 Tage",
+     "begruendung": "Broker können den Future bereits vor dem tatsächlichen Verfall zwangsliquidieren, falls es zur physischen Einbuchung kommt.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Einsteiger sollten im Rohstoffbereich vorerst auf Rohstoff-ETCs statt auf direkte Future-Optionen setzen.",
+     "zahl": "100",
+     "begruendung": "ETCs besitzen als Wertpapier einen vertrauteren Multiplikator von 100 und verfallen nicht terminlich wie Future-Kontrakte.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "Beim Future passt da wirklich auf.",
+    "Im Zweifel, wenn Anfänger seid, fangt eher mal mit Rohstoff-ETCs an."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 6541
+  },
+  {
    "id": "0k_Pihv59vE",
    "titel": "#155 Tech-Crash: Was ich als Stillhalter jetzt mache",
    "datum": "2026-11-23",
@@ -1186,7 +1219,8 @@
   "lA6vmZSQh_E",
   "zOh0_vN-g_U",
   "JFhO5pguIwA",
-  "0k_Pihv59vE"
+  "0k_Pihv59vE",
+  "ZA9DABpBe-M"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1203,5 +1237,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-02T00:05Z"
+ "stand": "2026-12-04T06:13Z"
 }
