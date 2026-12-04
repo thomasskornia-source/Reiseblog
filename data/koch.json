@@ -64,6 +64,69 @@
    "tokens": 141748
   },
   {
+   "id": "yW6AfV3qvBQ",
+   "titel": "KI-Bounce pausiert. Marvell und NVIDIA-Nachwehen belasten.",
+   "datum": "2026-12-02",
+   "zeit": "2026-12-02T14:54:58+00:00",
+   "art": "opening",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Uneinheitlicher Börsenauftakt mit Kursdruck bei Tech-Werten nach gemischten Quartalszahlen, wieder steigenden Anleiherenditen und robusten Arbeitsmarktdaten.",
+   "gesamtstimmung": "Markus Koch blickt vorsichtig und verhalten auf das Börsengeschehen, da Gewinnmitnahmen im Technologiesektor und Sorgen vor anhaltendem Zinshoch die Stimmung belasten. Gleichzeitig wecken steigende Renditen und saisonale Parallelen zu 2018 Nervosität vor den anstehenden Arbeitsmarktdaten und der Notenbanksitzung.",
+   "begruendung": "Belastend wirken vor allem der wieder anziehende Renditedruck bei US-Staatsanleihen und enttäuschte Erwartungen an Margen und Ausblicke diverser Tech-Unternehmen. Aufhellende Impulse fehlen abseits des stabilen Dow Jones weitgehend, während auch der steigende Ölpreis für Verunsicherung sorgt.",
+   "indikatoren": [
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "wieder spürbar angestiegen, 10-jährige Rendite über 5 %",
+     "pfeil": "runter",
+     "rolle": "Steigende Renditen setzen insbesondere wachstumsstarke Technologiewerte unter Abgabedruck."
+    },
+    {
+     "kategorie": "Arbeitsmarkt",
+     "name": "US-Arbeitsmarktdaten",
+     "lage": "JOLTS und Frühindikatoren signalisieren unerwartet hohe Arbeitskräftenachfrage",
+     "pfeil": "runter",
+     "rolle": "Ein zu robuster Arbeitsmarkt schürt Ängste vor einer restriktiveren Zinspolitik der Federal Reserve."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Zinssorgen rücken vor der Notenbanksitzung wieder verstärkt in den Fokus",
+     "pfeil": "runter",
+     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Erinnerungen an den schwachen Dezember 2018 werden wach",
+     "pfeil": "runter",
+     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
+    },
+    {
+     "kategorie": "Öl & Rohstoffe",
+     "name": "Öl- und Dieselpreise",
+     "lage": "Brent-Öl zieht an, russische Raffinerieausfälle belasten",
+     "pfeil": "runter",
+     "rolle": "Hohe Energiekosten bergen neue Inflationsrisiken und verunsichern die Rentenmärkte."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Q3-Gewinnschätzungen",
+     "lage": "Ergebnisse solide, aber Margenschwäche und verhaltene Ausblicke belasten",
+     "pfeil": "runter",
+     "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen."
+    }
+   ],
+   "zitate": [
+    "Wir haben eine uneinheitliche Tendenz vor dem Handelsstart",
+    "Wir haben keine Ertragsblase, wir haben vor allen Dingen eine Margenblase"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 127912
+  },
+  {
    "id": "5Yn6BrDTjI0",
    "titel": "Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & Investor Philipp Klöckner",
    "datum": "2026-12-01",
@@ -4715,9 +4778,10 @@
   "V7Wj-CTJYBQ",
   "m7kcYEuaFZg",
   "5Yn6BrDTjI0",
-  "yhXKHET9oVc"
+  "yhXKHET9oVc",
+  "yW6AfV3qvBQ"
  ],
- "stand": "2026-12-04T10:54Z",
+ "stand": "2026-12-04T11:33Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

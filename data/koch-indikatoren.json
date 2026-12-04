@@ -277,9 +277,9 @@
   {
    "kategorie": "Öl & Rohstoffe",
    "status": "bestaetigt",
-   "tage_anzahl": 32,
+   "tage_anzahl": 33,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-11-25",
+   "zuletzt": "2026-12-02",
    "name": "Öl- und Dieselpreise",
    "namen": [
     "Öl- und Dieselpreise",
@@ -288,7 +288,7 @@
     "Kupferpreise",
     "Rohstoff- und Kupferpreise"
    ],
-   "rolle": "Schwache Rohstoffe deuten zwar auf Disinflation hin, wecken aber gleichzeitig Befürchtungen einer Wachstumsabkühlung.",
+   "rolle": "Hohe Energiekosten bergen neue Inflationsrisiken und verunsichern die Rentenmärkte.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -514,6 +514,230 @@
       "Rohstoff- und Kupferpreise"
      ],
      "rolle": "Schwache Rohstoffe deuten zwar auf Disinflation hin, wecken aber gleichzeitig Befürchtungen einer Wachstumsabkühlung."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Öl- und Dieselpreise"
+     ],
+     "rolle": "Hohe Energiekosten bergen neue Inflationsrisiken und verunsichern die Rentenmärkte."
+    }
+   }
+  },
+  {
+   "kategorie": "Anleihen & Renditen",
+   "status": "bestaetigt",
+   "tage_anzahl": 29,
+   "erstmals": "2026-10-01",
+   "zuletzt": "2026-12-03",
+   "name": "US-Staatsanleiherenditen",
+   "namen": [
+    "US-Staatsanleiherenditen"
+   ],
+   "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck.",
+   "tage": {
+    "2026-10-01": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Hohe Renditen setzen die breite Aktienbewertung und insbesondere Finanzwerte kontinuierlich unter Druck."
+    },
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen entlasten die Aktienmärkte und verringern den Refinanzierungsdruck."
+    },
+    "2026-10-05": {
+     "p": 0,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Hohe Renditen belasten zinssensible Branchen und deckeln das Aufwärtspotenzial am breiten Markt."
+    },
+    "2026-10-06": {
+     "p": 0,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die hohen Renditen der 10-jährigen Staatsanleihen setzen insbesondere zinssensible Marktsegmente unter Druck."
+    },
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die Renditeentwicklung gilt als zentraler Bremsklotz, dessen Entspannung zwingend für eine breite Erholung nötig ist."
+    },
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen nehmen Druck von den Aktienbewertungen und beruhigen die Zinsangst der Anleger."
+    },
+    "2026-10-09": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen nehmen den Druck von den Aktienmärkten und begünstigen eine breitere Markterholung."
+    },
+    "2026-10-12": {
+     "p": 0,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Höhere Renditen belasten Hypothekengeschäft und Anleiheportfolios der Banken."
+    },
+    "2026-10-13": {
+     "p": 2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Der Rückzug von den Renditespitzen nimmt etwas Druck vom Aktienmarkt, insbesondere vor den anstehenden Verbraucherpreisen."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Steigende Renditen setzen Bewertungsniveaus unter Druck und sorgen für unmittelbaren Gegenwind an den Aktienmärkten."
+    },
+    "2026-10-15": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen dienen Koch als effektive Absicherung gegen Verluste am schwächelnden Aktienmarkt."
+    },
+    "2026-10-16": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen langlaufender Staatsanleihen nehmen Bewertungsdruck vom Aktienmarkt und wirken entlastend."
+    },
+    "2026-10-20": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die nachlassende Aufwärtsdynamik bei den Renditen nimmt vorerst Druck von den Aktienmärkten."
+    },
+    "2026-10-22": {
+     "p": 2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen bringen Entlastung für Software-, Immobilien- und Bauwerte und wirken als Stoßdämpfer."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die Renditen verharrten auf hohem Niveau seitwärts und standen heute nicht im unmittelbaren Fokus der Marktteilnehmer."
+    },
+    "2026-10-28": {
+     "p": -2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Der Financial Conditions Index zeigt ein strafferes Finanzumfeld, das zunehmend Wirtschaftsbereiche abwürgt, die für die Inflation gar nicht verantwortlich sind."
+    },
+    "2026-10-30": {
+     "p": 0,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Obwohl sinkende Renditen Aktien stützen sollten, reagierte der Markt bislang kaum positiv darauf."
+    },
+    "2026-11-02": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Zinsen an den Anleihemärkten nehmen Bewertungsdruck von den Aktienindizes."
+    },
+    "2026-11-04": {
+     "p": 2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Kapitalmarktzinsen entlasten die Bewertungen am Gesamtmarkt spürbar."
+    },
+    "2026-11-05": {
+     "p": 2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Sinkende Renditen bieten eine gewisse Zinsentlastung, spiegeln aber vor allem Risikoaversion und Eindeckungen von Short-Positionen wider."
+    },
+    "2026-11-12": {
+     "p": -3,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Anziehende Renditen der zehnjährigen Anleihen belasten die Bewertung am Aktienmarkt."
+    },
+    "2026-11-13": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Höhere Renditen erhöhen den Druck auf Aktienbewertungen und signalisieren Skepsis der Anleihemärkte gegenüber der US-Finanzpolitik."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Dass Renditen bei fallenden Aktienkursen nicht sinken, spiegelt die anhaltende Sorge vor einer straffen Zinspolitik der Fed wider."
+    },
+    "2026-11-17": {
+     "p": -2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Hohe Zinsen und restriktive Töne einzelner Notenbanker belasten weiterhin die Bewertungen von Wachstumsaktien."
+    },
+    "2026-11-20": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Der Renditeeinbruch spiegelt eine Flucht in sichere Häfen und wachsende Rezessionsängste wider."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Rückläufige Kapitalmarktzinsen nehmen den Druck von den Aktienbewertungen."
+    },
+    "2026-11-24": {
+     "p": 1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die etwas nachgebenden Renditen stützen defensive Sektoren und den klassischen Dow Jones leicht ab."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Steigende Renditen setzen insbesondere wachstumsstarke Technologiewerte unter Abgabedruck."
+    },
+    "2026-12-03": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck."
     }
    }
   },
@@ -749,216 +973,6 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne."
-    }
-   }
-  },
-  {
-   "kategorie": "Anleihen & Renditen",
-   "status": "bestaetigt",
-   "tage_anzahl": 28,
-   "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-03",
-   "name": "US-Staatsanleiherenditen",
-   "namen": [
-    "US-Staatsanleiherenditen"
-   ],
-   "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck.",
-   "tage": {
-    "2026-10-01": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Hohe Renditen setzen die breite Aktienbewertung und insbesondere Finanzwerte kontinuierlich unter Druck."
-    },
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen entlasten die Aktienmärkte und verringern den Refinanzierungsdruck."
-    },
-    "2026-10-05": {
-     "p": 0,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Hohe Renditen belasten zinssensible Branchen und deckeln das Aufwärtspotenzial am breiten Markt."
-    },
-    "2026-10-06": {
-     "p": 0,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Die hohen Renditen der 10-jährigen Staatsanleihen setzen insbesondere zinssensible Marktsegmente unter Druck."
-    },
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Die Renditeentwicklung gilt als zentraler Bremsklotz, dessen Entspannung zwingend für eine breite Erholung nötig ist."
-    },
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen nehmen Druck von den Aktienbewertungen und beruhigen die Zinsangst der Anleger."
-    },
-    "2026-10-09": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen nehmen den Druck von den Aktienmärkten und begünstigen eine breitere Markterholung."
-    },
-    "2026-10-12": {
-     "p": 0,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Höhere Renditen belasten Hypothekengeschäft und Anleiheportfolios der Banken."
-    },
-    "2026-10-13": {
-     "p": 2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Der Rückzug von den Renditespitzen nimmt etwas Druck vom Aktienmarkt, insbesondere vor den anstehenden Verbraucherpreisen."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Steigende Renditen setzen Bewertungsniveaus unter Druck und sorgen für unmittelbaren Gegenwind an den Aktienmärkten."
-    },
-    "2026-10-15": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen dienen Koch als effektive Absicherung gegen Verluste am schwächelnden Aktienmarkt."
-    },
-    "2026-10-16": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen langlaufender Staatsanleihen nehmen Bewertungsdruck vom Aktienmarkt und wirken entlastend."
-    },
-    "2026-10-20": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Die nachlassende Aufwärtsdynamik bei den Renditen nimmt vorerst Druck von den Aktienmärkten."
-    },
-    "2026-10-22": {
-     "p": 2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen bringen Entlastung für Software-, Immobilien- und Bauwerte und wirken als Stoßdämpfer."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Die Renditen verharrten auf hohem Niveau seitwärts und standen heute nicht im unmittelbaren Fokus der Marktteilnehmer."
-    },
-    "2026-10-28": {
-     "p": -2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Der Financial Conditions Index zeigt ein strafferes Finanzumfeld, das zunehmend Wirtschaftsbereiche abwürgt, die für die Inflation gar nicht verantwortlich sind."
-    },
-    "2026-10-30": {
-     "p": 0,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Obwohl sinkende Renditen Aktien stützen sollten, reagierte der Markt bislang kaum positiv darauf."
-    },
-    "2026-11-02": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Zinsen an den Anleihemärkten nehmen Bewertungsdruck von den Aktienindizes."
-    },
-    "2026-11-04": {
-     "p": 2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Kapitalmarktzinsen entlasten die Bewertungen am Gesamtmarkt spürbar."
-    },
-    "2026-11-05": {
-     "p": 2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Sinkende Renditen bieten eine gewisse Zinsentlastung, spiegeln aber vor allem Risikoaversion und Eindeckungen von Short-Positionen wider."
-    },
-    "2026-11-12": {
-     "p": -3,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Anziehende Renditen der zehnjährigen Anleihen belasten die Bewertung am Aktienmarkt."
-    },
-    "2026-11-13": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Höhere Renditen erhöhen den Druck auf Aktienbewertungen und signalisieren Skepsis der Anleihemärkte gegenüber der US-Finanzpolitik."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Dass Renditen bei fallenden Aktienkursen nicht sinken, spiegelt die anhaltende Sorge vor einer straffen Zinspolitik der Fed wider."
-    },
-    "2026-11-17": {
-     "p": -2,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Hohe Zinsen und restriktive Töne einzelner Notenbanker belasten weiterhin die Bewertungen von Wachstumsaktien."
-    },
-    "2026-11-20": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Der Renditeeinbruch spiegelt eine Flucht in sichere Häfen und wachsende Rezessionsängste wider."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Rückläufige Kapitalmarktzinsen nehmen den Druck von den Aktienbewertungen."
-    },
-    "2026-11-24": {
-     "p": 1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Die etwas nachgebenden Renditen stützen defensive Sektoren und den klassischen Dow Jones leicht ab."
-    },
-    "2026-12-03": {
-     "p": -1,
-     "namen": [
-      "US-Staatsanleiherenditen"
-     ],
-     "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck."
     }
    }
   },
@@ -1363,9 +1377,9 @@
   {
    "kategorie": "Gewinnsaison",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-05",
-   "zuletzt": "2026-12-01",
+   "zuletzt": "2026-12-02",
    "name": "Q3-Gewinnschätzungen",
    "namen": [
     "Q3-Gewinnschätzungen",
@@ -1374,7 +1388,7 @@
     "S&P 500 Bewertung & KGV",
     "Forward-KGV & Gewinnschätzungen"
    ],
-   "rolle": "Günstigere Bewertungsniveaus stützen den Markt, wenngleich das Gewinnwachstum der Tech-Werte an Schwung verliert.",
+   "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen.",
    "tage": {
     "2026-10-05": {
      "p": 2,
@@ -1543,13 +1557,20 @@
       "Forward-KGV & Gewinnschätzungen"
      ],
      "rolle": "Günstigere Bewertungsniveaus stützen den Markt, wenngleich das Gewinnwachstum der Tech-Werte an Schwung verliert."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen."
     }
    }
   },
   {
    "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
-   "tage_anzahl": 22,
+   "tage_anzahl": 23,
    "erstmals": "2026-10-02",
    "zuletzt": "2026-12-03",
    "name": "Q4-Saisonalität & Positionierung",
@@ -1714,6 +1735,13 @@
      ],
      "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
     },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
+    },
     "2026-12-03": {
      "p": -1,
      "namen": [
@@ -1726,14 +1754,14 @@
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 20,
+   "tage_anzahl": 21,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-02",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen.",
+   "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1874,6 +1902,13 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
     }
    }
   },
@@ -2303,7 +2338,7 @@
   {
    "kategorie": "Arbeitsmarkt",
    "status": "bestaetigt",
-   "tage_anzahl": 7,
+   "tage_anzahl": 8,
    "erstmals": "2026-10-02",
    "zuletzt": "2026-12-03",
    "name": "US-Arbeitsmarktdaten",
@@ -2353,6 +2388,13 @@
       "US-Arbeitsmarktdaten"
      ],
      "rolle": "Der anstehende Arbeitsmarktbericht wird zeigen, ob die Dynamik der US-Wirtschaft weiter kontrolliert nachlässt."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "US-Arbeitsmarktdaten"
+     ],
+     "rolle": "Ein zu robuster Arbeitsmarkt schürt Ängste vor einer restriktiveren Zinspolitik der Federal Reserve."
     },
     "2026-12-03": {
      "p": -1,
