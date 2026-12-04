@@ -913,5 +913,23 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-kino-netflix-dez",
+  "rubrik": "stream",
+  "name": "kino.de: Neu bei Netflix Dezember 2026",
+  "url": "https://www.kino.de/streaming/neu-auf-netflix-filme-und-serien-im-dezember-2026--01K1GB0JT3VJ7T23ET11VYG7A4",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-zdfheute-dez",
+  "rubrik": "stream",
+  "name": "zdfheute: Streaming-Highlights Dezember 2026",
+  "url": "https://www.zdfheute.de/panorama/streaming-tipps-dezember-ludwig-die-falsche-tochter-100.html",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
