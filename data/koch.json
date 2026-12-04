@@ -1,6 +1,125 @@
 {
  "beitraege": [
   {
+   "id": "yhXKHET9oVc",
+   "titel": "Bitcoin stürzt ab. Sicherheitsbedenken nehmen deutlich zu!",
+   "datum": "2026-12-03",
+   "zeit": "2026-12-03T14:12:00+00:00",
+   "art": "opening",
+   "score": -40,
+   "pfeil": "runter",
+   "thema": "Zunehmende Hiobsbotschaften bei Krypto, Software und dem Nvidia-Skandal belasten das Marktumfeld vor den US-Arbeitsmarktdaten.",
+   "gesamtstimmung": "Markus Koch zeichnet ein angespanntes und von Unsicherheit geprägtes Bild an der Wall Street. Er zieht deutliche Parallelen zum schwachen Jahresende 2018 und warnt vor steigenden Renditen sowie Enttäuschungen im Software- und Krypto-Sektor.",
+   "begruendung": "Der deutliche Einbruch bei Kryptowährungen, anhaltende politische Kontroversen um Nvidia und wieder steigende Anleiherenditen sorgen für anhaltenden Abgabedruck. Zudem dämpfen verhaltene Ausblicke im Softwaresektor und geopolitische Spannungen rund um den Iran die Risikobereitschaft spürbar.",
+   "indikatoren": [
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "wieder über 5,08 % bei 10-jährigen Papieren",
+     "pfeil": "runter",
+     "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck."
+    },
+    {
+     "kategorie": "Arbeitsmarkt",
+     "name": "US-Arbeitsmarktdaten",
+     "lage": "Markt nervös vor anstehendem Monatsbericht nach zuvor robusten Signalen",
+     "pfeil": "runter",
+     "rolle": "Zu starke Daten könnten die Sorge vor einer restriktiveren Zinspolitik der Fed weiter anheizen."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Parallelen zum schwachen Dezemberverlauf 2018 nach zwischenzeitlichem Rebound",
+     "pfeil": "runter",
+     "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Krypto- und Softwaresektor",
+     "lage": "starke Kursverluste bei Bitcoin und Enttäuschung über Salesforce-Wachstumsdynami",
+     "pfeil": "runter",
+     "rolle": "Schwäche in diesen zuvor tragenden Marktsegmenten zieht breitere Tech-Bereiche nach unten."
+    },
+    {
+     "kategorie": "Geopolitik",
+     "name": "Nahost & Ukraine-Krieg",
+     "lage": "neue Eskalationssorgen in der Straße von Hormus bezüglich Iran",
+     "pfeil": "runter",
+     "rolle": "Geopolitische Reibungen erhöhen das Rohstoff- und Inflationsrisiko und verunsichern Anleger."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "Politische Untersuchungen (Nvidia)",
+     "lage": "weitere Anhörungen und Berichte über angebliche Chip-Umleitungen nach China",
+     "pfeil": "runter",
+     "rolle": "Der anhaltende politische Gegenwind für den Branchenprimus Nvidia belastet das gesamte Halbleitersegment."
+    }
+   ],
+   "zitate": [
+    "in diesem Jahr ist wirklich nichts einfach",
+    "das Umfeld bleibt ausgesprochen schwierig"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 141748
+  },
+  {
+   "id": "5Yn6BrDTjI0",
+   "titel": "Die KI-Wette: Wer gewinnt, wer zahlt die Zeche? | mit Tech-Analyst & Investor Philipp Klöckner",
+   "datum": "2026-12-01",
+   "zeit": "2026-12-01T13:30:08+00:00",
+   "art": "opening",
+   "score": 10,
+   "pfeil": "seitwaerts",
+   "thema": "In einer Sondersendung analysiert Markus Koch gemeinsam mit Tech-Experte Philipp Klöckner die Nachhaltigkeit des KI-Booms, das drastische De-Risking institutioneller Investoren sowie die Risiken für Tech-CapEx und Bewertungen.",
+   "gesamtstimmung": "Nach einer deutlichen Korrektur und historisch starkem De-Risking im Tech-Sektor präsentieren sich die Bewertungsmultiplikatoren wieder spürbar entspannt. Gleichzeitig mahnen abflachende Wachstumsraten bei den Unternehmensgewinnen, hohe Ausfallrisiken im Neocloud-Bereich und geopolitische Beschränkungen zu selektiver Vorsicht.",
+   "begruendung": "Das massive Zurückfahren der Tech-Gewichtungen durch Fondsmanager und CTAs sowie der Rückgang der Forward-KGV-Bewertungen eröffnen nach dem Rückschlag taktisches Erholungspotenzial. Dem stehen jedoch strukturelle Risiken wie nachlassende Wachstumsdynamik bei den KI-Investitionen, Margin-Debt-Rekorde und Unsicherheiten bezüglich des China-Geschäfts gegenüber.",
+   "indikatoren": [
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Stärkstes De-Risking und größte Reduktion der Tech-Allokation seit 2006, CTAs te",
+     "pfeil": "hoch",
+     "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Forward-KGV & Gewinnschätzungen",
+     "lage": "Forward-KGV des Nasdaq 100 auf 17,7x und des S&P 500 auf 17,4x gefallen, Gewinnw",
+     "pfeil": "seitwaerts",
+     "rolle": "Günstigere Bewertungsniveaus stützen den Markt, wenngleich das Gewinnwachstum der Tech-Werte an Schwung verliert."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Mehrheit der Fondsmanager erwartet Drosselung des CapEx-Wachstums, Engpässe bei ",
+     "pfeil": "runter",
+     "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Exportbeschränkungen & Regulierung",
+     "lage": "Verschärfte Sanktionen gegen China-Exporte und Debatten über staatliche Haftung ",
+     "pfeil": "runter",
+     "rolle": "Einschränkungen des Absatzmarktes in Asien bedrohen Umsatz- und Margenerwartungen der Chiphersteller."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Sektorrotation (Hyperscaler vs. Halbleiter)",
+     "lage": "Verschiebung favorisiert hochprofitable Plattformen (Hyperscaler) gegenüber frem",
+     "pfeil": "seitwaerts",
+     "rolle": "Die wachsende Differenzierung im Tech-Sektor führt zu Umschichtungen, statt den breiten Markt gleichmäßig anzutreiben."
+    }
+   ],
+   "zitate": [
+    "Wer gewinnt, wer zahlt die Zeche?",
+    "Die Nachfrage ist da."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 263072
+  },
+  {
    "id": "m7kcYEuaFZg",
    "titel": "Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?",
    "datum": "2026-11-30",
@@ -4594,9 +4713,11 @@
   "xIAZYah8Xbw",
   "PgpG5KHGWNU",
   "V7Wj-CTJYBQ",
-  "m7kcYEuaFZg"
+  "m7kcYEuaFZg",
+  "5Yn6BrDTjI0",
+  "yhXKHET9oVc"
  ],
- "stand": "2026-12-01T09:36Z",
+ "stand": "2026-12-04T10:54Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
