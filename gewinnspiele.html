@@ -68,7 +68,7 @@
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var ART = { alle: ['Alle', ''], advent: ['Advent', '🎄'], auto: ['Auto', '🚗'], ps5: ['PS5', '🎮'], geld: ['Geld', '💶'], reise: ['Reise', '✈️'] };
+  var ART = { alle: ['Alle', ''], advent: ['Advent', '🎄'], auto: ['Auto', '🚗'], ps5: ['PS5', '🎮'], geld: ['Geld', '💶'], reise: ['Reise', '✈️'], sport: ['Sport', '🚴'] };
   var heute = new Date(); heute.setHours(0, 0, 0, 0);
   var tagKey = heute.getFullYear() + '-' + (heute.getMonth() + 1) + '-' + heute.getDate();
   function tag(s) { var x = s.split('-'); return new Date(+x[0], x[1] - 1, +x[2]); }
@@ -89,7 +89,7 @@
       b.onclick = function () { filter = k; chips(); liste(); }; c.appendChild(b);
     });
   }
-  var FARBE = { auto: ['#1F7A8C', '#9AD1D4'], ps5: ['#3A57C4', '#9DB0F0'], geld: ['#2F6B4F', '#A8CDB0'], reise: ['#A8512F', '#E6B97A'], advent: ['#8F2F1F', '#E07A5F'] };
+  var FARBE = { auto: ['#1F7A8C', '#9AD1D4'], ps5: ['#3A57C4', '#9DB0F0'], geld: ['#2F6B4F', '#A8CDB0'], reise: ['#A8512F', '#E6B97A'], sport: ['#4F6B2F', '#B8CF8A'], advent: ['#8F2F1F', '#E07A5F'] };
   function heuteStr() { return heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0'); }
   function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
   function liste() {

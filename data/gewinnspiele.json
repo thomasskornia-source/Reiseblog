@@ -300,6 +300,19 @@
    "url": "https://www.otto.haribo.com/",
    "hinweis": "Kauf nötig: Code innen in der Aktionstüte eingeben, Sofortgewinn. Mehrfach möglich.",
    "neu": "2026-12-04"
+  },
+  {
+   "id": "advent-fitstore24",
+   "art": "advent",
+   "preisart": "sport",
+   "titel": "Garmin Edge 1060 (749 €) + Rad- und Fitness-Tagespreise",
+   "veranstalter": "fitstore24",
+   "wert": 749,
+   "start": "2026-12-01",
+   "bis": "2026-12-24",
+   "url": "https://adventkalender.fitstore24.com/",
+   "hinweis": "Name, E-Mail, Land, Newsletter ist Bedingung. Jede bestätigte Teilnahme = ein Los für den Hauptpreis (Ziehung an Heiligabend). Türchen nur am jeweiligen Tag.",
+   "neu": "2026-12-04"
   }
  ]
 }
