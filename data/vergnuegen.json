@@ -569,6 +569,71 @@
   "stand": "2026-11-28"
  },
  {
+  "id": "events-1cfb606299",
+  "rubrik": "events",
+  "titel": "Carrera GO!!! FC Bayern Racing",
+  "ort": "FC Bayern World",
+  "adresse": "",
+  "datum": "2026-12-04",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Racing-Fans können mit dem neuen Carrera-Set im FC-Bayern-Design spannende Duelle auf der Rennstrecke austragen.",
+  "tags": [
+   "Familie",
+   "Kostenlos"
+  ],
+  "thema": "Familie & Kinder",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-04"
+ },
+ {
+  "id": "events-8ac3f4a002",
+  "rubrik": "events",
+  "titel": "DAV Summit Reisefestival",
+  "ort": "Globetrotter-Filiale München",
+  "adresse": "",
+  "datum": "2026-12-04",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Dreitägiges Reisefestival rund um weltweite Bergabenteuer inklusive gemütlichem Summit Weihnachtsdorf im Untergeschoss.",
+  "tags": [
+   "Kostenlos",
+   "Märkte"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-04"
+ },
+ {
+  "id": "events-9eac79607e",
+  "lat": 48.35396,
+  "lon": 11.77859,
+  "rubrik": "events",
+  "titel": "Nachbarschafts-Wintergarten an der Bavaria",
+  "ort": "An der Bavaria",
+  "adresse": "",
+  "datum": "2026-12-04",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Gemütlicher Nachbarschafts-Wintergarten unter alten Kastanien an der Bavaria mit freiem Eintritt und optional buchbaren Eisstockbahnen.",
+  "tags": [
+   "Draußen",
+   "Kostenlos"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-04"
+ },
+ {
   "id": "events-83989e8565",
   "lat": 48.12366,
   "lon": 11.5559,
