@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   Gm6FjXK9gRU 2026-12-04 Arbeitsmarkt schwach | OpenAI sieht weniger Wachstum.
    yhXKHET9oVc 2026-12-03 Bitcoin stürzt ab. Sicherheitsbedenken nehmen deutlich zu!
    yW6AfV3qvBQ 2026-12-02 KI-Bounce pausiert. Marvell und NVIDIA-Nachwehen belasten.
    4-SXZs2tOO0 2026-12-02 Markus Koch | Wall Street is live!
@@ -6,7 +7,6 @@ Feed: 15 Videos
    521zbGjWIiE 2026-11-30 Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?
    m7kcYEuaFZg 2026-11-30 Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet?
    PgpG5KHGWNU 2026-11-25 Tiefs vom Freitag getestet! Ist der Boden nun drin?
-   V7Wj-CTJYBQ 2026-11-25 Historischer Thanksgiving-Schock. Hält die Wall Street dem Druck stand
 Werte aus: 521zbGjWIiE Black Friday stark, Tech dreht.  Ist der Ausverkauf für 2026 beendet? 2026-11-30 opening
 gemini-3.8-flash: HTTP 403 {
   "error": {
@@ -40,9 +40,11 @@ gemini-flash-latest: HTTP 403 {
   }
 }
 
-Werte aus: yW6AfV3qvBQ KI-Bounce pausiert. Marvell und NVIDIA-Nachwehen belasten. 2026-12-02 opening
-  Score -25 Pfeil runter (127912 Tokens)
 Werte aus: 4-SXZs2tOO0 Markus Koch | Wall Street is live! 2026-12-02 opening
+gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
 gemini-3.8-flash: HTTP 403 {
   "error": {
     "code": 403,
@@ -51,14 +53,14 @@ gemini-3.8-flash: HTTP 403 {
   }
 }
 
-gemini-3.7-flash: HTTP 403 {
+gemini-3.7-flash: HTTP 429 {
   "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
-}
-
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
 gemini-flash-latest: HTTP 403 {
   "error": {
     "code": 403,
@@ -75,3 +77,9 @@ gemini-flash-latest: HTTP 403 {
   }
 }
 
+Werte aus: Gm6FjXK9gRU Arbeitsmarkt schwach | OpenAI sieht weniger Wachstum. 2026-12-04 opening
+gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceede
+  Score -45 Pfeil runter (130282 Tokens)

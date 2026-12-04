@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -277,18 +277,18 @@
   {
    "kategorie": "Öl & Rohstoffe",
    "status": "bestaetigt",
-   "tage_anzahl": 33,
+   "tage_anzahl": 34,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-02",
+   "zuletzt": "2026-12-04",
    "name": "Öl- und Dieselpreise",
    "namen": [
     "Öl- und Dieselpreise",
-    "Ölpreise",
     "Öl- und Rohstoffpreise",
+    "Ölpreise",
     "Kupferpreise",
     "Rohstoff- und Kupferpreise"
    ],
-   "rolle": "Hohe Energiekosten bergen neue Inflationsrisiken und verunsichern die Rentenmärkte.",
+   "rolle": "Die breite Schwäche bei Industriemetallen und Energie bestätigt für ihn die zunehmende Sorge vor einer konjunkturellen Delle.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -521,20 +521,27 @@
       "Öl- und Dieselpreise"
      ],
      "rolle": "Hohe Energiekosten bergen neue Inflationsrisiken und verunsichern die Rentenmärkte."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Öl- und Rohstoffpreise"
+     ],
+     "rolle": "Die breite Schwäche bei Industriemetallen und Energie bestätigt für ihn die zunehmende Sorge vor einer konjunkturellen Delle."
     }
    }
   },
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 29,
+   "tage_anzahl": 30,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-04",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck.",
+   "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -738,15 +745,22 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Steigende Renditen setzen vor allem zinssensitive Tech-Werte und den Gesamtmarkt unter Bewertungsdruck."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 29,
+   "tage_anzahl": 30,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-01",
+   "zuletzt": "2026-12-04",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -756,7 +770,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne.",
+   "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -973,6 +987,13 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Marktpsychologie und Nervosität"
+     ],
+     "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung."
     }
    }
   },
@@ -1570,9 +1591,9 @@
   {
    "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
-   "tage_anzahl": 23,
+   "tage_anzahl": 24,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-04",
    "name": "Q4-Saisonalität & Positionierung",
    "namen": [
     "Q4-Saisonalität & Positionierung",
@@ -1582,7 +1603,7 @@
     "Technische Überverkauftheit",
     "200-Tage-Linie im S&P 500"
    ],
-   "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang.",
+   "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1748,20 +1769,27 @@
       "Q4-Saisonalität & Positionierung"
      ],
      "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Dezember-Saisonalität & Risiken"
+     ],
+     "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
     }
    }
   },
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 21,
+   "tage_anzahl": 22,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-02",
+   "zuletzt": "2026-12-04",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger.",
+   "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1909,6 +1937,13 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
+    },
+    "2026-12-04": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
     }
    }
   },
@@ -2338,14 +2373,14 @@
   {
    "kategorie": "Arbeitsmarkt",
    "status": "bestaetigt",
-   "tage_anzahl": 8,
+   "tage_anzahl": 9,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-04",
    "name": "US-Arbeitsmarktdaten",
    "namen": [
     "US-Arbeitsmarktdaten"
    ],
-   "rolle": "Zu starke Daten könnten die Sorge vor einer restriktiveren Zinspolitik der Fed weiter anheizen.",
+   "rolle": "Die Zahlen deuten auf eine deutlich stärkere Schwäche des Arbeitsmarkts hin als bislang angenommen und schüren Wachstumsängste.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -2402,20 +2437,27 @@
       "US-Arbeitsmarktdaten"
      ],
      "rolle": "Zu starke Daten könnten die Sorge vor einer restriktiveren Zinspolitik der Fed weiter anheizen."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "US-Arbeitsmarktdaten"
+     ],
+     "rolle": "Die Zahlen deuten auf eine deutlich stärkere Schwäche des Arbeitsmarkts hin als bislang angenommen und schüren Wachstumsängste."
     }
    }
   },
   {
    "kategorie": "Dollar & Währungen",
-   "status": "neu",
-   "tage_anzahl": 1,
+   "status": "beobachtet",
+   "tage_anzahl": 2,
    "erstmals": "2026-10-16",
-   "zuletzt": "2026-10-16",
+   "zuletzt": "2026-12-04",
    "name": "US-Dollar",
    "namen": [
     "US-Dollar"
    ],
-   "rolle": "Ein leichter Rücksetzer beim Dollar begünstigt Edelmetalle und entlastet globale Liquiditätsströme.",
+   "rolle": "Unternehmen warnen zunehmend davor, dass ungünstige Währungseffekte das künftige Gewinnwachstum schmälern.",
    "tage": {
     "2026-10-16": {
      "p": 1,
@@ -2423,6 +2465,13 @@
       "US-Dollar"
      ],
      "rolle": "Ein leichter Rücksetzer beim Dollar begünstigt Edelmetalle und entlastet globale Liquiditätsströme."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "US-Dollar"
+     ],
+     "rolle": "Unternehmen warnen zunehmend davor, dass ungünstige Währungseffekte das künftige Gewinnwachstum schmälern."
     }
    }
   }
