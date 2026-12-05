@@ -2382,5 +2382,85 @@
   "url": "https://www.ardmediathek.de/",
   "stand": "2026-12-05",
   "thema": "ARD Mediathek"
+ },
+ {
+  "id": "tv-96b5e05416",
+  "rubrik": "tv",
+  "titel": "Mord im Revier - Ein Ruhrpott-Krimi (Folge 2: Das Horrorhaus von Hünxe)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-05",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kommissarin Lou feiert ihren Geburtstag, während Überraschungsgäste aus Berlin auf der Anreise in einer Bikerkneipe stranden. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-05",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-07c3671230",
+  "rubrik": "tv",
+  "titel": "Praxis mit Meerblick - Auf zu neuen Ufern",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-05",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Arztserie, Dauer 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-05",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-70d902bf7b",
+  "rubrik": "tv",
+  "titel": "Praxis mit Meerblick - Alte Freunde",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-05",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Arztserie, Dauer 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-05",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-884c107efc",
+  "rubrik": "tv",
+  "titel": "Wetten, dass..?",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-05",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Bill und Tom Kaulitz moderieren die Wettshow mit prominenten Gästen auf der Couch, Musikauftritten und Wetten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-05",
+  "thema": "ZDF"
  }
 ]
