@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "gesamt": {
-  "score": 25,
+  "score": 0,
   "pfeil": "seitwaerts",
   "anzahl": 4,
   "text": "Die Stimmungsdaten sind gemischt."
@@ -10,7 +10,7 @@
   {
    "id": "vix",
    "name": "VIX (Angstbarometer)",
-   "wert": 20.49,
+   "wert": 21.67,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "normal bis nervös",
@@ -77,15 +77,15 @@
     19.26,
     18.38,
     18.46,
-    20.49
+    21.67
    ],
    "datum": "2026-12-04",
-   "alter_tage": 0
+   "alter_tage": 1
   },
   {
    "id": "kurve",
    "name": "VIX-Kurve (VIX / VIX3M)",
-   "wert": 0.909,
+   "wert": 0.961,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "neutral",
@@ -93,7 +93,6 @@
    "quelle": "Cboe über Yahoo (^VIX, ^VIX3M)",
    "url": "https://finance.yahoo.com/quote/%5EVIX3M",
    "reihe": [
-    0.904,
     0.852,
     0.887,
     0.888,
@@ -152,15 +151,16 @@
     0.97,
     0.927,
     0.908,
-    0.909
+    0.909,
+    0.961
    ],
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "alter_tage": 1
   },
   {
    "id": "breite",
    "name": "Marktbreite (RSP gegen SPY)",
-   "wert": 4.14,
+   "wert": 5.44,
    "einheit": " %",
    "pfeil": "hoch",
    "text": "breit getragen",
@@ -168,7 +168,6 @@
    "quelle": "Yahoo (RSP, SPY)",
    "url": "https://finance.yahoo.com/quote/RSP",
    "reihe": [
-    0.281,
     0.281,
     0.283,
     0.282,
@@ -227,9 +226,10 @@
     0.297,
     0.296,
     0.297,
-    0.298
+    0.298,
+    0.302
    ],
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "alter_tage": 1
   },
   {
@@ -305,16 +305,16 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2618,
+   "alter_tage": 2619,
    "veraltet": true
   },
   {
    "id": "fg",
    "name": "Fear & Greed (CNN)",
-   "wert": 47,
+   "wert": 40,
    "einheit": "",
-   "pfeil": "seitwaerts",
-   "text": "neutral",
+   "pfeil": "runter",
+   "text": "Angst",
    "erklaerung": "Mischwert (0 bis 100) aus sieben Teilen: Kurs-Momentum, Marktbreite, Optionen, Junkbonds, Volatilität und mehr. Inoffizieller Abruf.",
    "quelle": "CNN Business",
    "url": "https://edition.cnn.com/markets/fear-and-greed",
@@ -376,22 +376,22 @@
     30.029,
     32.457,
     43.2,
-    47.114,
-    47.114,
-    47.114
+    41.943,
+    39.829,
+    39.829
    ],
    "datum": "2026-12-04",
-   "alter_tage": 0
+   "alter_tage": 1
   }
  ],
  "makro": [
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 82.74,
+   "wert": 83.07,
    "einheit": " $",
    "pfeil": "seitwaerts",
-   "text": "20 Tage: -8,6 %",
+   "text": "20 Tage: -8,2 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
@@ -455,11 +455,11 @@
     86.41,
     86.99,
     84.36,
-    82.74
+    83.07
    ],
    "datum": "2026-12-04",
    "max_alter": 7,
-   "alter_tage": 0
+   "alter_tage": 1
   }
  ],
  "verlauf": [
@@ -602,6 +602,10 @@
   {
    "d": "2026-12-04",
    "score": 25
+  },
+  {
+   "d": "2026-12-05",
+   "score": 0
   }
  ],
  "schwellen": {
