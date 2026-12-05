@@ -1,6 +1,219 @@
 {
  "beitraege": [
   {
+   "id": "lt3fZrDYq0Q",
+   "titel": "#156: Optionsausübung einfach erklärt: Was am Verfallstag wirklich passiert",
+   "datum": "2026-11-30",
+   "zeit": "2026-11-30T11:00:08+00:00",
+   "thema": "Detaillierte Analyse von Optionsausübungen, Andienungsrisiken, Cash Settlement versus physischer Lieferung sowie Besonderheiten bei 0DTE-Optionen.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Optionen grundsätzlich vor dem finalen Verfall schließen, insbesondere bei physischer Lieferung auf Aktien und ETFs.",
+     "zahl": "",
+     "begruendung": "Nachbörsliche Kursbewegungen können scheinbar wertlos verfallene Optionen noch ins Geld drücken und zu unerwarteten Andienungen und Margin Calls führen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Optionen mit Restlaufzeit von 20 bis 300 Tagen vor dem Verfallstag glattstellen.",
+     "zahl": "20 bis 300 Tage",
+     "begruendung": "Damit vermeidet man das Ausübungs- und Zuteilungsrisiko am Verfallstag vollständig.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Spreads (wie Bear Call Spreads oder Butterflies) vor Verfall schließen und sich nicht blind auf den definierten Maximalschaden verlassen.",
+     "zahl": "",
+     "begruendung": "Wenn der Long-Schenkel wertlos verfällt und der Short-Schenkel nachbörslich ins Geld läuft, entsteht eine ungedeckte Aktienposition mit massivem Risiko.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Für 0DTE-Handel auf den SPX die SPXW-Optionen (Weekly) anstelle der klassischen SPX-Monatsoptionen nutzen.",
+     "zahl": "",
+     "begruendung": "SPXW-Optionen verfallen um 22:00 Uhr mit Cash Settlement, während Standard-SPX-Optionen erst am Folgetag um 15:30 Uhr abgerechnet werden.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Bei Futures-Optionen zwingend auf den 'Last Trading Day' achten, um eine Zwangsvollstreckung oder physische Andienung zu verhindern.",
+     "zahl": "",
+     "begruendung": "Broker liquidieren Futures-Positionen oft bereits Tage vor dem eigentlichen Verfall zwangsweise.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Wird zur Einordnung der Ausübungswahrscheinlichkeit und des Risikos von Optionen herangezogen (z. B. Delta 99).",
+     "lage": ""
+    },
+    {
+     "name": "DTE",
+     "art": "Kennzahl",
+     "wozu": "Gibt die Restlaufzeit der Optionen an, relevant u. a. beim 0DTE-Handel.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader / Interactive Brokers",
+     "wozu": "Als ausführende Broker für den Optionshandel und die Überprüfung von Abrechnungsarten erwähnt."
+    },
+    {
+     "name": "TWS (Trader Workstation)",
+     "wozu": "Handelsplattform zum Nachschlagen von Produkt- und Abrechnungsinformationen (Cash Settlement vs. physisch)."
+    }
+   ],
+   "zitate": [],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 120559
+  },
+  {
+   "id": "IZmI36XyHP8",
+   "titel": "Covered Call im Geld: Zusatzdividende mit eingebautem Schutz",
+   "datum": "2026-11-29",
+   "zeit": "2026-11-29T11:20:09+00:00",
+   "thema": "Alexander Eichhorn stellt die 'IncomeShield'-Strategie vor, bei der Covered Calls im Geld (In the Money) verkauft werden, um mehr Abwärtsschutz bei stetigem Zeitwertgewinn zu erzielen.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Strike & Delta",
+     "regel": "Den Covered Call im Geld (In the Money) verkaufen statt klassisch weit aus dem Geld.",
+     "zahl": "Delta 77",
+     "begruendung": "Der Verkauf im Geld liefert neben dem Zeitwert einen hohen inneren Wert, der als substanzieller Puffer gegen Kursverluste der Aktie dient.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Laufzeit",
+     "regel": "Für den IncomeShield-Call eine Restlaufzeit von etwa zwei Monaten wählen.",
+     "zahl": "73 Tage",
+     "begruendung": "Dieser Zeithorizont bietet eine attraktive Zeitwertprämie bei überschaubarem Managementaufwand.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Für den IncomeShield eher volatilere Basiswerte auswählen als Schwergewichte wie Apple.",
+     "zahl": "",
+     "begruendung": "Höhere implizite Volatilität liefert einen größeren Zeitwertanteil und damit mehr Cashflow-Potenzial.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Einen signifikanten Abwärtspuffer durch die eingenommene Prämie des ITM-Calls aufbauen.",
+     "zahl": "11 %",
+     "begruendung": "Der Break-even-Punkt sinkt deutlich tiefer als bei einem klassischen OTM Covered Call, der nur minimalen Schutz bietet.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Strategien und Einkommensströme mit möglichst geringer Korrelation zueinander im Gesamtdepot kombinieren.",
+     "zahl": "0,29",
+     "begruendung": "Unkorrelierte Strategien mit positivem Erwartungswert stabilisieren die Gesamtrendite und dämpfen Drawdowns.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Bestimmung der Strikewahl für den In-the-Money Call (z. B. Delta 77) im Vergleich zum OTM-Call (Delta 10).",
+     "lage": ""
+    },
+    {
+     "name": "DTE",
+     "art": "Kennzahl",
+     "wozu": "Steuerung der Optionslaufzeit bis zum Verfallstag (im Beispiel 73 Tage).",
+     "lage": ""
+    },
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Dient als Anschauungsbeispiel für einen zum SPY invers bzw. negativ korrelierenden Markt.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "OptionStrat",
+     "wozu": "Visualisierung und Berechnung des GuV-Profils von Covered-Call-Strategien."
+    }
+   ],
+   "zitate": [
+    "Das nennen wir unseren IncomeShield.",
+    "Income für den Zeitwert zum Ernten, Shield zum Schutz des Ganzen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 78773
+  },
+  {
+   "id": "8sMBgMW42Cg",
+   "titel": "+750% mit einem Put: So hat Michael Burry auf den Nvidia-Absturz gewettet",
+   "datum": "2026-11-26",
+   "zeit": "2026-11-26T11:00:04+00:00",
+   "thema": "Analyse von Michael Burrys Absicherungs-Trades auf Nvidia und Palantir mittels weit aus dem Geld liegender Long Puts (Teenies).",
+   "marktlage": "Nvidia und Halbleiterwerte verzeichneten nach starkem Kursanstieg deutliche Kurseinbrüche, während Palantir sich trotz Korrektur nicht weit genug nach unten bewegte.",
+   "regeln": [
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Für Crash-Absicherungen weit aus dem Geld liegende Long Puts ('Teenies') mit sehr langer Laufzeit und minimalem Delta nutzen.",
+     "zahl": "Delta 5 oder niedriger",
+     "begruendung": "Weit aus dem Geld liegende Puts profitieren bei einem Marktcrash überproportional stark vom Anstieg der impliziten Volatilität (Vega-Effekt).",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Weit aus dem Geld liegende Optionen (Teenies) in Phasen niedriger Volatilität keinesfalls leerverkaufen.",
+     "zahl": "",
+     "begruendung": "Explodiert die Volatilität, steigen die Preise dieser Optionen prozentual extrem an und führen zu massiven Verlusten auf der Stillhalterseite.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Teenie-Puts nur zur Absicherung einsetzen, wenn man mit einem echten Crash rechnet, nicht für normale Korrekturen.",
+     "zahl": "5 bis 10 %",
+     "begruendung": "Bei moderaten Kursrückgängen verpufft die Hebelwirkung von Teenie-Puts und andere Absicherungsstrategien sind deutlich überlegen.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Vega",
+     "art": "Kennzahl",
+     "wozu": "Dient zur Beurteilung des prozentualen Einflusses von Volatilitätsveränderungen auf den Optionspreis bei OTM-Puts.",
+     "lage": ""
+    },
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Dient zur Bestimmung, wie weit eine Put-Option zur Absicherung aus dem Geld liegen soll.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Interactive Brokers / Trader Workstation (TWS)",
+     "wozu": "Analyse historischer Optionspreise, Optionsketten und Options-Charts."
+    },
+    {
+     "name": "X (Twitter)",
+     "wozu": "Verfolgung von Positionen und Trade-Veröffentlichungen von Michael Burry."
+    }
+   ],
+   "zitate": [
+    "wenn ihr wirklich auf einen Crash wetten möchtet",
+    "so sieht auf jeden Fall mal ein Teenie Put aus"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 60362
+  },
+  {
    "id": "ZA9DABpBe-M",
    "titel": "#Future-#Option ausgeübt: Diese Falle kennen viele nicht",
    "datum": "2026-11-25",
@@ -1220,7 +1433,10 @@
   "zOh0_vN-g_U",
   "JFhO5pguIwA",
   "0k_Pihv59vE",
-  "ZA9DABpBe-M"
+  "ZA9DABpBe-M",
+  "8sMBgMW42Cg",
+  "IZmI36XyHP8",
+  "lt3fZrDYq0Q"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1237,5 +1453,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-04T06:13Z"
+ "stand": "2026-12-05T14:56Z"
 }
