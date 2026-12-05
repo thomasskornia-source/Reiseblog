@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -313,6 +313,42 @@
    "url": "https://adventkalender.fitstore24.com/",
    "hinweis": "Name, E-Mail, Land, Newsletter ist Bedingung. Jede bestätigte Teilnahme = ein Los für den Hauptpreis (Ziehung an Heiligabend). Türchen nur am jeweiligen Tag.",
    "neu": "2026-12-04"
+  },
+  {
+   "id": "dav-weihnachtsraetsel",
+   "art": "reise",
+   "titel": "DAV-Weihnachtsrätsel: Reisegutschein, Nächte im Hotel DAS TEGERNSEE u. a.",
+   "veranstalter": "Deutscher Alpenverein",
+   "wert": 200,
+   "bis": "2026-12-13",
+   "url": "https://www.alpenverein.de/weihnachtsraetsel",
+   "hinweis": "Rätselfragen lösen, ergeben ein Lösungswort mit Bergbezug. Hauptpreise laut DAV je über 200 €, genaue Werte nicht genannt. Kein Kauf nötig.",
+   "neu": "2026-12-05"
+  },
+  {
+   "id": "tourispo-ski-juwel",
+   "art": "reise",
+   "titel": "Skiurlaub für 2 im Ski Juwel Alpbachtal Wildschönau (2 Nächte mit Frühstück + Skipässe)",
+   "veranstalter": "TouriSpo",
+   "wert": 500,
+   "bis": "2026-12-31",
+   "url": "https://tourispo.de/gewinnspiel/skiurlaub-im-ski-juwel-alpbachtal-wildschoenau.htm",
+   "frage": "Drei Quizfragen zum Skigebiet (Pistenkilometer, Nachtskilauf, höchster Aussichtspunkt)",
+   "hinweis": "Name, Adresse, E-Mail, Land. Newsletter freiwillig. Wert vom Veranstalter nicht genannt (grob geschätzt). Kein Kauf nötig.",
+   "neu": "2026-12-05"
+  },
+  {
+   "id": "advent-rewe-reisen",
+   "art": "advent",
+   "preisart": "reise",
+   "titel": "Reiseangebote + Chance auf 1.000 € Reisegutschein",
+   "veranstalter": "REWE Reisen",
+   "wert": 1000,
+   "start": "2026-12-01",
+   "bis": "2026-12-28",
+   "url": "https://www.rewe-reisen.de/adventskalender",
+   "hinweis": "28 Türchen, meist Rabatte; Gewinnspiele hinter einzelnen Türchen (laut Seite v. a. 3, 6, 10, 24). Bedingungen beim jeweiligen Türchen prüfen.",
+   "neu": "2026-12-05"
   }
  ]
 }
