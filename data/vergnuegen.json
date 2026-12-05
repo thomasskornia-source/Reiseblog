@@ -1169,6 +1169,29 @@
   "stand": "2026-12-05"
  },
  {
+  "id": "events-9164cca804",
+  "lat": 48.13819,
+  "lon": 11.5824,
+  "rubrik": "events",
+  "titel": "Sauhund",
+  "ort": "Münchner Kammerspiele (Schauspielhaus)",
+  "adresse": "",
+  "datum": "2026-12-08",
+  "datum_bis": "2027-02-04",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "1:30 Std.",
+  "kurz": "Die Romanadaption von Lion Christ beleuchtet das queere, lebenshungrige Münchner Stadt- und Landleben in den 1980er-Jahren als packendes Theatererlebnis.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-05"
+ },
+ {
   "id": "events-cf5ee453a0",
   "lat": 48.14498,
   "lon": 11.52197,
@@ -1451,6 +1474,29 @@
   "stand": "2026-11-28"
  },
  {
+  "id": "events-680736e6e1",
+  "lat": 48.13819,
+  "lon": 11.5824,
+  "rubrik": "events",
+  "titel": "The Truest True Crime",
+  "ort": "Münchner Kammerspiele (Schauspielhaus)",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Anne Jelena Schultes Werk thematisiert das Überleben von Gewalt und bricht das Schweigen über ungesagte Geschichten.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-05"
+ },
+ {
   "id": "events-ae9b309d53",
   "rubrik": "events",
   "titel": "Maria Pascual & Hugo Guezbar Quartet",
@@ -1470,6 +1516,28 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-05"
+ },
+ {
+  "id": "events-41bc7e06de",
+  "lat": 48.1384,
+  "lon": 11.58247,
+  "rubrik": "events",
+  "titel": "Mit Männern leben",
+  "ort": "Münchner Kammerspiele",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Philosophin Manon Garcia stellt ihr Werk in einer Lesung und anschließenden Diskussion mit Moderatorin Sonja Eismann vor.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-12-05"
  },
  {
@@ -1497,6 +1565,50 @@
   "stand": "2026-12-05"
  },
  {
+  "id": "events-2e03bb962e",
+  "lat": 48.1384,
+  "lon": 11.58247,
+  "rubrik": "events",
+  "titel": "Überlegenheitsfantasien",
+  "ort": "Münchner Kammerspiele",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Lesung und Gespräch mit Dagmar Herzog, Maria Furtwängler und Anne Jelena Schulte inklusive Übersetzungen in Leichte Sprache.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-05"
+ },
+ {
+  "id": "events-8a89b620f8",
+  "lat": 48.1384,
+  "lon": 11.58247,
+  "rubrik": "events",
+  "titel": "„Kommt halt mal vor“",
+  "ort": "Münchner Kammerspiele",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Annette Ramelsberger diskutiert mit Gästen aus Politik und Justiz über die gesellschaftliche Bedeutung und Verharmlosung von Gewalt gegen Frauen.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-05"
+ },
+ {
   "id": "events-d9d2bda551",
   "lat": 48.19469,
   "lon": 11.60785,
@@ -1517,6 +1629,50 @@
   "thema": "Konzert & Musik",
   "quelle": "Zenith, Kulturhalle (Konzerte)",
   "url": "https://www.in-muenchen.de/locations/zenith.html",
+  "stand": "2026-12-05"
+ },
+ {
+  "id": "events-e2a6481272",
+  "lat": 48.13819,
+  "lon": 11.5824,
+  "rubrik": "events",
+  "titel": "„Justitias Töchter“ live",
+  "ort": "Münchner Kammerspiele (Schauspielhaus)",
+  "adresse": "",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Collien Monica Fernandes präsentiert den feministischen Podcast über Rechtspolitik live auf der Bühne im Münchner Schauspielhaus.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-05"
+ },
+ {
+  "id": "events-7584ffe5e3",
+  "lat": 48.1384,
+  "lon": 11.58247,
+  "rubrik": "events",
+  "titel": "Limina",
+  "ort": "Münchner Kammerspiele",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "2026-12-27",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein visuell-poetischer Trip durch Realitäten verhandelt humanistische Perspektiven auf eine posthumane Welt in einer bildstarken Uraufführung.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-12-05"
  },
  {
@@ -1671,98 +1827,6 @@
   "preis": "57,50 €",
   "dauer": "3 Std. 45 Min.",
   "kurz": "Die schwedische Rockband tAKiDA gastiert im Rahmen ihrer Tournee in Freimann und bringt ihre bekannten Radio-Hits live auf die Bühne.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Zenith, Kulturhalle (Konzerte)",
-  "url": "https://www.in-muenchen.de/locations/zenith.html",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-702f4c37d2",
-  "lat": 48.19469,
-  "lon": 11.60785,
-  "rubrik": "events",
-  "titel": "Unheilig",
-  "ort": "Zenith",
-  "adresse": "Lilienthalallee 29, 80939 München",
-  "datum": "2027-01-15",
-  "datum_bis": "2027-01-16",
-  "zeit": "19:15",
-  "preis": "70,30 € – 81,30 €",
-  "dauer": "",
-  "kurz": "Unheilig kehren mit neuem Songmaterial zurück und spielen im Münchner Norden im Rahmen ihrer großen Arena-Konzertreihe.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Zenith, Kulturhalle (Konzerte)",
-  "url": "https://www.in-muenchen.de/locations/zenith.html",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-07fef461c6",
-  "lat": 48.19469,
-  "lon": 11.60785,
-  "rubrik": "events",
-  "titel": "Nothing But Thieves",
-  "ort": "Zenith",
-  "adresse": "Lilienthalallee 29, 80939 München",
-  "datum": "2027-01-20",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "72,47 €",
-  "dauer": "",
-  "kurz": "Die britische Rockformation bringt ihre Single Evolution sowie druckvolle Melodien und rohe Live-Energie nach München.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Zenith, Kulturhalle (Konzerte)",
-  "url": "https://www.in-muenchen.de/locations/zenith.html",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-cdfaaa32de",
-  "lat": 48.19469,
-  "lon": 11.60785,
-  "rubrik": "events",
-  "titel": "Imminence",
-  "ort": "Zenith",
-  "adresse": "Lilienthalallee 29, 80939 München",
-  "datum": "2027-01-27",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "59,80 €",
-  "dauer": "",
-  "kurz": "Das Alternative-Metalcore-Quartett Imminence gastiert mit melodisch-harten Sounds und August Burns Red als Special Guest im Zenith.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Zenith, Kulturhalle (Konzerte)",
-  "url": "https://www.in-muenchen.de/locations/zenith.html",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-c30e0112ff",
-  "lat": 48.19469,
-  "lon": 11.60785,
-  "rubrik": "events",
-  "titel": "Bullet for My Valentine",
-  "ort": "Zenith",
-  "adresse": "Lilienthalallee 29, 80939 München",
-  "datum": "2027-02-06",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "218,90 €",
-  "dauer": "",
-  "kurz": "Die britische Metalband präsentiert ihr neues Werk live und entführt das Publikum mit harten Gitarrenriffs in düstere Klangwelten.",
   "tags": [
    "Musik",
    "Abends"
@@ -2404,14 +2468,14 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-07c3671230",
+  "id": "tv-70d902bf7b",
   "rubrik": "tv",
-  "titel": "Praxis mit Meerblick - Auf zu neuen Ufern",
+  "titel": "Praxis mit Meerblick - Alte Freunde",
   "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-05",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "21:45",
   "preis": "",
   "dauer": "",
   "kurz": "Arztserie, Dauer 90 Minuten. Programm kann sich ändern.",
@@ -2424,14 +2488,14 @@
   "thema": "NDR"
  },
  {
-  "id": "tv-70d902bf7b",
+  "id": "tv-07c3671230",
   "rubrik": "tv",
-  "titel": "Praxis mit Meerblick - Alte Freunde",
+  "titel": "Praxis mit Meerblick - Auf zu neuen Ufern",
   "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-05",
   "datum_bis": "",
-  "zeit": "21:45",
+  "zeit": "20:15",
   "preis": "",
   "dauer": "",
   "kurz": "Arztserie, Dauer 90 Minuten. Programm kann sich ändern.",
