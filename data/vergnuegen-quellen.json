@@ -931,5 +931,23 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-apfelpatient-dez",
+  "rubrik": "stream",
+  "name": "apfelpatient: Apple TV im Dezember 2026",
+  "url": "https://www.apfelpatient.de/allgemein/apple-tv-im-dezember-2026-alle-highlights-im-ueberblick",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-zdfheute-weihnachten",
+  "rubrik": "stream",
+  "name": "zdfheute: Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.zdfheute.de/panorama/streaming-tipps-weihnachten-100.html",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
