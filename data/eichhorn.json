@@ -1,6 +1,242 @@
 {
  "beitraege": [
   {
+   "id": "NHtT9gFt9Mo",
+   "titel": "Stillhalter im November: Warum so viele Geld verloren haben",
+   "datum": "2026-12-03",
+   "zeit": "2026-12-03T11:00:15+00:00",
+   "thema": "Monatsrückblick auf den November mit einer Analyse des erlittenen Verlusts von über 5.000 Dollar und den Risiken steigender Volatilität bei Short Puts.",
+   "marktlage": "Der S&P 500 erlebte im November eine Korrektur von knapp 12 Prozent, während der VIX sprunghaft auf über 40 anstieg. Anschließend setzte eine Erholung mit sinkender Volatilität und höheren Hochs ein.",
+   "regeln": [
+    {
+     "bereich": "Laufzeit",
+     "regel": "Short Puts mit einer Restlaufzeit von circa 45 Tagen zur planmäßigen Zeitwertvereinnahmung aufsetzen",
+     "zahl": "45 DTE",
+     "begruendung": "Diese Laufzeit bietet eine verlässliche Basis für regelmäßige Einnahmen bei kontrollierbarem Zeitwertverfall.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Prämie & Rendite",
+     "regel": "Prämieneinnahmen bei Optionsverkäufen bei rund 1 % des Kontowerts bzw. etwa 700 bis 800 Dollar anpeilen",
+     "zahl": "1 % / 700 bis 800 Dollar",
+     "begruendung": "Passend dimensionierte Prämien sorgen für ein ausgewogenes Verhältnis von Ertrag zu Risiko bezogen auf die Kontogröße.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Strike & Delta",
+     "regel": "Sich nicht in falscher Sicherheit wiegen, nur weil Optionen sehr weit aus dem Geld (wie z. B. Delta 13) verkauft wurden",
+     "zahl": "Delta 13",
+     "begruendung": "Bei einem starken Markteinbruch und gleichzeitiger Vola-Explosion geraten auch weit entfernte Strikes massiv unter Druck.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Verlustbegrenzungsregeln bei Erreichen der Schwellenwerte konsequent ausführen und Trades schließen",
+     "zahl": "",
+     "begruendung": "Ein striktes Schließen verhindert, dass aus einem kleinen Verlust ein existenzgefährdendes Kontoproblem wird.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Einzelne Hype- oder Tech-Aktien nicht übermäßig stark im Gesamtdepot gewichten",
+     "zahl": "20 %",
+     "begruendung": "Starke Rücksetzer in einzelnen Titeln reißen sonst das gesamte Portfolio unverhältnismäßig tief nach unten.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Bei der Eröffnung von Short Puts in Phasen sehr niedriger Volatilität das Risiko eines Vola-Anstiegs einkalkulieren",
+     "zahl": "",
+     "begruendung": "Ein Vola-Anstieg treibt die Optionspreise bei fallenden Kursen zusätzlich drastisch in die Höhe.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Wird als Leitindex zur Verfolgung der Gesamtmarktlage und als Basiswert für Absicherungs- und Stillhalterstrategien genutzt.",
+     "lage": "Nach rund 12 % Korrektur im November wieder im Erholungsmodus mit höheren Hochs."
+    },
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Dient der Beurteilung der Marktvolatilität und des Vega-Risikos im Optionsportfolio.",
+     "lage": "Stieg in der Korrekturspitze über 40 Punkte und ging danach wieder spürbar zurüc"
+    },
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Bestimmt die Sensitivität des Optionspreises zum Basiswert sowie den Abstand des Strikes zum aktuellen Marktpreis.",
+     "lage": ""
+    },
+    {
+     "name": "DTE",
+     "art": "Kennzahl",
+     "wozu": "Gibt die verbleibende Laufzeit in Tagen bis zum Verfall der Option an.",
+     "lage": ""
+    },
+    {
+     "name": "Vega",
+     "art": "Kennzahl",
+     "wozu": "Misst, wie stark der Optionspreis auf Veränderungen der impliziten Volatilität reagiert.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "OptionStrat",
+     "wozu": "Tool zur grafischen Simulation von Optionspositionen, Kursbewegungen und Vola-Szenarien."
+    },
+    {
+     "name": "Der Eichhorn Coaching Optionsbrief",
+     "wozu": "Zweiwöchentliche Publikation mit Marktanalysen, Updates und konkreten Trade-Ideen für Stillhalter."
+    }
+   ],
+   "zitate": [
+    "bevor aus einem kleinen Problem ein großes Problem wird"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 84458
+  },
+  {
+   "id": "E7YasAoJOMo",
+   "titel": "#23: Wem glaubt ihr: Burry, Saylor oder Aschenbrenner?",
+   "datum": "2026-12-02",
+   "zeit": "2026-12-02T18:00:01+00:00",
+   "thema": "Analyse des jüngsten Marktrücksetzers, Zuverlässigkeit des VIX, Chancen bei KI- und Konsumwerten, Kritik an MicroStrategy sowie die Auswirkungen der neuen US-Handelszeiten.",
+   "marktlage": "Nach einem volatilen Rücksetzer im Spätherbst haben sich die Indizes wieder auf das Niveau von Ende Oktober erholt, während der VIX nach einem zwischenzeitlichen Spike Richtung 40 wieder auf etwa 20 zurückgekehrt ist.",
+   "regeln": [
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Laufende Stillhalter-Positionen vor potenziell marktbewegenden Großereignissen bei rund 50 % Gewinn vorzeitig schließen.",
+     "zahl": "50 %",
+     "begruendung": "Vor binären Ereignissen wie Fed-Zinsentscheiden reduziert das frühzeitige Eindecken von Puts mit solidem Gewinn das unkalkulierbare Restrisiko.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Short Puts antizyklisch nach starken Abverkäufen auf stark korrigierte Werte verkaufen.",
+     "zahl": "",
+     "begruendung": "In Panikphasen sind die impliziten Volatilitäten und Optionsprämien überproportional attraktiv, was einen Einstieg mit gutem Puffer ermöglicht.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Das eigene Risiko und die Positionsgrößen so steuern, dass das Depot selbst plötzliche Kurseinbrüche von 50 % schadlos überstehen kann.",
+     "zahl": "50 %",
+     "begruendung": "Unerwartete Flash Crashes, Betrugsfälle oder Overnight-Gaps können jederzeit auftreten und dürfen niemals die Kontoführung gefährden.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Bei stark gegen die Position laufenden Basiswerten die Puts rollen, um Zeit zu gewinnen.",
+     "zahl": "",
+     "begruendung": "Durch das Rollen wird die Laufzeit verlängert und dem Trade die Chance gegeben, bei einer Gegenbewegung wieder im Gewinn zu landen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Stammaktien von Unternehmen meiden, die ihre Aktionäre durch ständige Kapitalmaßnahmen massiv verwässern.",
+     "zahl": "",
+     "begruendung": "Wenn das Management fortlaufend neue Aktien ausgibt, wird der innere Wert je Stammaktie zugunsten anderer Kapitalgeber ausgehöhlt.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Beobachtung der impliziten Volatilität und Suche nach Frühwarn-Divergenzen zum Aktienmarkt.",
+     "lage": "Nach Spike bis 40 wieder auf ca. 20 gesunken."
+    },
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Leitindex zur Beurteilung der allgemeinen Marktlage und Bestimmung der Marktkorrektur-Tiefe.",
+     "lage": "Nach Abverkauf wieder auf das Niveau von Ende Oktober erholt."
+    },
+    {
+     "name": "Saisonalität",
+     "art": "Kennzahl",
+     "wozu": "Historische Einordnung typischer saisonaler Aufwärtsphasen im Jahresendverlauf.",
+     "lage": "Saisonal eigentlich in einer freundlichen Phase."
+    },
+    {
+     "name": "Fear and Greed Index",
+     "art": "Kennzahl",
+     "wozu": "Einschätzung des extremen Sentiments und Feststellung von Panikphasen im Gesamtmarkt.",
+     "lage": "War im jüngsten Zwischentief extrem negativ."
+    },
+    {
+     "name": "Fed-Zinswahrscheinlichkeiten",
+     "art": "Kennzahl",
+     "wozu": "Ermittlung der Markterwartung bezüglich Zinsschritten der US-Notenbank.",
+     "lage": "Markt preist mit über 90 % Wahrscheinlichkeit restriktive Schritte ein."
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Sponsor des Podcasts und Brokerplattform für den Handel mit Optionen und Aktien."
+    },
+    {
+     "name": "CME FedWatch Tool / Fed-Monitor",
+     "wozu": "Tracking der Markt-Wahrscheinlichkeiten für künftige Zinsschritte der Federal Reserve."
+    }
+   ],
+   "zitate": [
+    "Ihr seid selber schuld an euren Verlusten."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 289573
+  },
+  {
+   "id": "ckOlMIKAUcE",
+   "titel": "Cash Settlement einfach erklärt: Was bei #Indexoptionen passiert",
+   "datum": "2026-12-01",
+   "zeit": "2026-12-01T16:10:11+00:00",
+   "thema": "Erklärung des Prinzips von Cash Settlement (Barausgleich) bei der Ausübung bzw. dem Verfall von Indexoptionen.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Sonstiges",
+     "regel": "Bei Indexoptionen die Abrechnung per Barausgleich (Cash Settlement) einkalkulieren",
+     "zahl": "",
+     "begruendung": "Reine Indizes können nicht physisch ins Depot eingebucht werden, weshalb Gewinne oder Verluste bei Fälligkeit direkt dem Verrechnungskonto gutgeschrieben oder belastet werden.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "DAX",
+     "art": "Index",
+     "wozu": "Als Beispiel für einen nicht direkt einbuchbaren Index mit Cash Settlement bei Optionen",
+     "lage": ""
+    },
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Als Beispiel für einen Basiswert mit Barausgleich bei Indexoptionen",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Unterstützer und Broker-Partner des Podcasts"
+    }
+   ],
+   "zitate": [
+    "Cash Settlement heißt, es wird euch ein Betrag gut oder abgeschrieben im Konto."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 5160
+  },
+  {
    "id": "lt3fZrDYq0Q",
    "titel": "#156: Optionsausübung einfach erklärt: Was am Verfallstag wirklich passiert",
    "datum": "2026-11-30",
@@ -1436,7 +1672,10 @@
   "ZA9DABpBe-M",
   "8sMBgMW42Cg",
   "IZmI36XyHP8",
-  "lt3fZrDYq0Q"
+  "lt3fZrDYq0Q",
+  "ckOlMIKAUcE",
+  "E7YasAoJOMo",
+  "NHtT9gFt9Mo"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1453,5 +1692,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-05T14:56Z"
+ "stand": "2026-12-06T14:46Z"
 }
