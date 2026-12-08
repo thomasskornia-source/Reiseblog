@@ -1275,7 +1275,7 @@
   "zeit": "20:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Pianist Ethan Iverson und Altsaxofonist Greg Osby gestalten gemeinsam einen facettenreichen musikalischen Dialog voller Risikobereitschaft.",
+  "kurz": "Pianist Ethan Iverson und Altsaxofonist Greg Osby treten als Duo auf und bieten einen spannenden musikalischen Dialog voller Offenheit und Spielfreude.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1284,7 +1284,7 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
  },
  {
   "id": "events-9164cca804",
@@ -1322,16 +1322,15 @@
   "zeit": "19:00",
   "preis": "",
   "dauer": "4 Std.",
-  "kurz": "Ein abendliches Doppelkonzert mit Wednesday 13 und The Birthday Massacre für Freunde dunkler Rockmusik.",
+  "kurz": "Konzertabend mit Wednesday 13 und The Birthday Massacre live auf dem Gelände des Backstage Kulturzentrums.",
   "tags": [
    "Musik",
-   "Kultur",
    "Abends"
   ],
   "thema": "Konzert & Musik",
   "quelle": "Backstage München (Konzerte)",
   "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
  },
  {
   "id": "events-900ec9929b",
@@ -1405,7 +1404,7 @@
   "lat": 48.14498,
   "lon": 11.52197,
   "rubrik": "events",
-  "titel": "Soen",
+  "titel": "SOEN",
   "ort": "Backstage",
   "adresse": "Reitknechtstr. 6, 80639 München",
   "datum": "2026-12-09",
@@ -1413,16 +1412,15 @@
   "zeit": "18:30",
   "preis": "",
   "dauer": "3,5 Std.",
-  "kurz": "Die schwedische Progressive-Metal-Band Soen präsentiert ihr musikalisches Repertoire auf der Münchner Bühne.",
+  "kurz": "Die Band SOEN gastiert im Münchner Backstage zu einem abendlichen Live-Konzert.",
   "tags": [
    "Musik",
-   "Kultur",
    "Abends"
   ],
   "thema": "Konzert & Musik",
   "quelle": "Backstage München (Konzerte)",
   "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
  },
  {
   "id": "events-d0bfc7759e",
@@ -1437,7 +1435,7 @@
   "zeit": "20:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Mit dem Programm Midwinter Tales interpretiert Stefanie Boltz die Magie und Mythen rund um die Wintersonnenwende.",
+  "kurz": "Mit ihrem Programm Midwinter Tales präsentiert Sängerin Stefanie Boltz stimmungsvolle, vom Zauber des Winters und mythischen Geschichten inspirierte Jazz-Songs.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1446,7 +1444,30 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-e9d3ee53a7",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "VLAD IN TEARS + TerrorTwinz + Distorted Heaven",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-09",
+  "datum_bis": "2026-12-09",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "2 Std.",
+  "kurz": "Gemeinsamer Konzertabend der Gruppen VLAD IN TEARS, TerrorTwinz und Distorted Heaven im Backstage.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-08"
  },
  {
   "id": "events-82253fe4eb",
@@ -1508,7 +1529,7 @@
   "zeit": "20:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Die US-Sängerin Jane Monheit widmet ihr Konzertprogramm Klassikern und Evergreens des legendären Komponisten Cole Porter.",
+  "kurz": "Die US-Sängerin Jane Monheit interpretiert mit zeitloser Eleganz und Charme große Klassiker des amerikanischen Komponisten Cole Porter.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1517,7 +1538,7 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
  },
  {
   "id": "events-f00b767c8d",
@@ -1547,7 +1568,7 @@
   "lat": 48.14498,
   "lon": 11.52197,
   "rubrik": "events",
-  "titel": "Swiss & Die Andern",
+  "titel": "SWISS & DIE ANDERN",
   "ort": "Backstage",
   "adresse": "Reitknechtstr. 6, 80639 München",
   "datum": "2026-12-10",
@@ -1555,16 +1576,15 @@
   "zeit": "19:30",
   "preis": "",
   "dauer": "3,5 Std.",
-  "kurz": "Treffende Texte und Punkrock-Attitüde: Swiss & Die Andern bringen jede Menge Energie ins Backstage.",
+  "kurz": "Live-Auftritt der Band Swiss & Die Andern im Backstage Kulturzentrum.",
   "tags": [
    "Musik",
-   "Kultur",
    "Abends"
   ],
   "thema": "Konzert & Musik",
   "quelle": "Backstage München (Konzerte)",
   "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
  },
  {
   "id": "events-50913053d4",
@@ -1579,16 +1599,249 @@
   "zeit": "20:00",
   "preis": "",
   "dauer": "3 Std.",
-  "kurz": "Musiker wylhem spielt ein stimmungsvolles Abendkonzert in den Räumlichkeiten des Backstage.",
+  "kurz": "Künstler wylhem steht für ein Abendkonzert im Münchner Backstage auf der Bühne.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-9f7a7c8f62",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "Carolina Serdeira Quartet",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sängerin Carolina Serdeira verbindet die Rhythmik des brasilianischen Samba mit harmonischem Jazz und stellt ihr facettenreiches Album Doce vor.",
   "tags": [
    "Musik",
    "Kultur",
    "Abends"
   ],
   "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-ae9b309d53",
+  "rubrik": "events",
+  "titel": "Maria Pascual & Hugo Guezbar Quartet",
+  "ort": "Halle 4 des Einstein",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Das Ensemble verbindet traditionellen Pariser Gypsy Swing mit katalanischem Flair zum Jahresabschluss der renommierten Konzertreihe Swing Manouche.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-dcc53eaf2b",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "SAN2",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Entertainer San2 und seine hochkarätige Soul Patrol begeistern mit Bluesharp-Virtuosität, souliger Leidenschaft und einer mitreißenden Bühnenshow.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-210a2a8d97",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "Jam Session",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-13",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Posaunistin Marie Kuhar leitet die Jazz-Session, bei der auch Einsteigerinnen und Einsteiger zum gemeinsamen Musizieren herzlich willkommen sind.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-f3ba91f3db",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "SELF DECEPTION & ANKOR",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-13",
+  "datum_bis": "2026-12-13",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "4 Std.",
+  "kurz": "Self Deception und Ankor präsentieren ihr musikalisches Programm live im Backstage.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
   "quelle": "Backstage München (Konzerte)",
   "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-ab2afcf70f",
+  "rubrik": "events",
+  "titel": "Clara Haberkamp",
+  "ort": "Halle 4 des Einstein",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "In der Reihe Einsteins Piano präsentiert Pianistin und Sängerin Clara Haberkamp ihr feines Gespür für Klangfarben, Melodien und eindrucksvolle Nuancen.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-f4b1f801ba",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "The Munich Lab Band",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Unter der Leitung von Felix Ecke und Vincent Eberle vereint die Bigband modernen Jazz und klassische Klänge zu einem energiegeladenen Hörerlebnis.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-cc0e1039a9",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "Tineke Postma Group",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Die niederländische Saxofonistin Tineke Postma gastiert mit ihrem hochkarätigen Quintett und Sänger Theo Bleckmann für einen modernen Jazzabend.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-d7b46a7d7f",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "MENTAL CRUELTY",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-17",
+  "datum_bis": "2026-12-17",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "4 Std.",
+  "kurz": "Die Band Mental Cruelty spielt ein abendliches Clubkonzert im Backstage.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-08"
+ },
+ {
+  "id": "events-a5d2b78553",
+  "lat": 48.19469,
+  "lon": 11.60785,
+  "rubrik": "events",
+  "titel": "Azet",
+  "ort": "Zenith",
+  "adresse": "Lilienthalallee 29, 80939 München",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "55 € – 163 €",
+  "dauer": "",
+  "kurz": "Deutschrapper Azet von der KMN Gang gastiert mit seiner bislang größten Solotournee in der Münchner Kulturhalle Zenith.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Zenith, Kulturhalle (Konzerte)",
+  "url": "https://www.in-muenchen.de/locations/zenith.html",
+  "stand": "2026-12-08"
  },
  {
   "id": "food-bdfa06e2a6",
@@ -1984,48 +2237,26 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-wake-up-dead-man",
+  "id": "stream-cat-person",
   "rubrik": "stream",
-  "titel": "Wake Up Dead Man – A Knives Out Mystery",
-  "ort": "Netflix",
+  "titel": "Cat Person",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Benoit Blanc ermittelt in einem Mord an einem Priester; Krimi-Komödie mit Star-Ensemble.",
+  "kurz": "Eine Studentin und ein älterer Mann: aus einer Dating-Anbahnung wird ein unbehaglicher Psychothriller. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-08",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-the-great-flood",
-  "rubrik": "stream",
-  "titel": "The Great Flood",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sci-Fi-Katastrophenfilm: Eine Flutwelle bedroht die Menschheit, einzelne Überlebende kämpfen sich durch.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
+   "Thriller",
    "Drama"
   ],
   "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.netflix.com/de",
+  "url": "https://www.ardmediathek.de",
   "stand": "2026-12-08",
-  "thema": "Netflix"
+  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-dune-teil-1-und-2",
@@ -2045,6 +2276,28 @@
    "Abenteuer"
   ],
   "quelle": "hifi.de Streaming-Starts Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-08",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-fallout-staffel-2",
+  "rubrik": "stream",
+  "titel": "Fallout, Staffel 2",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Lucy und der Ghul reisen nach New Vegas; postapokalyptische Spieleadaption.",
+  "tags": [
+   "Serie",
+   "Sci-Fi",
+   "Action"
+  ],
+  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
   "url": "https://www.primevideo.com",
   "stand": "2026-12-08",
   "thema": "Amazon Prime"
@@ -2070,72 +2323,6 @@
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-08",
   "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-cat-person",
-  "rubrik": "stream",
-  "titel": "Cat Person",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine Studentin und ein älterer Mann: aus einer Dating-Anbahnung wird ein unbehaglicher Psychothriller. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Drama"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-08",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-fallout-staffel-2",
-  "rubrik": "stream",
-  "titel": "Fallout, Staffel 2",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Lucy und der Ghul reisen nach New Vegas; postapokalyptische Spieleadaption.",
-  "tags": [
-   "Serie",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-08",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-the-tower-arte",
-  "rubrik": "stream",
-  "titel": "The Tower",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sonderermittlerin Sarah Collins löst in London einen vertrackten Fall. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Thriller"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-08",
-  "thema": "ARTE Mediathek"
  },
  {
   "id": "stream-mozart-mozart",
@@ -2196,6 +2383,72 @@
    "Serie",
    "Thriller",
    "Krimi"
+  ],
+  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-08",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-the-great-flood",
+  "rubrik": "stream",
+  "titel": "The Great Flood",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sci-Fi-Katastrophenfilm: Eine Flutwelle bedroht die Menschheit, einzelne Überlebende kämpfen sich durch.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Drama"
+  ],
+  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-08",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-the-tower-arte",
+  "rubrik": "stream",
+  "titel": "The Tower",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sonderermittlerin Sarah Collins löst in London einen vertrackten Fall. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Thriller"
+  ],
+  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-08",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-wake-up-dead-man",
+  "rubrik": "stream",
+  "titel": "Wake Up Dead Man – A Knives Out Mystery",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Benoit Blanc ermittelt in einem Mord an einem Priester; Krimi-Komödie mit Star-Ensemble.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
   ],
   "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
   "url": "https://www.netflix.com/de",
