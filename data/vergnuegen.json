@@ -611,53 +611,6 @@
   "stand": "2026-12-05"
  },
  {
-  "id": "events-de913719d1",
-  "lat": 48.1461,
-  "lon": 11.57436,
-  "rubrik": "events",
-  "titel": "Adventssingen am 2. Advent",
-  "ort": "St. Markus",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Stimmungsvolles Chorkonzert mit dem Markus-Chor und Bläsern zum Zuhören und gemeinsamen Mitsingen vorweihnachtlicher Lieder.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-5d3116509c",
-  "lat": 48.16184,
-  "lon": 11.5897,
-  "rubrik": "events",
-  "titel": "Ana Lucía",
-  "ort": "Lustspielhaus",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-06",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Live-Comedyabend mit Ana Lucía im Münchner Lustspielhaus.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
   "id": "events-9bdf9e19ab",
   "lat": 48.13798,
   "lon": 11.58797,
@@ -675,101 +628,6 @@
    "Kultur"
   ],
   "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-21265ec73c",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "Death Angel",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-06",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "3,5 Std.",
-  "kurz": "Fans harter Gitarrenriffs erleben die Thrash-Metal-Legenden Death Angel live bei ihrem Auftritt in München.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-01350841e7",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Die Dreigroschenoper",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "18:30",
-  "preis": "29 bis 74 €",
-  "dauer": "3 Std. 20 Min.",
-  "kurz": "Bertolt Brechts und Kurt Weills Klassiker über Londons Unterwelt und eine Gesellschaft, in der alles dem Geld untergeordnet ist.",
-  "tags": [
-   "Kultur",
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-83989e8565",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Dominik Eulberg Konzert",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dominik Eulberg tritt im Rahmen seiner PRACHTLIEBE & WUNDERFAKTEN Tour 2026 auf Bühne 1 auf.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-bd77616537",
-  "lat": 48.13289,
-  "lon": 11.58949,
-  "rubrik": "events",
-  "titel": "Jazzanova Live feat. Wayne Snow",
-  "ort": "Ampere im Muffatwerk",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-06",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Das Musikkollektiv Jazzanova bringt gemeinsam mit Sänger Wayne Snow Nu-Jazz und Soul live auf die Ampere-Bühne.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-06"
@@ -795,54 +653,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-06"
- },
- {
-  "id": "events-7c73af395d",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "Master Boot Record und Fulci",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-06",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "3 Std.",
-  "kurz": "Synthesizer treffen auf Death Metal: Ein kraftvoller Doppel-Gig mit Master Boot Record und Fulci.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-058368d66a",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Märchen in der Jurte",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "15:00",
-  "preis": "frei",
-  "dauer": "30 Min.",
-  "kurz": "In einer Jurte erzählt Claudia Schleich am knisternden Feuer spannende Märchen für Kinder ab vier Jahren. Der Eintritt ist kostenlos.",
-  "tags": [
-   "Familie",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Familie & Kinder",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-05"
  },
  {
   "id": "events-b661998ab7",
@@ -914,54 +724,6 @@
   "stand": "2026-12-06"
  },
  {
-  "id": "events-4829ca8c72",
-  "lat": 48.13711,
-  "lon": 11.57538,
-  "rubrik": "events",
-  "titel": "Nachbarschafts-Wintergarten an der Bavaria",
-  "ort": "Bavaria",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Gemütlicher winterlicher Treffpunkt unter alten Kastanien abseits des Trubels, mit freiem Eintritt und optional mietbaren Eisstockbahnen.",
-  "tags": [
-   "Draußen",
-   "Kostenlos"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-f6d5040e5d",
-  "lat": 48.11207,
-  "lon": 11.55386,
-  "rubrik": "events",
-  "titel": "Nikolaus-Special & Silent Disco",
-  "ort": "Gasteig HP8",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "17:00",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Freiluft-Nikolausfeier mit Silent Disco über drei DJ-Kanäle sowie Heißgetränken und Snacks auf dem Außengelände.",
-  "tags": [
-   "Musik",
-   "Draußen",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-06"
- },
- {
   "id": "events-fa642fc8ed",
   "lat": 48.14614,
   "lon": 11.55945,
@@ -1008,30 +770,6 @@
   "stand": "2026-12-06"
  },
  {
-  "id": "events-07d73811b5",
-  "lat": 48.09633,
-  "lon": 11.72635,
-  "rubrik": "events",
-  "titel": "Theateraufführung: Ich werde die Welt nicht wiedersehen",
-  "ort": "St. Aegidius Keferloh",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Das Ensemble Die Wolken inszeniert im Kirchenraum Ahmet Altans berührende Texte voller Hoffnung und Freiheitsliebe.",
-  "tags": [
-   "Kultur",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-06"
- },
- {
   "id": "events-b9033d3952",
   "lat": 48.13567,
   "lon": 11.55223,
@@ -1052,53 +790,6 @@
   "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-5478e0cb80",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "Unterfahrt Jam Session",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Posaunistin Marie Kuhar leitet die Jam Session, bei der eigene Kompositionen und freie Improvisationen aufeinandertreffen.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-599fae6b28",
-  "rubrik": "events",
-  "titel": "Winter-Wohnzimmer im Köşk",
-  "ort": "Köşk",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Ein gemütlicher Abend für alle Altersgruppen mit Open Stage und Jam-Session in entspannter Wohnzimmeratmosphäre.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
   "stand": "2026-12-06"
  },
  {
@@ -1445,6 +1136,30 @@
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
   "stand": "2026-12-08"
+ },
+ {
+  "id": "events-5916fd3b51",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Sternenflotte",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-09",
+  "datum_bis": "2026-12-23",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Stimmungsvoller Weihnachtshafen auf dem alten Ausflugsschiff mit Kunsthandwerkshütten, Live-Musik, Glühwein und Streetfood über Sendling.",
+  "tags": [
+   "Märkte",
+   "Kultur",
+   "Kostenlos"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-09"
  },
  {
   "id": "events-e9d3ee53a7",
@@ -1842,6 +1557,76 @@
   "quelle": "Zenith, Kulturhalle (Konzerte)",
   "url": "https://www.in-muenchen.de/locations/zenith.html",
   "stand": "2026-12-08"
+ },
+ {
+  "id": "events-d86687fcd2",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Kasperls Spuikastl: Kasperl und der Weihnachtswichtel",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "15:00",
+  "preis": "5 €",
+  "dauer": "",
+  "kurz": "Bayerisches Kasperltheater für Kinder ab drei Jahren: Ein kleiner Wichtel möchte dem Christkind beim Verteilen der Geschenke helfen.",
+  "tags": [
+   "Familie",
+   "Kultur"
+  ],
+  "thema": "Familie & Kinder",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-09"
+ },
+ {
+  "id": "events-b5f5b7339b",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Kasperls Spuikastl: Kasperl und die Rote Hand",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "13:30",
+  "preis": "5 €",
+  "dauer": "",
+  "kurz": "Bayerisches Kasperltheater für Kinder ab drei Jahren: Kurz vor dem Weihnachtsfest treibt die Rote Hand ihr Unwesen.",
+  "tags": [
+   "Familie",
+   "Kultur"
+  ],
+  "thema": "Familie & Kinder",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-09"
+ },
+ {
+  "id": "events-fb4d9a7a27",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Märchen in der Jurte",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-27",
+  "datum_bis": "",
+  "zeit": "15:00",
+  "preis": "frei",
+  "dauer": "30 Min.",
+  "kurz": "Claudia Schleich erzählt in einer gemütlichen Jurte am knisternden Feuer spannende Märchen für Kinder ab vier Jahren.",
+  "tags": [
+   "Familie",
+   "Kultur",
+   "Kostenlos"
+  ],
+  "thema": "Familie & Kinder",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-09"
  },
  {
   "id": "food-bdfa06e2a6",
