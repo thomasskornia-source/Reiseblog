@@ -107,5 +107,22 @@
    "titel": "Wikipedia: Altstadt von Bamberg",
    "url": "https://de.wikipedia.org/wiki/Altstadt_von_Bamberg"
   }
+ },
+ {
+  "id": "serengeti",
+  "date": "2026-12-09",
+  "titel": "Der Serengeti-Nationalpark",
+  "ort": "Serengeti, Nordtansania",
+  "land": "Tansania",
+  "seit": 1981,
+  "kurz": "Endlose Savanne mit der größten Tierwanderung der Erde und den meisten Löwen Afrikas.",
+  "text": "Stell dir eine Ebene vor, die bis zum Horizont reicht: goldenes Gras, vereinzelte Schirmakazien, dazu ein Himmel, der gefühlt doppelt so groß ist wie bei uns. Das ist die Serengeti im Norden Tansanias. Ihr Name wird oft auf ein Wort der Massai zurückgeführt und mit „endlose Ebene“ übersetzt. Zugegeben, das passt.\n\nBerühmt ist der Park für die große Wanderung. Jedes Jahr ziehen weit über eine Million Gnus, dazu Hunderttausende Zebras und Thomson-Gazellen, in einem riesigen Kreis von rund tausend Kilometern durch Tansania und Kenia. Sie folgen dem Regen und dem frischen Gras, und die Raubtiere ziehen hinterher. Löwen gibt es hier so viele wie sonst kaum irgendwo in Afrika, dazu Leoparden, Geparden, Tüpfelhyänen und Wildhunde. Nur ein einziger Fluss, der Mara, führt das ganze Jahr über Wasser. In trockenen Jahren wird er zum Nadelöhr, und die Überquerungen gehören zu den dramatischsten Momenten der Tierwelt.\n\nDer Nationalpark wurde schon im Jahr 1940 als Schutzgebiet eingerichtet und ist mit rund fünfzehntausend Quadratkilometern größer als manches Bundesland. Er ist das Herzstück eines viel größeren Ökosystems, zu dem auch das benachbarte Ngorongoro-Schutzgebiet und die Masai Mara in Kenia gehören. Über fünfhundert Vogelarten leben hier, und Strauße sind in der Serengeti besonders häufig.\n\nDie UNESCO nahm die Serengeti im Jahr 1981 in die Welterbeliste auf, als Naturerbe nach den Kriterien für außergewöhnliche Naturschauspiele und für Artenvielfalt. Der Schutz ist bis heute eine Daueraufgabe, denn Wasser, Wilderei und Besucherströme wollen gut ausbalanciert sein.",
+  "sprech": "Der Serengeti-Nationalpark in Tansania. Stell dir eine Ebene vor, die bis zum Horizont reicht: goldenes Gras, vereinzelte Schirmakazien, dazu ein Himmel, der gefühlt doppelt so groß ist wie bei uns. Das ist die Serengeti im Norden Tansanias. Ihr Name wird oft auf ein Wort der Massai zurückgeführt und mit „endlose Ebene“ übersetzt. Zugegeben, das passt. Berühmt ist der Park für die große Wanderung. Jedes Jahr ziehen weit über eine Million Gnus, dazu Hunderttausende Zebras und Thomson-Gazellen, in einem riesigen Kreis von rund eintausend Kilometern durch Tansania und Kenia. Sie folgen dem Regen und dem frischen Gras, und die Raubtiere ziehen hinterher. Löwen gibt es hier so viele wie sonst kaum irgendwo in Afrika, dazu Leoparden, Geparden, Tüpfelhyänen und Wildhunde. Nur ein einziger Fluss, der Mara, führt das ganze Jahr über Wasser. In trockenen Jahren wird er zum Nadelöhr, und die Überquerungen gehören zu den dramatischsten Momenten der Tierwelt. Der Nationalpark wurde schon im Jahr neunzehnhundertvierzig als Schutzgebiet eingerichtet und ist mit rund fünfzehntausend Quadratkilometern größer als manches Bundesland. Er ist das Herzstück eines viel größeren Ökosystems, zu dem auch das benachbarte Ngorongoro-Schutzgebiet und die Masai Mara in Kenia gehören. Über fünfhundert Vogelarten leben hier, und Strauße sind in der Serengeti besonders häufig. Die UNESCO nahm die Serengeti im Jahr neunzehnhunderteinundachtzig in die Welterbeliste auf, als Naturerbe nach den Kriterien für außergewöhnliche Naturschauspiele und für Artenvielfalt. Der Schutz ist bis heute eine Daueraufgabe, denn Wasser, Wilderei und Besucherströme wollen gut ausbalanciert sein.",
+  "lat": -2.4,
+  "lon": 34.6,
+  "quelle": {
+   "titel": "UNESCO Welterbezentrum: Serengeti National Park",
+   "url": "https://whc.unesco.org/en/list/156/"
+  }
  }
 ]
