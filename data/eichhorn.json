@@ -1,6 +1,210 @@
 {
  "beitraege": [
   {
+   "id": "ADox8ZFto6U",
+   "titel": "#157: Wheel-Strategie auf ETFs – Prämie kassieren ohne Einzelaktien-Risiko",
+   "datum": "2026-12-07",
+   "zeit": "2026-12-07T11:00:07+00:00",
+   "thema": "Umsetzung der Wheel-Strategie auf ETFs, Branchen und Rohstoffe sowie deren Besonderheiten bei LEAPS und steuerlicher Behandlung.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Strike & Delta",
+     "regel": "LEAPS-Puts mit einem Delta von 30 bis 50 am Geld bei hoher Volatilität verkaufen.",
+     "zahl": "Delta 30 bis 50",
+     "begruendung": "Man erhält einen hohen Zeitwert sowie hohe Prämieneinnahmen und federt Kursrücksetzer besser ab.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Laufzeit",
+     "regel": "Bei LEAP-Optionen Laufzeiten von mindestens einem Jahr Restlaufzeit wählen.",
+     "zahl": "mindestens 1 Jahr",
+     "begruendung": "Lange Laufzeiten bieten mehr Zeitwert und die 'Griechen' verhalten sich entspannter bei Marktschwankungen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Prämie & Rendite",
+     "regel": "Keine weit aus dem Geld liegenden Optionen mit minimaler Prämie und langer Restlaufzeit verkaufen.",
+     "zahl": "0,5 %",
+     "begruendung": "Ein asymmetrisches Risikoverhältnis von 0,5 % Prämie zu vollem Kursverlustrisiko lohnt sich nicht.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Bei ausländischen Brokern keine ETFs andienen lassen, sondern Optionen vorher rollen oder schließen.",
+     "zahl": "",
+     "begruendung": "ETFs unterliegen dem Investmentsteuergesetz und führen bei ausländischen Brokern zu komplexen Steuerproblemen (wie der Vorabpauschale).",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Für die Wheel-Strategie auf ETFs liquide Index-, Branchen- oder Länder-ETFs nutzen.",
+     "zahl": "",
+     "begruendung": "ETFs reduzieren das Einzeltitelrisiko bei Branchencrashs und können Krisen besser aussitzen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Rohstoff-ETCs auf Terminmärkte (wie Öl) meiden oder Rollverluste beachten.",
+     "zahl": "",
+     "begruendung": "Contango führt bei Terminmarkt-ETCs langfristig zu starken Performanceverlusten durch Rollverluste.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "SKEW",
+     "art": "Index",
+     "wozu": "Zeigt das Verhältnis von Call- zu Put-Prämien und erklärt, warum Call-Prämien oft sehr gering ausfallen.",
+     "lage": ""
+    },
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Dient zur Auswahl des Basispreises beim Verkauf von LEAP-Optionen.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Sponsor des Podcasts und genannter Broker."
+    }
+   ],
+   "zitate": [
+    "Ein ETF ist keine Aktie. Punkt.",
+    "Das ist die Wheel-Strategie."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 138400
+  },
+  {
+   "id": "ZSLd49mMtS4",
+   "titel": "$120 Prämie, $3.000 Verlust: Short Calls auf den VIX",
+   "datum": "2026-12-06",
+   "zeit": "2026-12-06T11:00:20+00:00",
+   "thema": "Gefahren beim einfachen Aussitzen nackter Short Calls auf den VIX und warum definierte Bear Call Spreads mit gestaffeltem Einstieg die bessere Wahl sind.",
+   "marktlage": "Der VIX notiert nach einem zwischenzeitlichen Anstieg im Rahmen der November-Korrektur wieder auf einem niedrigeren Niveau um 18 bis 19 Punkte.",
+   "regeln": [
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Beim Shorten von Volatilität Bear Call Spreads statt nackter Short Calls nutzen",
+     "zahl": "",
+     "begruendung": "Spreads begrenzen das maximale Verlustrisiko und schützen vor extremen Margin-Anstiegen bei explosiven Volatilitäts-Spikes.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Den maximalen Verlust einer Position auf einen geringen Prozentsatz des Gesamtdepots begrenzen",
+     "zahl": "0,6 % bis 1 %",
+     "begruendung": "So gefährdet auch ein vollständiger Verlust bei extremen Marktbewegungen nicht das Gesamtkonto.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "Positionen in volatilen Phasen schrittweise und zeitlich gestaffelt aufbauen",
+     "zahl": "",
+     "begruendung": "Niemand trifft verlässlich das exakte Markttief bzw. das Hoch der Volatilität, und eine Staffelung verhindert verfrühtes All-In-Gehen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Nackte Short Calls auf Volatilität nicht einfach aussitzen wollen",
+     "zahl": "",
+     "begruendung": "Der VIX kann sich in Krisen vervielfachen, wodurch Buchverluste, Margin-Anforderungen und Korrelationen das Depot sprengen können.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Prämie & Rendite",
+     "regel": "Bei Bear Call Spreads ein ausgewogenes Verhältnis von Prämie zu Maximalrisiko anstreben",
+     "zahl": "ca. 200 $ zu 800 $",
+     "begruendung": "Ein Verhältnis von etwa 1:4 liefert ein deutlich besseres Chance-Risiko-Profil als extrem weite Spreads mit 1:10.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Wird als Stimmungs- und Volatilitätsbarometer für den US-Aktienmarkt beobachtet.",
+     "lage": "um 18 bis 19 Punkte"
+    },
+    {
+     "name": "VIX-Terminstruktur",
+     "art": "Datenquelle",
+     "wozu": "Dient zur Bestimmung der Preise und Basiswerte der zugrundeliegenden VIX-Futures für die Optionspreisfindung.",
+     "lage": ""
+    },
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Referenzindex für die übergeordnete Marktbewegung und Korrekturphasen.",
+     "lage": ""
+    },
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Wird zur Auswahl der Strikes und Einschätzung der Ausübungswahrscheinlichkeit herangezogen.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "OptionStrat",
+     "wozu": "Visualisierung und Analyse von Optionsstrategien, Gewinn- und Verlustprofilen sowie Volatilitätsszenarien"
+    },
+    {
+     "name": "Tradility",
+     "wozu": "Analyse der VIX-Futures-Terminstrukturkurve"
+    },
+    {
+     "name": "Interactive Brokers TWS",
+     "wozu": "Handelsplattform zur Verwaltung von Optionen, Spreads und Depotpositionen"
+    },
+    {
+     "name": "Eichhorn Coaching Optionsbrief",
+     "wozu": "Zweiwöchentlicher Informationsdienst mit Marktanalysen, Optionswissen und konkreten Trades"
+    }
+   ],
+   "zitate": [
+    "Bevor ein kleines Problem zu einem großen wird, lass ich es gar nicht erst dazu kommen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 76592
+  },
+  {
+   "id": "kBGCQzTvLGc",
+   "titel": "Von 100 auf 50 auf 120: Haltet ihr das aus?",
+   "datum": "2026-12-04",
+   "zeit": "2026-12-04T14:00:06+00:00",
+   "thema": "Umgang mit extremen kurzzeitigen Kurseinbrüchen und deren schneller Erholung am Markt.",
+   "marktlage": "Märkte neigen zu plötzlichen, scharfen Rücksetzern, die sich oft ebenso schnell wieder auf den Einstandspreis erholen.",
+   "regeln": [
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Kurzzeitige starke Markteinbrüche aushalten und die Gelegenheiten gezielt nutzen",
+     "zahl": "",
+     "begruendung": "Starke Rücksetzer bei fairen Bewertungen federn oft rasch wieder auf das vorherige Niveau zurück.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Als unterstützender Broker des Podcasts genannt."
+    }
+   ],
+   "zitate": [
+    "man muss sowas eher mal aushalten können"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 6352
+  },
+  {
    "id": "NHtT9gFt9Mo",
    "titel": "Stillhalter im November: Warum so viele Geld verloren haben",
    "datum": "2026-12-03",
@@ -1675,7 +1879,10 @@
   "lt3fZrDYq0Q",
   "ckOlMIKAUcE",
   "E7YasAoJOMo",
-  "NHtT9gFt9Mo"
+  "NHtT9gFt9Mo",
+  "kBGCQzTvLGc",
+  "ZSLd49mMtS4",
+  "ADox8ZFto6U"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1692,5 +1899,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-06T14:46Z"
+ "stand": "2026-12-09T19:13Z"
 }
