@@ -2022,31 +2022,30 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-cat-person",
+  "id": "stream-in-a-holidaze",
   "rubrik": "stream",
-  "titel": "Cat Person",
-  "ort": "ARD Mediathek",
+  "titel": "In a Holidaze",
+  "ort": "Netflix",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Eine Studentin und ein älterer Mann: aus einer Dating-Anbahnung wird ein unbehaglicher Psychothriller. Verfügbarkeit bitte prüfen.",
+  "kurz": "Weihnachtskomödie: Eine junge Frau erlebt dieselben Feiertage immer wieder und sucht den Ausweg aus der Zeitschleife.",
   "tags": [
    "Film",
-   "Thriller",
-   "Drama"
+   "Komödie"
   ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-08",
-  "thema": "ARD Mediathek"
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-09",
+  "thema": "Netflix"
  },
  {
-  "id": "stream-dune-teil-1-und-2",
+  "id": "stream-geklaute-weihnachten",
   "rubrik": "stream",
-  "titel": "Dune Teil 1 und 2",
+  "titel": "Geklaute Weihnachten",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -2054,43 +2053,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Wüstenplanet-Epos um Paul Atreides; beide Teile ab 10.12. im Abo.",
+  "kurz": "Actionkomödie mit Arnold Schwarzenegger und Alan Ritchson, ein Prime-Original zu Weihnachten.",
   "tags": [
    "Film",
-   "Sci-Fi",
-   "Abenteuer"
+   "Action",
+   "Komödie"
   ],
-  "quelle": "hifi.de Streaming-Starts Dezember 2026",
+  "quelle": "Streaming-Neuheiten Dezember 2026",
   "url": "https://www.primevideo.com",
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-fallout-staffel-2",
+  "id": "stream-mordach-blutiger-schnee",
   "rubrik": "stream",
-  "titel": "Fallout, Staffel 2",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Lucy und der Ghul reisen nach New Vegas; postapokalyptische Spieleadaption.",
-  "tags": [
-   "Serie",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-08",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-hannah-und-ihre-schwestern",
-  "rubrik": "stream",
-  "titel": "Hannah und ihre Schwestern",
+  "titel": "Mordach – Blutiger Schnee",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2098,43 +2075,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Woody-Allen-Klassiker über drei Schwestern und ihre Beziehungen in New York. Verfügbarkeit bitte prüfen.",
+  "kurz": "Zweiteiliger Krimi im verschneiten Setting. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Komödie",
-   "Drama"
+   "Krimi",
+   "Thriller"
   ],
-  "quelle": "JustWatch ARD Mediathek Neu",
+  "quelle": "Streaming-Neuheiten Dezember 2026",
   "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-mozart-mozart",
+  "id": "stream-a-weekend-in-taipei",
   "rubrik": "stream",
-  "titel": "Mozart/Mozart",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama-Serie rund um Mozart. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-08",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-single-bells-staffel-2",
-  "rubrik": "stream",
-  "titel": "Single Bells, Staffel 2",
+  "titel": "A Weekend in Taipei",
   "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
@@ -2142,20 +2097,42 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Comedy-Serie, zweite Staffel, bereits online. Verfügbarkeit bitte prüfen.",
+  "kurz": "Thriller aus dem ZDF-Streamingangebot, seit 7. Dezember online. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Komödie"
+   "Film",
+   "Thriller",
+   "Action"
   ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
+  "quelle": "Streaming-Neuheiten Dezember 2026",
   "url": "https://www.zdf.de",
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-stadt-der-schatten",
+  "id": "stream-die-fraggles-ein-grosses-geschenk",
   "rubrik": "stream",
-  "titel": "Stadt der Schatten",
+  "titel": "Die Fraggles: Ein großes Geschenk",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachtsfilm mit den Fraggles, seit 2. Dezember bei Apple TV.",
+  "tags": [
+   "Film",
+   "Familie"
+  ],
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-09",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-trinity",
+  "rubrik": "stream",
+  "titel": "Trinity",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2163,81 +2140,102 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller-Serie, bereits gestartet.",
+  "kurz": "Thrillerserie vom Schöpfer von Bodyguard und Line of Duty, seit 1. Dezember.",
+  "tags": [
+   "Serie",
+   "Thriller"
+  ],
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-09",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-westend-girl",
+  "rubrik": "stream",
+  "titel": "Westend Girl",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Eine 18-Jährige entdeckt das Doppelleben ihrer Eltern im Drogenhandel. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
    "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-08",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-the-great-flood",
-  "rubrik": "stream",
-  "titel": "The Great Flood",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sci-Fi-Katastrophenfilm: Eine Flutwelle bedroht die Menschheit, einzelne Überlebende kämpfen sich durch.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
    "Drama"
   ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-08",
-  "thema": "Netflix"
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-09",
+  "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-the-tower-arte",
+  "id": "stream-ludwig-moerderische-raetsel",
   "rubrik": "stream",
-  "titel": "The Tower",
-  "ort": "ARTE Mediathek",
+  "titel": "Ludwig – Mörderische Rätsel",
+  "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Sonderermittlerin Sarah Collins löst in London einen vertrackten Fall. Verfügbarkeit bitte prüfen.",
+  "kurz": "Ein scheuer Rätselautor ermittelt in Cambridge für seinen verschwundenen Zwillingsbruder. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
    "Krimi",
-   "Thriller"
+   "Komödie"
   ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-08",
-  "thema": "ARTE Mediathek"
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-09",
+  "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-wake-up-dead-man",
+  "id": "stream-blade-runner-2099",
   "rubrik": "stream",
-  "titel": "Wake Up Dead Man – A Knives Out Mystery",
-  "ort": "Netflix",
+  "titel": "Blade Runner 2099",
+  "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Benoit Blanc ermittelt in einem Mord an einem Priester; Krimi-Komödie mit Star-Ensemble.",
+  "kurz": "Im Jahr 2099 gibt sich eine Frau als Replikantin aus, um als Blade Runner zu arbeiten.",
   "tags": [
-   "Film",
-   "Krimi",
-   "Komödie"
+   "Serie",
+   "Sci-Fi",
+   "Action"
   ],
-  "quelle": "zdfheute Streaming-Tipps Weihnachten 2026",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-08",
-  "thema": "Netflix"
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-09",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-carl-hiaasen-s-bad-monkey-staffel-2",
+  "rubrik": "stream",
+  "titel": "Carl Hiaasen's Bad Monkey, Staffel 2",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Cop-Comedy: Ein entlassener Polizist wird auf den Keys Restaurantinspektor und stolpert in neue Fälle.",
+  "tags": [
+   "Serie",
+   "Komödie",
+   "Krimi"
+  ],
+  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-09",
+  "thema": "Apple TV"
  }
 ]
