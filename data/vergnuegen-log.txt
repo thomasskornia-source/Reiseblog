@@ -1,11 +1,14 @@
 FEHLER buehne-staatsoper HTTP Error 403: Forbidden
+ok buehne-residenztheater 10 Tipps
+ok buehne-kammerspiele 10 Tipps
+ok muenchen-de-wochenende 10 Tipps
+gemini-3.8-flash: HTTP 503
+gemini-3.8-flash: The read operation timed out
+ok muenchen-travel-kalender 0 Tipps
+gemini-3.8-flash: The read operation timed out
+ok eintrittfrei 4 Tipps
+gemini-3.8-flash: HTTP 503
 gemini-3.8-flash: HTTP 429
-ok musik-alte-utting 4 Tipps
-gemini-3.8-flash: HTTP 429
-gemini-flash-latest: HTTP 429
-FEHLER buehne-residenztheater gemini-flash-latest: HTTP 429
-gemini-3.8-flash: HTTP 429
-gemini-flash-latest: HTTP 429
-FEHLER buehne-kammerspiele gemini-flash-latest: HTTP 429
-Zwei Mal in Folge Tempolimit, Abbruch bis zum nächsten Lauf
-Fertig: 1 Quellen ok, 3 Fehler, 4 neue Tipps, 99 gesamt
+ok mitvergnuegen-wochenende 0 Tipps
+ok buehne-volkstheater 10 Tipps
+Fertig: 7 Quellen ok, 1 Fehler, 42 neue Tipps, 108 gesamt
