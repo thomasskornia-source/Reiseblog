@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04",
+ "stand": "2026-12-09",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 35,
+   "tage_anzahl": 36,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-09",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorrotation in Value- und Standardwerte",
     "Tech- und KI-Sektor"
    ],
-   "rolle": "Schwäche in diesen zuvor tragenden Marktsegmenten zieht breitere Tech-Bereiche nach unten.",
+   "rolle": "Die Bankenkommentare zeigen ein gespaltenes Bild zwischen zyklischen Schwächen und stabiler Konsumnachfrage.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -271,6 +271,13 @@
       "Krypto- und Softwaresektor"
      ],
      "rolle": "Schwäche in diesen zuvor tragenden Marktsegmenten zieht breitere Tech-Bereiche nach unten."
+    },
+    "2026-12-09": {
+     "p": 0,
+     "namen": [
+      "Marktbreite (S&P 500 vs. Equal Weight)"
+     ],
+     "rolle": "Die Bankenkommentare zeigen ein gespaltenes Bild zwischen zyklischen Schwächen und stabiler Konsumnachfrage."
     }
    }
   },
@@ -534,14 +541,14 @@
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 30,
+   "tage_anzahl": 31,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-09",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt.",
+   "rolle": "Anhaltend hohe Kapitalmarktzinsen verteuern Finanzierungen und erhöhen den Bewertungsdruck auf Technologiewerte.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -752,15 +759,22 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Anhaltend hohe Kapitalmarktzinsen verteuern Finanzierungen und erhöhen den Bewertungsdruck auf Technologiewerte."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 30,
+   "tage_anzahl": 31,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-09",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -770,7 +784,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung.",
+   "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -994,6 +1008,221 @@
       "Marktpsychologie und Nervosität"
      ],
      "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen."
+    }
+   }
+  },
+  {
+   "kategorie": "Sonstiges",
+   "status": "bestaetigt",
+   "tage_anzahl": 27,
+   "erstmals": "2026-10-08",
+   "zuletzt": "2026-12-09",
+   "name": "Tech-Investitionszyklus (CapEx)",
+   "namen": [
+    "Tech-Investitionszyklus (CapEx)",
+    "Aktienüberangebot durch Kapitalerhöhungen & IPOs",
+    "Aktienrückkäufe",
+    "US-Infrastrukturausfälle (IT Outages)"
+   ],
+   "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor.",
+   "tage": {
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die massiven Unternehmensausgaben treiben das Wachstum der führenden Tech-Konzerne an."
+    },
+    "2026-10-12": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Zweifel an der Tragfähigkeit der massiven Investitionen belasten das gesamte Marktumfeld im Technologiesektor."
+    },
+    "2026-10-13": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Befürchtungen über nachlassende Investitionsdynamik und teure Kreditfinanzierungen im Halbleiterbereich belasten das Sentiment."
+    },
+    "2026-10-15": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Wachsende Skepsis bei KI-Investitionen gefährdet die Fortsetzung der Rallye bei Halbleitern und Tech-Schwergewichten."
+    },
+    "2026-10-19": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Analystenberichte zu überzogenen KI-Ausgaben und sinkenden Token-Preisen schüren Skepsis gegenüber der Rentabilität der Branche."
+    },
+    "2026-10-20": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Furcht vor Überinvestitionen und sinkenden Preisen bremst die Leitbranche des bisherigen Bullenmarkts aus."
+    },
+    "2026-10-21": {
+     "p": 2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Anhaltend hohe Investitionsausgaben untermauern den KI-Trend und treiben verwandte Sektoren an."
+    },
+    "2026-10-23": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Aggressive Kapazitätsausweitungen drohen die Margen der Technologiekonzerne zukünftig merklich zu belasten."
+    },
+    "2026-10-26": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)",
+      "Aktienüberangebot durch Kapitalerhöhungen & IPOs"
+     ],
+     "rolle": "Der dramatische Wandel von Aktienrückkäufen hin zu einer Flut an Neuemissionen und Kapitalerhöhungen belastet die Kapitalströme an der Wall Street."
+    },
+    "2026-10-28": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sollten die Hyperscaler ihre massiven Investitionen zurückfahren, droht dem gesamten KI-getriebenen Aufwärtstrend der Nährboden entzogen zu werden."
+    },
+    "2026-10-29": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Frage nach der Nachhaltigkeit der massiven KI- und Infrastrukturinvestitionen verunsichert den Markt."
+    },
+    "2026-10-30": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Gedämpfte Investitionsausgaben der Tech-Giganten bedrohen das Fundament des gesamten KI-Booms und belasten Halbleiter- sowie Infrastrukturwerte."
+    },
+    "2026-11-03": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Das massive Angebot an neuen Papieren saugt Liquidität ab und belastet die Multiples im Technologiesektor."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Aktienrückkäufe"
+     ],
+     "rolle": "Wieder einsetzende Unternehmensrückkäufe erzeugen erhebliche zusätzliche Nachfrage am Markt."
+    },
+    "2026-11-05": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sorgen um Finanzierungsengpässe und verlangsamten Ausbau treffen das Kernnarrativ der KI-Rallye."
+    },
+    "2026-11-09": {
+     "p": 2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Stabile Investitionserwartungen stützen das Vertrauen in den KI-Sektor nach den jüngsten Kursrückschlägen."
+    },
+    "2026-11-11": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Hohe geplante Ausgaben für Rechenzentren und unersättliche Chip-Nachfrage beruhigen den Technologiesektor."
+    },
+    "2026-11-12": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die fundamental starke Nachfrage im Cloud- und KI-Sektor bildet das Fundament für die Ertragsstärke der führenden Tech-Konzerne."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Kürzungen bei den Investitionserwartungen schüren Wachstumsängste und belasten die Schwergewichte im Technologiesektor."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die ungebrochene Dynamik bei KI-Investitionen sichert das übergeordnete Marktwachstum im Halbleiterbereich ab."
+    },
+    "2026-11-18": {
+     "p": 0,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)",
+      "US-Infrastrukturausfälle (IT Outages)"
+     ],
+     "rolle": "Unerklärte Systemunterbrechungen verunsichern Anleger und erweisen sich als spürbarer Belastungsfaktor für den Gesamthandel."
+    },
+    "2026-11-19": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Eine Verlangsamung der KI-Investitionen trifft den Kern des bisherigen Markt- und Tech-Aufschwungs."
+    },
+    "2026-11-24": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Sorge vor einem bevorstehenden Zenit bei KI-Investitionen belastet die Kernstütze der bisherigen Börsenrally."
+    },
+    "2026-11-25": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
+    },
+    "2026-12-01": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor."
     }
    }
   },
@@ -1195,212 +1424,11 @@
    }
   },
   {
-   "kategorie": "Sonstiges",
-   "status": "bestaetigt",
-   "tage_anzahl": 26,
-   "erstmals": "2026-10-08",
-   "zuletzt": "2026-12-01",
-   "name": "Tech-Investitionszyklus (CapEx)",
-   "namen": [
-    "Tech-Investitionszyklus (CapEx)",
-    "Aktienüberangebot durch Kapitalerhöhungen & IPOs",
-    "Aktienrückkäufe",
-    "US-Infrastrukturausfälle (IT Outages)"
-   ],
-   "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte.",
-   "tage": {
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die massiven Unternehmensausgaben treiben das Wachstum der führenden Tech-Konzerne an."
-    },
-    "2026-10-12": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Zweifel an der Tragfähigkeit der massiven Investitionen belasten das gesamte Marktumfeld im Technologiesektor."
-    },
-    "2026-10-13": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Befürchtungen über nachlassende Investitionsdynamik und teure Kreditfinanzierungen im Halbleiterbereich belasten das Sentiment."
-    },
-    "2026-10-15": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Wachsende Skepsis bei KI-Investitionen gefährdet die Fortsetzung der Rallye bei Halbleitern und Tech-Schwergewichten."
-    },
-    "2026-10-19": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Analystenberichte zu überzogenen KI-Ausgaben und sinkenden Token-Preisen schüren Skepsis gegenüber der Rentabilität der Branche."
-    },
-    "2026-10-20": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Furcht vor Überinvestitionen und sinkenden Preisen bremst die Leitbranche des bisherigen Bullenmarkts aus."
-    },
-    "2026-10-21": {
-     "p": 2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Anhaltend hohe Investitionsausgaben untermauern den KI-Trend und treiben verwandte Sektoren an."
-    },
-    "2026-10-23": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Aggressive Kapazitätsausweitungen drohen die Margen der Technologiekonzerne zukünftig merklich zu belasten."
-    },
-    "2026-10-26": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)",
-      "Aktienüberangebot durch Kapitalerhöhungen & IPOs"
-     ],
-     "rolle": "Der dramatische Wandel von Aktienrückkäufen hin zu einer Flut an Neuemissionen und Kapitalerhöhungen belastet die Kapitalströme an der Wall Street."
-    },
-    "2026-10-28": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sollten die Hyperscaler ihre massiven Investitionen zurückfahren, droht dem gesamten KI-getriebenen Aufwärtstrend der Nährboden entzogen zu werden."
-    },
-    "2026-10-29": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Frage nach der Nachhaltigkeit der massiven KI- und Infrastrukturinvestitionen verunsichert den Markt."
-    },
-    "2026-10-30": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Gedämpfte Investitionsausgaben der Tech-Giganten bedrohen das Fundament des gesamten KI-Booms und belasten Halbleiter- sowie Infrastrukturwerte."
-    },
-    "2026-11-03": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Das massive Angebot an neuen Papieren saugt Liquidität ab und belastet die Multiples im Technologiesektor."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Aktienrückkäufe"
-     ],
-     "rolle": "Wieder einsetzende Unternehmensrückkäufe erzeugen erhebliche zusätzliche Nachfrage am Markt."
-    },
-    "2026-11-05": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sorgen um Finanzierungsengpässe und verlangsamten Ausbau treffen das Kernnarrativ der KI-Rallye."
-    },
-    "2026-11-09": {
-     "p": 2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Stabile Investitionserwartungen stützen das Vertrauen in den KI-Sektor nach den jüngsten Kursrückschlägen."
-    },
-    "2026-11-11": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Hohe geplante Ausgaben für Rechenzentren und unersättliche Chip-Nachfrage beruhigen den Technologiesektor."
-    },
-    "2026-11-12": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die fundamental starke Nachfrage im Cloud- und KI-Sektor bildet das Fundament für die Ertragsstärke der führenden Tech-Konzerne."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Kürzungen bei den Investitionserwartungen schüren Wachstumsängste und belasten die Schwergewichte im Technologiesektor."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die ungebrochene Dynamik bei KI-Investitionen sichert das übergeordnete Marktwachstum im Halbleiterbereich ab."
-    },
-    "2026-11-18": {
-     "p": 0,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)",
-      "US-Infrastrukturausfälle (IT Outages)"
-     ],
-     "rolle": "Unerklärte Systemunterbrechungen verunsichern Anleger und erweisen sich als spürbarer Belastungsfaktor für den Gesamthandel."
-    },
-    "2026-11-19": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Eine Verlangsamung der KI-Investitionen trifft den Kern des bisherigen Markt- und Tech-Aufschwungs."
-    },
-    "2026-11-24": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Sorge vor einem bevorstehenden Zenit bei KI-Investitionen belastet die Kernstütze der bisherigen Börsenrally."
-    },
-    "2026-11-25": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally."
-    },
-    "2026-11-30": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
-    },
-    "2026-12-01": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte."
-    }
-   }
-  },
-  {
    "kategorie": "Gewinnsaison",
    "status": "bestaetigt",
-   "tage_anzahl": 25,
+   "tage_anzahl": 26,
    "erstmals": "2026-10-05",
-   "zuletzt": "2026-12-02",
+   "zuletzt": "2026-12-09",
    "name": "Q3-Gewinnschätzungen",
    "namen": [
     "Q3-Gewinnschätzungen",
@@ -1409,7 +1437,7 @@
     "S&P 500 Bewertung & KGV",
     "Forward-KGV & Gewinnschätzungen"
    ],
-   "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen.",
+   "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab.",
    "tage": {
     "2026-10-05": {
      "p": 2,
@@ -1585,6 +1613,13 @@
       "Q3-Gewinnschätzungen"
      ],
      "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen."
+    },
+    "2026-12-09": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab."
     }
    }
   },
@@ -1782,14 +1817,14 @@
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 22,
+   "tage_anzahl": 23,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-09",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist.",
+   "rolle": "Die Projektionen weiterer Zinsschritte und ein höherer neutraler Zins zerstören Hoffnungen auf eine geldpolitische Lockerung.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1944,6 +1979,13 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Projektionen weiterer Zinsschritte und ein höherer neutraler Zins zerstören Hoffnungen auf eine geldpolitische Lockerung."
     }
    }
   },
@@ -2107,9 +2149,9 @@
   {
    "kategorie": "Konjunktur",
    "status": "bestaetigt",
-   "tage_anzahl": 17,
+   "tage_anzahl": 18,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-09",
    "name": "Industrie- und Exportdaten (Asien & USA)",
    "namen": [
     "Industrie- und Exportdaten (Asien & USA)",
@@ -2119,7 +2161,7 @@
     "US-Einzelhandelsumsätze",
     "Atlanta Fed GDPNow"
    ],
-   "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben.",
+   "rolle": "Die schwächeren Exportzahlen nähren Befürchtungen vor einem erreichten Wachstumshöhepunkt im Chipsektor.",
    "tage": {
     "2026-10-01": {
      "p": 0,
@@ -2240,21 +2282,28 @@
       "Konsumausgaben (Black Friday)"
      ],
      "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Die schwächeren Exportzahlen nähren Befürchtungen vor einem erreichten Wachstumshöhepunkt im Chipsektor."
     }
    }
   },
   {
    "kategorie": "Inflation",
    "status": "bestaetigt",
-   "tage_anzahl": 16,
+   "tage_anzahl": 17,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-11-30",
+   "zuletzt": "2026-12-09",
    "name": "Inflationsdynamik",
    "namen": [
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte.",
+   "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer strafferen Gangart zum Nachteil von Aktien.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2367,6 +2416,13 @@
       "Inflationsdynamik"
      ],
      "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte."
+    },
+    "2026-12-09": {
+     "p": 0,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer strafferen Gangart zum Nachteil von Aktien."
     }
    }
   },
@@ -2449,15 +2505,15 @@
   },
   {
    "kategorie": "Dollar & Währungen",
-   "status": "beobachtet",
-   "tage_anzahl": 2,
+   "status": "bestaetigt",
+   "tage_anzahl": 3,
    "erstmals": "2026-10-16",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-09",
    "name": "US-Dollar",
    "namen": [
     "US-Dollar"
    ],
-   "rolle": "Unternehmen warnen zunehmend davor, dass ungünstige Währungseffekte das künftige Gewinnwachstum schmälern.",
+   "rolle": "Ein starker Dollar verteuert US-Exporte und schmälert die Auslandseinnahmen der Konzerne im S&P 500.",
    "tage": {
     "2026-10-16": {
      "p": 1,
@@ -2472,6 +2528,13 @@
       "US-Dollar"
      ],
      "rolle": "Unternehmen warnen zunehmend davor, dass ungünstige Währungseffekte das künftige Gewinnwachstum schmälern."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "US-Dollar"
+     ],
+     "rolle": "Ein starker Dollar verteuert US-Exporte und schmälert die Auslandseinnahmen der Konzerne im S&P 500."
     }
    }
   }

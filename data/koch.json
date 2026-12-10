@@ -1,6 +1,125 @@
 {
  "beitraege": [
   {
+   "id": "MkRpQu4FJH0",
+   "titel": "TEIL 1   FED-ENTSCHEIDUNG | LIVE mit Clemens Finck.",
+   "datum": "2026-12-09",
+   "zeit": "2026-12-09T19:19:31+00:00",
+   "art": "closing",
+   "score": -55,
+   "pfeil": "runter",
+   "thema": "Die US-Notenbank erhöht die Zinsen um 25 Basispunkte und sorgt mit einem überraschend falkenhaften Zins- und Inflationsausblick für deutliche Kursverluste an den US-Börsen.",
+   "gesamtstimmung": "Die Stimmung nach dem Zinsentscheid ist klar negativ, da die Notenbank einen unerwartet restriktiven Zinspfad und anhaltend erhöhte Inflationserwartungen signalisiert. Steigende Renditen und ein erstarkender US-Dollar setzen die Aktienmärkte spürbar unter Abgabedruck.",
+   "begruendung": "Der falkenhafte Zinsausblick der Fed mit Signalen für weitere Zinsschritte und angehobenen Inflationsprognosen enttäuscht die Hoffnungen auf eine baldige Zinswende oder eine Jahresendrally. Zudem belasten der sprunghaft anziehende Dollar und hohe Renditen die Bewertungsmultiplikatoren und die Gewinnaussichten der Unternehmen.",
+   "indikatoren": [
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Zinserhöhung um 25 Basispunkte und sehr falkenhafter Zinsausblick",
+     "pfeil": "runter",
+     "rolle": "Die Projektionen weiterer Zinsschritte und ein höherer neutraler Zins zerstören Hoffnungen auf eine geldpolitische Lockerung."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Kerninflationsprognosen für die kommenden Jahre nach oben revidiert",
+     "pfeil": "runter",
+     "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer strafferen Gangart zum Nachteil von Aktien."
+    },
+    {
+     "kategorie": "Dollar & Währungen",
+     "name": "US-Dollar",
+     "lage": "steigt sprunghaft an über die Marke von 105",
+     "pfeil": "runter",
+     "rolle": "Ein starker Dollar verteuert US-Exporte und schmälert die Auslandseinnahmen der Konzerne im S&P 500."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "2-jährige Renditen ziehen deutlich an, 10-jährige nahe der 5%-Marke",
+     "pfeil": "runter",
+     "rolle": "Anhaltend hohe Kapitalmarktzinsen verteuern Finanzierungen und erhöhen den Bewertungsdruck auf Technologiewerte."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "zunehmende Skepsis bezüglich hoher Monetarisierungs- und Baukosten für Rechenzen",
+     "pfeil": "runter",
+     "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor."
+    }
+   ],
+   "zitate": [
+    "Das ist schon ordentlicher Tobak, Clemens.",
+    "Die erste Reaktion ist keine, keine bullische."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 157334
+  },
+  {
+   "id": "521zbGjWIiE",
+   "titel": "Fed-Tag! Zinsanhebung sicher. KI-Trade unter Druck.",
+   "datum": "2026-12-09",
+   "zeit": "2026-12-09T14:34:49+00:00",
+   "art": "opening",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Vor dem Zinsentscheid der US-Notenbank belasten Wachstums- und Margensorgen im Tech- und Bankensektor die Stimmung an der Wall Street.",
+   "gesamtstimmung": "Die Marktstimmung ist von Nervosität und Verunsicherung geprägt, insbesondere bei Technologie- und Bankwerten, wo sich der Markt phasenweise wie ein Bärenmarkt anfühlt. Gleichzeitig stützen solide Konsumentenausgaben und steigende Gewinnschätzungen für das Gesamtjahr das fundamentale Bild.",
+   "begruendung": "Der Sprecher hebt die hohe Fragilität und die Serie negativer Branchennachrichten rund um Tech-Bewertungen und Bankerträge hervor. Gleichzeitig warnt er davor, den Kopf zu verlieren, da der Konsum robust bleibt und die Gesamtwirtschaft nicht kollabiert.",
+   "indikatoren": [
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Zinssenkung um 25 Basispunkte erwartet",
+     "pfeil": "seitwaerts",
+     "rolle": "Die Entscheidung ist eingepreist, weshalb vor allem die Pressekonferenz zur künftigen Zinspolitik maßgeblich wird."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Verbraucherpreisdaten erst nach dem Entscheid erwartet",
+     "pfeil": "hoch",
+     "rolle": "Ein nachlassender Inflationsdruck stützt die Zinspolitik, auch wenn das Timing der Veröffentlichung für Verunsicherung sorgt."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Industrie- und Exportdaten (Asien & USA)",
+     "lage": "Taiwan-Exporte unter den Erwartungen",
+     "pfeil": "runter",
+     "rolle": "Die schwächeren Exportzahlen nähren Befürchtungen vor einem erreichten Wachstumshöhepunkt im Chipsektor."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Q3-Gewinnschätzungen",
+     "lage": "steigende Gewinnschätzungen für das Gesamtjahr",
+     "pfeil": "hoch",
+     "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "hohe Nervosität, Einbrüche bei Hebelprodukten",
+     "pfeil": "runter",
+     "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "Trading und Investmentbanking schwach, Konsum robust",
+     "pfeil": "seitwaerts",
+     "rolle": "Die Bankenkommentare zeigen ein gespaltenes Bild zwischen zyklischen Schwächen und stabiler Konsumnachfrage."
+    }
+   ],
+   "zitate": [
+    "Dieser Markt tradet gefühlt sehr stark wie ein Bärenmarkt.",
+    "Alles ist schlecht, meine Damen und Herren, alles ist schlecht!"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 164651
+  },
+  {
    "id": "Gm6FjXK9gRU",
    "titel": "Arbeitsmarkt schwach | OpenAI sieht weniger Wachstum.",
    "datum": "2026-12-04",
@@ -4850,9 +4969,11 @@
   "5Yn6BrDTjI0",
   "yhXKHET9oVc",
   "yW6AfV3qvBQ",
-  "Gm6FjXK9gRU"
+  "Gm6FjXK9gRU",
+  "MkRpQu4FJH0",
+  "521zbGjWIiE"
  ],
- "stand": "2026-12-04T22:08Z",
+ "stand": "2026-12-10T05:14Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
