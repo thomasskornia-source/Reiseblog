@@ -2225,96 +2225,97 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-a-weekend-in-taipei",
+  "id": "stream-arlington-road",
   "rubrik": "stream",
-  "titel": "A Weekend in Taipei",
-  "ort": "ZDF Mediathek",
+  "titel": "Arlington Road",
+  "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller aus dem ZDF-Streamingangebot, seit 7. Dezember online. Verfügbarkeit bitte prüfen.",
+  "kurz": "Ein Geschichtsprofessor verdächtigt seinen netten Nachbarn, ein Terrorist zu sein. Paranoia-Thriller um Vertrauen und Verdacht. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
    "Thriller",
-   "Action"
+   "Drama"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-09",
-  "thema": "ZDF Mediathek"
+  "quelle": "JustWatch 3sat Neu (04.12.2026)",
+  "url": "https://www.3sat.de",
+  "stand": "2026-12-10",
+  "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-blade-runner-2099",
+  "id": "stream-swiss-army-man",
   "rubrik": "stream",
-  "titel": "Blade Runner 2099",
-  "ort": "Amazon Prime",
+  "titel": "Swiss Army Man",
+  "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Im Jahr 2099 gibt sich eine Frau als Replikantin aus, um als Blade Runner zu arbeiten.",
-  "tags": [
-   "Serie",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-09",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-carl-hiaasen-s-bad-monkey-staffel-2",
-  "rubrik": "stream",
-  "titel": "Carl Hiaasen's Bad Monkey, Staffel 2",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Cop-Comedy: Ein entlassener Polizist wird auf den Keys Restaurantinspektor und stolpert in neue Fälle.",
-  "tags": [
-   "Serie",
-   "Komödie",
-   "Krimi"
-  ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://tv.apple.com",
-  "stand": "2026-12-09",
-  "thema": "Apple TV"
- },
- {
-  "id": "stream-die-fraggles-ein-grosses-geschenk",
-  "rubrik": "stream",
-  "titel": "Die Fraggles: Ein großes Geschenk",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Weihnachtsfilm mit den Fraggles, seit 2. Dezember bei Apple TV.",
+  "kurz": "Ein gestrandeter Mann freundet sich mit einer angespülten Leiche an. Skurrile, überraschend warmherzige Überlebenskomödie. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Familie"
+   "Komödie",
+   "Fantasy",
+   "Abenteuer"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://tv.apple.com",
-  "stand": "2026-12-09",
-  "thema": "Apple TV"
+  "quelle": "JustWatch 3sat Neu (07.12.2026)",
+  "url": "https://www.3sat.de",
+  "stand": "2026-12-10",
+  "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-geklaute-weihnachten",
+  "id": "stream-ein-mann-seiner-klasse",
   "rubrik": "stream",
-  "titel": "Geklaute Weihnachten",
+  "titel": "Ein Mann seiner Klasse",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Verfilmung eines autobiografischen Romans über Herkunft, Armut und Scham in einer Arbeiterfamilie. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama"
+  ],
+  "quelle": "JustWatch ARD Mediathek Neu (04.12.2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-10",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-verleugnung",
+  "rubrik": "stream",
+  "titel": "Verleugnung",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Eine Historikerin wird von einem Holocaust-Leugner verklagt und muss vor Gericht die Wahrheit beweisen. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "JustWatch ARD Mediathek Neu (05.12.2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-10",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-bullet-train",
+  "rubrik": "stream",
+  "titel": "Bullet Train",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -2322,42 +2323,43 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Actionkomödie mit Arnold Schwarzenegger und Alan Ritchson, ein Prime-Original zu Weihnachten.",
+  "kurz": "Mehrere Auftragskiller treffen im Hochgeschwindigkeitszug nach Kyoto aufeinander. Rasante, schwarzhumorige Action.",
   "tags": [
    "Film",
    "Action",
    "Komödie"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "quelle": "Serienjunkies Prime Dezember 2026 (ab 03.12.)",
   "url": "https://www.primevideo.com",
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-in-a-holidaze",
+  "id": "stream-smillas-gespuer-fuer-schnee",
   "rubrik": "stream",
-  "titel": "In a Holidaze",
-  "ort": "Netflix",
+  "titel": "Smillas Gespür für Schnee",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Weihnachtskomödie: Eine junge Frau erlebt dieselben Feiertage immer wieder und sucht den Ausweg aus der Zeitschleife.",
+  "kurz": "Eine Grönländerin in Kopenhagen zweifelt am Unfalltod eines Kindes und ermittelt auf eigene Faust. Nordischer Thriller. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Komödie"
+   "Serie",
+   "Thriller",
+   "Krimi"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-09",
-  "thema": "Netflix"
+  "quelle": "zdfheute Streaming-Highlights Dezember 2026 (ab 11.12.)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-10",
+  "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-ludwig-moerderische-raetsel",
+  "id": "stream-die-falsche-tochter",
   "rubrik": "stream",
-  "titel": "Ludwig – Mörderische Rätsel",
+  "titel": "Die falsche Tochter",
   "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
@@ -2365,21 +2367,20 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Ein scheuer Rätselautor ermittelt in Cambridge für seinen verschwundenen Zwillingsbruder. Verfügbarkeit bitte prüfen.",
+  "kurz": "Drama um eine Frau, die in eine fremde Familie hineinwächst und ein Geheimnis mit sich trägt. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
-   "Krimi",
-   "Komödie"
+   "Drama"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "quelle": "zdfheute Streaming-Highlights Dezember 2026 (ab 04.12.)",
   "url": "https://www.zdf.de",
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-mordach-blutiger-schnee",
+  "id": "stream-ritus",
   "rubrik": "stream",
-  "titel": "Mordach – Blutiger Schnee",
+  "titel": "Ritus",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2387,21 +2388,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Zweiteiliger Krimi im verschneiten Setting. Verfügbarkeit bitte prüfen.",
+  "kurz": "Mystery-Thriller mit unheimlichen Ritualen und dunklen Geheimnissen, neu in der Mediathek. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Krimi",
-   "Thriller"
+   "Serie",
+   "Thriller",
+   "Fantasy"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
+  "quelle": "zdfheute Streaming-Highlights Dezember 2026",
   "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-trinity",
+  "id": "stream-stolz-und-vorurteil",
   "rubrik": "stream",
-  "titel": "Trinity",
+  "titel": "Stolz und Vorurteil",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2409,36 +2410,37 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thrillerserie vom Schöpfer von Bodyguard und Line of Duty, seit 1. Dezember.",
+  "kurz": "Neue Serienadaption des Austen-Klassikers um Elizabeth Bennet und Mr. Darcy, mit Emma Corrin.",
   "tags": [
    "Serie",
-   "Thriller"
+   "Drama",
+   "Historie"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-09",
+  "quelle": "Serienjunkies Netflix Dezember 2026 (ab 03.12.)",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-10",
   "thema": "Netflix"
  },
  {
-  "id": "stream-westend-girl",
+  "id": "stream-six-feet-under-gestorben-wird-immer",
   "rubrik": "stream",
-  "titel": "Westend Girl",
-  "ort": "ARD Mediathek",
+  "titel": "Six Feet Under – Gestorben wird immer",
+  "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Eine 18-Jährige entdeckt das Doppelleben ihrer Eltern im Drogenhandel. Verfügbarkeit bitte prüfen.",
+  "kurz": "Kultserie über eine Bestatterfamilie, schwarzhumorig und berührend. Staffeln 1–5.",
   "tags": [
    "Serie",
-   "Thriller",
-   "Drama"
+   "Drama",
+   "Komödie"
   ],
-  "quelle": "Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-09",
-  "thema": "ARD Mediathek"
+  "quelle": "Serienjunkies Prime Dezember 2026 (ab 01.12.)",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-10",
+  "thema": "Amazon Prime"
  }
 ]

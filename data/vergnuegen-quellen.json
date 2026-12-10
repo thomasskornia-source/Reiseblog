@@ -949,5 +949,23 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-jw-ard-filme",
+  "rubrik": "stream",
+  "name": "JustWatch ARD Mediathek Filme neu",
+  "url": "https://www.justwatch.com/de/Anbieter/ard-mediathek/Neu/Filme",
+  "info": "Neuheiten-Liste (Quelle für Stream-Tipps)",
+  "abruf": false,
+  "status": "behalten"
+ },
+ {
+  "id": "stream-sj-prime-dez",
+  "rubrik": "stream",
+  "name": "Serienjunkies Prime Video Dezember 2026",
+  "url": "https://www.serienjunkies.de/news/serien/prime-video-neue-serien-und-filme-im-dezember-2026-94609333.html",
+  "info": "Neuheiten-Liste (Quelle für Stream-Tipps)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
