@@ -20,7 +20,7 @@
     "Sektorrotation in Value- und Standardwerte",
     "Tech- und KI-Sektor"
    ],
-   "rolle": "Die Bankenkommentare zeigen ein gespaltenes Bild zwischen zyklischen Schwächen und stabiler Konsumnachfrage.",
+   "rolle": "Die gute Marktbreite stützte den späten Intraday-Bounce am Aktienmarkt.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -273,11 +273,11 @@
      "rolle": "Schwäche in diesen zuvor tragenden Marktsegmenten zieht breitere Tech-Bereiche nach unten."
     },
     "2026-12-09": {
-     "p": 0,
+     "p": 1,
      "namen": [
       "Marktbreite (S&P 500 vs. Equal Weight)"
      ],
-     "rolle": "Die Bankenkommentare zeigen ein gespaltenes Bild zwischen zyklischen Schwächen und stabiler Konsumnachfrage."
+     "rolle": "Die gute Marktbreite stützte den späten Intraday-Bounce am Aktienmarkt."
     }
    }
   },
@@ -548,7 +548,7 @@
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Anhaltend hohe Kapitalmarktzinsen verteuern Finanzierungen und erhöhen den Bewertungsdruck auf Technologiewerte.",
+   "rolle": "Die Abflachung der Zinskurve belastet das Ertragsumfeld der Banken und deutet auf wachsende Konjunktursorgen hin.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -761,11 +761,11 @@
      "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt."
     },
     "2026-12-09": {
-     "p": -1,
+     "p": -2,
      "namen": [
       "US-Staatsanleiherenditen"
      ],
-     "rolle": "Anhaltend hohe Kapitalmarktzinsen verteuern Finanzierungen und erhöhen den Bewertungsdruck auf Technologiewerte."
+     "rolle": "Die Abflachung der Zinskurve belastet das Ertragsumfeld der Banken und deutet auf wachsende Konjunktursorgen hin."
     }
    }
   },
@@ -1824,7 +1824,7 @@
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Die Projektionen weiterer Zinsschritte und ein höherer neutraler Zins zerstören Hoffnungen auf eine geldpolitische Lockerung.",
+   "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1981,11 +1981,11 @@
      "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
     },
     "2026-12-09": {
-     "p": -1,
+     "p": -2,
      "namen": [
       "Fed-Zinserwartungen"
      ],
-     "rolle": "Die Projektionen weiterer Zinsschritte und ein höherer neutraler Zins zerstören Hoffnungen auf eine geldpolitische Lockerung."
+     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
     }
    }
   },
@@ -2161,7 +2161,7 @@
     "US-Einzelhandelsumsätze",
     "Atlanta Fed GDPNow"
    ],
-   "rolle": "Die schwächeren Exportzahlen nähren Befürchtungen vor einem erreichten Wachstumshöhepunkt im Chipsektor.",
+   "rolle": "Die anhaltende Konsumfreude bildet das wichtigste Fundament gegen einen abrupten Wirtschaftseinbruch.",
    "tage": {
     "2026-10-01": {
      "p": 0,
@@ -2284,11 +2284,12 @@
      "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
     },
     "2026-12-09": {
-     "p": -1,
+     "p": 0,
      "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
+      "Industrie- und Exportdaten (Asien & USA)",
+      "US-Konsumausgaben"
      ],
-     "rolle": "Die schwächeren Exportzahlen nähren Befürchtungen vor einem erreichten Wachstumshöhepunkt im Chipsektor."
+     "rolle": "Die anhaltende Konsumfreude bildet das wichtigste Fundament gegen einen abrupten Wirtschaftseinbruch."
     }
    }
   },
@@ -2303,7 +2304,7 @@
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer strafferen Gangart zum Nachteil von Aktien.",
+   "rolle": "Er thematisiert, ob schwächere Inflationsdaten vom Markt inzwischen als Signal von Nachfragedestruktion gefürchtet werden.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2422,7 +2423,7 @@
      "namen": [
       "Inflationsdynamik"
      ],
-     "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer strafferen Gangart zum Nachteil von Aktien."
+     "rolle": "Er thematisiert, ob schwächere Inflationsdaten vom Markt inzwischen als Signal von Nachfragedestruktion gefürchtet werden."
     }
    }
   },
