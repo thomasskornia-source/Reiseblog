@@ -1,6 +1,112 @@
 {
  "beitraege": [
   {
+   "id": "PlNFonHpbWc",
+   "titel": "0DTE Optionen handeln: Die Nachteile, die dir vorher keiner sagt",
+   "datum": "2026-12-10",
+   "zeit": "2026-12-10T11:00:37+00:00",
+   "thema": "Analyse der Nachteile und Risiken beim Handel von 0DTE-Optionen mit Fokus auf Transaktionsgebühren, Slippage und mentale Disziplin.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Das Positionsrisiko muss so dimensioniert sein, dass auch längere Verlustserien mental und bilanziell problemlos durchgestanden werden können.",
+     "zahl": "",
+     "begruendung": "Zu große Positionen führen bei Verlustphasen zu emotionalen Fehlentscheidungen oder zum Abbruch der Strategie.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Nach erfolgreichen Gewinnphasen darf die Kontraktgröße nicht willkürlich skaliert werden.",
+     "zahl": "",
+     "begruendung": "Trifft eine Verlustphase auf eine überhebelt vergrößerte Positionsgröße, werden zuvor erzielte Gewinne überproportional schnell vernichtet.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Verlustpositionen bei kurzlaufenden 0DTE-Optionen müssen konsequent über einen Stop-Loss begrenzt werden.",
+     "zahl": "100 %",
+     "begruendung": "Das Verharren in Verlierern ohne Stop-Loss birgt das Risiko extremer Ausreißerverluste, die das Depot ruinieren können.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Sonstiges",
+     "regel": "Eine funktionierende Strategie muss auch nach mehreren Verlusttagen am Stück strikt nach Plan weitergehandelt werden.",
+     "zahl": "5 Verlusttage",
+     "begruendung": "Wer nach Verlustserien pausiert, verpasst statistisch die besten profitablen Erholungstage und verschlechtert das Gesamtergebnis erheblich.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Eng definierte Spreads als reiner Ersatz für einen Stop-Loss sollten bei 0DTE vermieden werden.",
+     "zahl": "",
+     "begruendung": "Sehr enge Long-Absicherungen führen über längere Zeiträume zu einem negativen mathematischen Erwartungswert.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Transaktionskosten und Slippage müssen bei Hochfrequenzstrategien von Beginn an einkalkuliert werden.",
+     "zahl": "17 %",
+     "begruendung": "Gebühren und ungünstige Ausführungen schmälern den Bruttoertrag bei vielen Trades massiv.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "DTE",
+     "art": "Kennzahl",
+     "wozu": "Bestimmung der Restlaufzeit bis zum Verfall der Option bei 0DTE-Trades",
+     "lage": ""
+    },
+    {
+     "name": "Theta",
+     "art": "Kennzahl",
+     "wozu": "Nutzung des maximalen Zeitwertverfalls am Verfallstag",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Trade Automation Toolbox",
+     "wozu": "Automatisierte Ausführung von 0DTE-Optionstrades nach festem Zeitplan"
+    },
+    {
+     "name": "Interactive Brokers (IBKR)",
+     "wozu": "Broker für die Ausführung der Optionsstrategien"
+    }
+   ],
+   "zitate": [
+    "Verluste sind einfach Teil des Spiels."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 83155
+  },
+  {
+   "id": "YbJpj5lVrT8",
+   "titel": "US-Börse jetzt 23 Stunden offen: Was passiert mit dem VIX?",
+   "datum": "2026-12-08",
+   "zeit": "2026-12-08T14:00:39+00:00",
+   "thema": "Diskussion über die Ausweitung der US-Börsenhandelszeiten auf 23 Stunden täglich und deren mögliche Auswirkungen auf die Marktvolatilität.",
+   "marktlage": "",
+   "regeln": [],
+   "indikatoren": [
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Wird als Referenz für das allgemeine Volatilitätsniveau herangezogen.",
+     "lage": "Gedankenspiel, ob ein Wert von 10 das neue Normalniveau werden könnte"
+    }
+   ],
+   "quellen": [],
+   "zitate": [
+    "vielleicht ist dann 10 der neue VIX-Normalkurs"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 5787
+  },
+  {
    "id": "ADox8ZFto6U",
    "titel": "#157: Wheel-Strategie auf ETFs – Prämie kassieren ohne Einzelaktien-Risiko",
    "datum": "2026-12-07",
@@ -1882,7 +1988,9 @@
   "NHtT9gFt9Mo",
   "kBGCQzTvLGc",
   "ZSLd49mMtS4",
-  "ADox8ZFto6U"
+  "ADox8ZFto6U",
+  "YbJpj5lVrT8",
+  "PlNFonHpbWc"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -1899,5 +2007,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-09T19:13Z"
+ "stand": "2026-12-10T21:01Z"
 }
