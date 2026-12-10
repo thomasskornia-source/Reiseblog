@@ -2247,27 +2247,47 @@
   "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-swiss-army-man",
+  "id": "stream-bullet-train",
   "rubrik": "stream",
-  "titel": "Swiss Army Man",
-  "ort": "3sat Mediathek",
+  "titel": "Bullet Train",
+  "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Ein gestrandeter Mann freundet sich mit einer angespülten Leiche an. Skurrile, überraschend warmherzige Überlebenskomödie. Verfügbarkeit bitte prüfen.",
+  "kurz": "Mehrere Auftragskiller treffen im Hochgeschwindigkeitszug nach Kyoto aufeinander. Rasante, schwarzhumorige Action.",
   "tags": [
    "Film",
-   "Komödie",
-   "Fantasy",
-   "Abenteuer"
+   "Action",
+   "Komödie"
   ],
-  "quelle": "JustWatch 3sat Neu (07.12.2026)",
-  "url": "https://www.3sat.de",
+  "quelle": "Serienjunkies Prime Dezember 2026 (ab 03.12.)",
+  "url": "https://www.primevideo.com",
   "stand": "2026-12-10",
-  "thema": "3sat Mediathek"
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-die-falsche-tochter",
+  "rubrik": "stream",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama um eine Frau, die in eine fremde Familie hineinwächst und ein Geheimnis mit sich trägt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama"
+  ],
+  "quelle": "zdfheute Streaming-Highlights Dezember 2026 (ab 04.12.)",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-10",
+  "thema": "ZDF Mediathek"
  },
  {
   "id": "stream-ein-mann-seiner-klasse",
@@ -2291,9 +2311,9 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-verleugnung",
+  "id": "stream-ritus",
   "rubrik": "stream",
-  "titel": "Verleugnung",
+  "titel": "Ritus",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2301,21 +2321,21 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Eine Historikerin wird von einem Holocaust-Leugner verklagt und muss vor Gericht die Wahrheit beweisen. Verfügbarkeit bitte prüfen.",
+  "kurz": "Mystery-Thriller mit unheimlichen Ritualen und dunklen Geheimnissen, neu in der Mediathek. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Drama",
-   "Historie"
+   "Serie",
+   "Thriller",
+   "Fantasy"
   ],
-  "quelle": "JustWatch ARD Mediathek Neu (05.12.2026)",
+  "quelle": "zdfheute Streaming-Highlights Dezember 2026",
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-10",
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-bullet-train",
+  "id": "stream-six-feet-under-gestorben-wird-immer",
   "rubrik": "stream",
-  "titel": "Bullet Train",
+  "titel": "Six Feet Under – Gestorben wird immer",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -2323,13 +2343,13 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Mehrere Auftragskiller treffen im Hochgeschwindigkeitszug nach Kyoto aufeinander. Rasante, schwarzhumorige Action.",
+  "kurz": "Kultserie über eine Bestatterfamilie, schwarzhumorig und berührend. Staffeln 1–5.",
   "tags": [
-   "Film",
-   "Action",
+   "Serie",
+   "Drama",
    "Komödie"
   ],
-  "quelle": "Serienjunkies Prime Dezember 2026 (ab 03.12.)",
+  "quelle": "Serienjunkies Prime Dezember 2026 (ab 01.12.)",
   "url": "https://www.primevideo.com",
   "stand": "2026-12-10",
   "thema": "Amazon Prime"
@@ -2357,49 +2377,6 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-die-falsche-tochter",
-  "rubrik": "stream",
-  "titel": "Die falsche Tochter",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama um eine Frau, die in eine fremde Familie hineinwächst und ein Geheimnis mit sich trägt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama"
-  ],
-  "quelle": "zdfheute Streaming-Highlights Dezember 2026 (ab 04.12.)",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-10",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-ritus",
-  "rubrik": "stream",
-  "titel": "Ritus",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Mystery-Thriller mit unheimlichen Ritualen und dunklen Geheimnissen, neu in der Mediathek. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Fantasy"
-  ],
-  "quelle": "zdfheute Streaming-Highlights Dezember 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-10",
-  "thema": "ARD Mediathek"
- },
- {
   "id": "stream-stolz-und-vorurteil",
   "rubrik": "stream",
   "titel": "Stolz und Vorurteil",
@@ -2422,25 +2399,48 @@
   "thema": "Netflix"
  },
  {
-  "id": "stream-six-feet-under-gestorben-wird-immer",
+  "id": "stream-swiss-army-man",
   "rubrik": "stream",
-  "titel": "Six Feet Under – Gestorben wird immer",
-  "ort": "Amazon Prime",
+  "titel": "Swiss Army Man",
+  "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Kultserie über eine Bestatterfamilie, schwarzhumorig und berührend. Staffeln 1–5.",
+  "kurz": "Ein gestrandeter Mann freundet sich mit einer angespülten Leiche an. Skurrile, überraschend warmherzige Überlebenskomödie. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Drama",
-   "Komödie"
+   "Film",
+   "Komödie",
+   "Fantasy",
+   "Abenteuer"
   ],
-  "quelle": "Serienjunkies Prime Dezember 2026 (ab 01.12.)",
-  "url": "https://www.primevideo.com",
+  "quelle": "JustWatch 3sat Neu (07.12.2026)",
+  "url": "https://www.3sat.de",
   "stand": "2026-12-10",
-  "thema": "Amazon Prime"
+  "thema": "3sat Mediathek"
+ },
+ {
+  "id": "stream-verleugnung",
+  "rubrik": "stream",
+  "titel": "Verleugnung",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Eine Historikerin wird von einem Holocaust-Leugner verklagt und muss vor Gericht die Wahrheit beweisen. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "JustWatch ARD Mediathek Neu (05.12.2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-10",
+  "thema": "ARD Mediathek"
  }
 ]
