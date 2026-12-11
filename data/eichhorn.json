@@ -1,6 +1,39 @@
 {
  "beitraege": [
   {
+   "id": "MKgxQH9UYao",
+   "titel": "ETF angedient? Dann gelten plötzlich andere Steuerregeln",
+   "datum": "2026-12-11",
+   "zeit": "2026-12-11T13:00:24+00:00",
+   "thema": "Besonderheiten und steuerliche Konsequenzen bei der Andienung von ETFs im Rahmen der Wheel-Strategie.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "ETFs bei Stillhaltergeschäften möglichst nicht andienen lassen, weder privat noch über eine GmbH oder Stiftung.",
+     "zahl": "",
+     "begruendung": "Nach der Andienung greift das spezifische Investmentsteuerrecht für ETFs statt der normalen Aktienbesteuerung.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Bei der Andienung von ETFs die jeweilige ETF-Art und deren steuerliche Behandlung vorab genau prüfen.",
+     "zahl": "",
+     "begruendung": "Je nach ETF-Typ (Aktien-, Immobilien- oder Renten-ETF) gelten unterschiedliche Besteuerungsregeln bzw. Steuersätze.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "Ein ETF ist keine Aktie.",
+    "Würde ich persönlich ehrlicherweise gar keine ETFs andienen lassen"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 6815
+  },
+  {
    "id": "PlNFonHpbWc",
    "titel": "0DTE Optionen handeln: Die Nachteile, die dir vorher keiner sagt",
    "datum": "2026-12-10",
@@ -1990,7 +2023,8 @@
   "ZSLd49mMtS4",
   "ADox8ZFto6U",
   "YbJpj5lVrT8",
-  "PlNFonHpbWc"
+  "PlNFonHpbWc",
+  "MKgxQH9UYao"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2007,5 +2041,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-10T21:01Z"
+ "stand": "2026-12-11T22:08Z"
 }
