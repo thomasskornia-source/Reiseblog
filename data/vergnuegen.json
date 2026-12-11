@@ -341,6 +341,30 @@
   "stand": "2026-10-29"
  },
  {
+  "id": "events-77f78516ad",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Sternenflotte Weihnachtsmarkt",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-11-18",
+  "datum_bis": "2026-12-23",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Weihnachtszauber auf dem Sendlinger Kulturschiff mit Kunsthandwerk, duftendem Glühwein, Streetfood und stimmungsvoller Live-Musik hoch über den Gleisen.",
+  "tags": [
+   "Märkte",
+   "Kostenlos",
+   "Kultur"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-11"
+ },
+ {
   "id": "events-60f76325d9",
   "lat": 48.14023,
   "lon": 11.57601,
@@ -1419,6 +1443,29 @@
   "stand": "2026-12-11"
  },
  {
+  "id": "events-c6a6845de5",
+  "lat": 48.13511,
+  "lon": 11.58204,
+  "rubrik": "events",
+  "titel": "Die Münchner Feuerzangenbowle",
+  "ort": "Isartor",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2027-01-06",
+  "zeit": "12:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Winterlicher Treffpunkt im historischen Isartor mit frisch zubereiteter Feuerzangenbowle aus dem riesigen Kessel.",
+  "tags": [
+   "Draußen",
+   "Märkte"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
+ },
+ {
   "id": "events-e077fcfa5f",
   "rubrik": "events",
   "titel": "Die Wildente",
@@ -1428,8 +1475,8 @@
   "datum_bis": "",
   "zeit": "19:30",
   "preis": "17 bis 57 €",
-  "dauer": "2 Std.",
-  "kurz": "Johannes Holmen Dahl inszeniert Ibsens Tragödie über kapitalistische Zwänge, Geheimnisse und das schleichende Zerbrechen familiärer Bindungen.",
+  "dauer": "120 Min.",
+  "kurz": "Henrik Ibsens Schauspiel über zerstörerische Lebenslügen, familiäre Abgründe und den Einfluss des Kapitals auf das Privatleben.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1437,7 +1484,31 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-c23de6cf3f",
+  "lat": 48.1369,
+  "lon": 11.56204,
+  "rubrik": "events",
+  "titel": "Drei Haselnüsse für Aschenbrödel",
+  "ort": "Deutsches Theater",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2026-12-13",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Die märchenhafte Bühnenfassung der berühmten Wintergeschichte zur Adventszeit im Deutschen Theater.",
+  "tags": [
+   "Kultur",
+   "Familie",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
  },
  {
   "id": "events-1d8bc13a59",
@@ -1461,6 +1532,29 @@
   "quelle": "Münchner Volkstheater (Spielplan)",
   "url": "https://www.muenchner-volkstheater.de/spielplan",
   "stand": "2026-12-10"
+ },
+ {
+  "id": "events-6efa259cac",
+  "lat": 48.13711,
+  "lon": 11.57538,
+  "rubrik": "events",
+  "titel": "Gemütlicher Nachbarschafts-Wintergarten",
+  "ort": "Bavaria",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Gemütlicher Treffpunkt im Freien unter alten Kastanien abseits des Trubels mit optionalen Eisstockbahnen bei freiem Eintritt.",
+  "tags": [
+   "Draußen",
+   "Kostenlos"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-11"
  },
  {
   "id": "events-160e476d03",
@@ -1522,7 +1616,7 @@
   "zeit": "19:30",
   "preis": "15 bis 52 €",
   "dauer": "",
-  "kurz": "Maxim Billers Uraufführung zeigt das hitzige TV-Duell zwischen einem emigrierten Schriftsteller und einem Moderator mit NS-Vergangenheit um Erinnerung und Schuld.",
+  "kurz": "Uraufführung von Maxim Biller über ein brisantes Fernsehgespräch 1964 zwischen einem jüdischen Emigranten und einem Moderator mit NS-Vergangenheit.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1530,7 +1624,144 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-b4b6ef355c",
+  "lat": 48.13711,
+  "lon": 11.57538,
+  "rubrik": "events",
+  "titel": "Konzertabend: Transatlantischer Musikgeist",
+  "ort": "München",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Abwechslungsreicher Musikabend mit bekannten Künstlern und Nachwuchstalenten bei freiem Eintritt mit begrenzter Raumkapazität.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Kostenlos"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-2c7e4a1b49",
+  "lat": 48.14694,
+  "lon": 11.5635,
+  "rubrik": "events",
+  "titel": "Maria Jarema",
+  "ort": "Lenbachhaus München",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2027-04-25",
+  "zeit": "10:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ausstellung über das Werk der bedeutenden polnischen Avantgardekünstlerin Maria Jarema in der städtischen Galerie.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Ausstellung & Museum",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-f98469e4a6",
+  "lat": 48.16479,
+  "lon": 11.54715,
+  "rubrik": "events",
+  "titel": "Märchenbazar",
+  "ort": "Olympiapark Süd",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2026-12-31",
+  "zeit": "14:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kreativer Weihnachtsmarkt im Olympiapark Süd mit Musik, Zirkuszelten, Handwerkskunst und abwechslungsreichen Angeboten für Kinder.",
+  "tags": [
+   "Märkte",
+   "Familie",
+   "Kultur",
+   "Draußen"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-feb39d9d05",
+  "rubrik": "events",
+  "titel": "Münchner Christkindlmarkt 2026",
+  "ort": "Marienplatz in München",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2026-12-24",
+  "zeit": "10:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Traditioneller Weihnachtsmarkt im Herzen der Altstadt mit festlich geschmückten Ständen, Glühwein und Kunsthandwerk rund um das Rathaus.",
+  "tags": [
+   "Märkte",
+   "Draußen"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-0edec1b08a",
+  "lat": 48.13949,
+  "lon": 11.56562,
+  "rubrik": "events",
+  "titel": "Münchner Eiszauber",
+  "ort": "Karlsplatz (Stachus)",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2027-01-10",
+  "zeit": "10:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große Open-Air-Eisbahn mitten in der Münchner Innenstadt zum Schlittschuhlaufen unter freiem Himmel.",
+  "tags": [
+   "Draußen",
+   "Familie"
+  ],
+  "thema": "Draußen & Sport",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-33321ce86d",
+  "lat": 48.14413,
+  "lon": 11.59137,
+  "rubrik": "events",
+  "titel": "Stonehenge. Uralte Geheimnisse",
+  "ort": "Archäologische Staatssammlung",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "2027-08-29",
+  "zeit": "10:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sonderausstellung über die weltberühmte Kultstätte mit neuesten Forschungsergebnissen und archäologischen Fundstücken.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Ausstellung & Museum",
+  "quelle": "muenchen.de – Wochenende",
+  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
+  "stand": "2026-12-11"
  },
  {
   "id": "events-680736e6e1",
@@ -1556,279 +1787,48 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-3906b7ab1c",
-  "lat": 48.14011,
-  "lon": 11.57943,
+  "id": "events-ca9263eab0",
+  "lat": 48.13567,
+  "lon": 11.55223,
   "rubrik": "events",
-  "titel": "Der zerbrochne Krug",
-  "ort": "Residenztheater",
+  "titel": "Tollwood-Winterfestival 2026",
+  "ort": "Theresienwiese",
   "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "21 bis 64 €",
-  "dauer": "1 Std. 40 Min.",
-  "kurz": "Kleists abgründiges Lustspiel um Dorfrichter Adam, der vor seinem Prüfer eine Gerichtsverhandlung leiten muss, in der er selbst der Angeklagte ist.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-f354c1cc58",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Echtzeitalter",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "19:30",
+  "datum": "2026-12-11",
+  "datum_bis": "2026-12-23",
+  "zeit": "14:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Deutsche Erstaufführung nach dem Erfolgsroman von Tonio Schachinger in der Regie von Jan Friedrich auf Bühne 1.",
+  "kurz": "Das alternative Winterfestival bietet Marktstände, internationales Kunsthandwerk, Artistik und ein vielseitiges Kulturprogramm auf der Theresienwiese.",
   "tags": [
+   "Märkte",
    "Kultur",
-   "Abends"
+   "Draußen"
   ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-ae9b309d53",
-  "rubrik": "events",
-  "titel": "Maria Pascual & Hugo Guezbar Quartet",
-  "ort": "Einstein (Halle 4)",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zum Finale der Reihe Swing Manouche verschmilzt klassischer Gypsy Swing aus Paris mit katalanischem Flair in der Halle 4.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-b61967dbe2",
-  "lat": 48.14007,
-  "lon": 11.58154,
-  "rubrik": "events",
-  "titel": "Meine Königin",
-  "ort": "Marstall",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "37 €",
-  "dauer": "",
-  "kurz": "Caren Jeß’ neues Theaterstück beleuchtet Figuren im Zwiespalt mit ihrem Erbe sowie die Macht und Gefahr selbsterfundener Lebensgeschichten.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-dcc53eaf2b",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "SAN2",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der Bluesharp-Virtuose und Soulsänger SAN2 bringt mit seiner hochkarätig besetzten Band energiegeladenen Soul und Blues auf die Bühne.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-180f662758",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Theaterführung",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "15:00",
-  "preis": "10 €",
-  "dauer": "1 Std. 20 Min.",
-  "kurz": "Beim Rundgang hinter die Kulissen entdecken Besucher die sonst verborgenen Arbeitsbereiche und Abläufe des Münchner Residenztheaters.",
-  "tags": [
-   "Kultur"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-9c122e398a",
-  "lat": 48.16463,
-  "lon": 11.50223,
-  "rubrik": "events",
-  "titel": "Tropische Schmetterlinge",
-  "ort": "Botanischer Garten",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "2027-03-07",
-  "zeit": "09:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Traditionelle Sonderausstellung mit freifliegenden exotischen Schmetterlingen in den warmen Gewächshäusern.",
-  "tags": [
-   "Familie",
-   "Kultur"
-  ],
-  "thema": "Ausstellung & Museum",
+  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-150a29e28e",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Volksshow #28 Late Night Show",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Unterhaltsamer Late-Night-Abend auf Bühne 2 mit Moritz Hürtgen, Shahak Shapira und Elizabeth Pich.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-57db48db65",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "Jam Session mit Marie Kuhar",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-13",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Posaunistin Marie Kuhar leitet die offene Jam Session, die stilübergreifende Eigenkompositionen und Raum für Improvisation bietet.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
   "stand": "2026-12-11"
  },
  {
-  "id": "events-f3ba91f3db",
-  "lat": 48.14498,
-  "lon": 11.52197,
+  "id": "events-52bdb9a7fe",
   "rubrik": "events",
-  "titel": "Self Deception & Ankor",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-13",
+  "titel": "Weihnachtshaus im Perlacher Forst",
+  "ort": "Kitarino Kita Perlacher Forst",
+  "adresse": "",
+  "datum": "2026-12-11",
   "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "4 Std.",
-  "kurz": "Die Bands Self Deception und Ankor treten gemeinsam live auf dem Backstage-Gelände auf.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-ab2afcf70f",
-  "rubrik": "events",
-  "titel": "Clara Haberkamp",
-  "ort": "Einstein (Halle 4)",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
+  "zeit": "15:00",
+  "preis": "frei",
   "dauer": "",
-  "kurz": "Pianistin und Sängerin Clara Haberkamp begeistert im Rahmen der Reihe Einsteins Piano mit feinsinnigem Klavierspiel und Gesang.",
+  "kurz": "Festlich erleuchtetes Weihnachtshaus für Familien mit Crêpes, Punsch und Glühwein in gemütlicher Adventsatmosphäre.",
   "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
+   "Familie",
+   "Kostenlos"
   ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-f4b1f801ba",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "The Munich Lab Band",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Unter der Leitung von Felix Ecke und Vincent Eberle vereint die Bigband modernen Jazz mit Elementen der Klassik.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
+  "thema": "Familie & Kinder",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
   "stand": "2026-12-11"
  },
  {
@@ -2225,26 +2225,26 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-im-namen-der-anderen",
+  "id": "stream-a-weekend-in-taipei",
   "rubrik": "stream",
-  "titel": "Im Namen der Anderen",
-  "ort": "Netflix",
+  "titel": "A Weekend in Taipei",
+  "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimi, seit 11. Dezember im Netflix-Programm. Dienst-Angabe nach Netflix-Übersicht, Details bitte beim Titel nachlesen.",
+  "kurz": "Thriller, in der ZDF-Mediathek seit 7. Dezember gelistet. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
-   "Krimi",
-   "Drama"
+   "Thriller",
+   "Action"
   ],
-  "quelle": "kino.de Netflix Dezember 2026",
-  "url": "https://www.netflix.com/de/",
+  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
+  "url": "https://www.zdf.de/filme",
   "stand": "2026-12-11",
-  "thema": "Netflix"
+  "thema": "ZDF Mediathek"
  },
  {
   "id": "stream-dune",
@@ -2291,53 +2291,9 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-a-weekend-in-taipei",
+  "id": "stream-im-namen-der-anderen",
   "rubrik": "stream",
-  "titel": "A Weekend in Taipei",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller, in der ZDF-Mediathek seit 7. Dezember gelistet. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Action"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
-  "url": "https://www.zdf.de/filme",
-  "stand": "2026-12-11",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-ungeduld-des-herzens",
-  "rubrik": "stream",
-  "titel": "Ungeduld des Herzens",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verfilmung nach dem Roman von Stefan Zweig, seit 1. Dezember bei ARTE. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "JustWatch ARTE Neu (05.12.2026)",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-11",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-the-murder-of-jonbenet-ramsey",
-  "rubrik": "stream",
-  "titel": "The Murder of JonBenét Ramsey",
+  "titel": "Im Namen der Anderen",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2345,60 +2301,16 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Drama-Serie über den ungeklärten Mordfall der kleinen JonBenét Ramsey; seit 10. Dezember bei Netflix.",
+  "kurz": "Krimi, seit 11. Dezember im Netflix-Programm. Dienst-Angabe nach Netflix-Übersicht, Details bitte beim Titel nachlesen.",
   "tags": [
-   "Serie",
-   "Drama",
-   "Krimi"
+   "Film",
+   "Krimi",
+   "Drama"
   ],
   "quelle": "kino.de Netflix Dezember 2026",
   "url": "https://www.netflix.com/de/",
   "stand": "2026-12-11",
   "thema": "Netflix"
- },
- {
-  "id": "stream-the-devil-s-hour",
-  "rubrik": "stream",
-  "titel": "The Devil's Hour",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Staffel 3 der britischen Mystery-Thriller-Serie, seit 4. Dezember bei Prime.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Fantasy"
-  ],
-  "quelle": "kino.de Prime Dezember 2026",
-  "url": "https://www.primevideo.com/",
-  "stand": "2026-12-11",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-westend-girl",
-  "rubrik": "stream",
-  "titel": "Westend Girl",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller-Drama in sechs Folgen à 45 Minuten, seit 4. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Drama"
-  ],
-  "quelle": "ARD Mediathek Highlights Dezember 2026 (Presseportal)",
-  "url": "https://www.ardmediathek.de/",
-  "stand": "2026-12-11",
-  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-ludwig-moerderische-raetsel",
@@ -2442,5 +2354,93 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-11",
   "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-the-devil-s-hour",
+  "rubrik": "stream",
+  "titel": "The Devil's Hour",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Staffel 3 der britischen Mystery-Thriller-Serie, seit 4. Dezember bei Prime.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Fantasy"
+  ],
+  "quelle": "kino.de Prime Dezember 2026",
+  "url": "https://www.primevideo.com/",
+  "stand": "2026-12-11",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-the-murder-of-jonbenet-ramsey",
+  "rubrik": "stream",
+  "titel": "The Murder of JonBenét Ramsey",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama-Serie über den ungeklärten Mordfall der kleinen JonBenét Ramsey; seit 10. Dezember bei Netflix.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Krimi"
+  ],
+  "quelle": "kino.de Netflix Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-11",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-ungeduld-des-herzens",
+  "rubrik": "stream",
+  "titel": "Ungeduld des Herzens",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Verfilmung nach dem Roman von Stefan Zweig, seit 1. Dezember bei ARTE. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "JustWatch ARTE Neu (05.12.2026)",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-11",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-westend-girl",
+  "rubrik": "stream",
+  "titel": "Westend Girl",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller-Drama in sechs Folgen à 45 Minuten, seit 4. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Drama"
+  ],
+  "quelle": "ARD Mediathek Highlights Dezember 2026 (Presseportal)",
+  "url": "https://www.ardmediathek.de/",
+  "stand": "2026-12-11",
+  "thema": "ARD Mediathek"
  }
 ]
