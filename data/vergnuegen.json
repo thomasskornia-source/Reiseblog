@@ -2442,5 +2442,185 @@
   "url": "https://www.ardmediathek.de/",
   "stand": "2026-12-11",
   "thema": "ARD Mediathek"
+ },
+ {
+  "id": "tv-3e3bfd8aa1",
+  "rubrik": "tv",
+  "titel": "Das goldene Ufer",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutscher Liebesfilm aus dem Jahr 2015 mit einer Sendedauer von 105 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-11",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-eb41f599fd",
+  "rubrik": "tv",
+  "titel": "Marie Curie - Elemente des Lebens",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Biografischer Spielfilm über das Leben der Wissenschaftlerin Marie Curie mit 105 Minuten Dauer. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-11",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-5fd287fcc0",
+  "rubrik": "tv",
+  "titel": "Sternstunden-Gala 2026",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Live ausgestrahlte Unterhaltungsshow aus Deutschland mit einer Sendedauer von 180 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-11",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-523a2777b8",
+  "rubrik": "tv",
+  "titel": "Immer wieder Weihnachten",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Auf einer Busfahrt in die bayerischen Berge begegnen sich Busfahrerin Lisa und Micha, der frisch getrennt ist. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-11",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-26283c0cbc",
+  "rubrik": "tv",
+  "titel": "Hand in Hand für Norddeutschland - DANKE",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große Live-Spendenshow im Rahmen des NDR-Aktionstags mit einer Dauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-11",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-08f8b70fba",
+  "rubrik": "tv",
+  "titel": "Expedition in die Heimat",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reisereportage aus Deutschland mit einer Sendedauer von 45 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-11",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-79f4192932",
+  "rubrik": "tv",
+  "titel": "WDR 2 Weihnachtswunder - Die Doku",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "21:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation aus Deutschland über das Weihnachtswunder mit einer Laufzeit von 30 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-11",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-d551820900",
+  "rubrik": "tv",
+  "titel": "Die Chefin - Bewährungsprobe",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Nach dem Mord an einem Bewährungshelfer gerät eine frühere Klientin unter Verdacht, die zuletzt bei ihm war. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-11",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-cf9d78807c",
+  "rubrik": "tv",
+  "titel": "SOKO Leipzig - Der Biss der Cobra",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-11",
+  "datum_bis": "",
+  "zeit": "21:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der Fund eines toten Polizisten im Auto führt die Ermittler in das Leipziger Nachtleben und zu weiteren Toten. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-11",
+  "thema": "ZDF"
  }
 ]
