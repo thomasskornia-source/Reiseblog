@@ -1,6 +1,132 @@
 {
  "beitraege": [
   {
+   "id": "Sl8SF6D6Su4",
+   "titel": "Das Jahr 2026 ist abgeschrieben | Hoffnungslosigkeit | Alles stand zum Verkauf.",
+   "datum": "2026-12-10",
+   "zeit": "2026-12-10T22:01:45+00:00",
+   "art": "closing",
+   "score": -90,
+   "pfeil": "runter",
+   "thema": "Markus Koch analysiert einen massiven, marktbreiten Abverkauf an der Wall Street infolge hawkish-aggressiver Fed-Signale und wachsender Belastungsfaktoren.",
+   "gesamtstimmung": "Die Stimmung an der Wall Street ist extrem düster und von massiver Kapitulation geprägt, da kein Marktsegment verschont bleibt. Koch sieht deutliche Anzeichen eines echten Bärenmarkts und warnt vor fatalen politischen Fehlern der US-Notenbank.",
+   "begruendung": "Auf breiter Front verzeichnen sämtliche Sektoren schwere Verluste, während sich 86 Prozent des Handelsvolumens auf der Verkaufsseite ballen. Zudem schüren hawkishe Notenbank-Kommentare akute Rezessionsängste und treiben die Volatilität drastisch nach oben.",
+   "indikatoren": [
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "katastrophal schlecht, 86 % Down-Volume und kein einziger S&P-Sektor im Plus",
+     "pfeil": "runter",
+     "rolle": "Die verheerende Marktbreite signalisiert für ihn einen fast vollständigen Ausverkauf auf breiter Front."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "hawkish, Angst vor geldpolitischem Fehler und anhaltend hohen Zinsen",
+     "pfeil": "runter",
+     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "VIX steigt sprunghaft um rund 24 Prozent an",
+     "pfeil": "runter",
+     "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Credit Spreads weiten sich aus, Stress am Markt für Unternehmensanleihen",
+     "pfeil": "runter",
+     "rolle": "Wachsende Risikoprämien und Ausfallversicherungen deuten auf beginnenden Stress im Kreditsystem hin."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Bankensektor",
+     "lage": "schwere Kursverluste, 7 von 10 Großbanken im Bärenmarkt",
+     "pfeil": "runter",
+     "rolle": "Die anhaltende Schwäche der Banken gilt für ihn als verlässlicher Frühindikator für konjunkturelle Probleme."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Jahresendrallye scheitert, Parallelen zu schweren Einbrüchen wie 1998 und 2018",
+     "pfeil": "runter",
+     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
+    }
+   ],
+   "zitate": [
+    "Advent, Advent, das Depot brennt.",
+    "Don't fight the tape."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 164478
+  },
+  {
+   "id": "HVFuEiJ7zus",
+   "titel": "Erneute Verkaufswelle | Nscale hat Finanzierungsprobleme.",
+   "datum": "2026-12-10",
+   "zeit": "2026-12-10T14:44:00+00:00",
+   "art": "opening",
+   "score": -65,
+   "pfeil": "runter",
+   "thema": "Markus Koch analysiert die anhaltende Schwäche an der Wall Street infolge hawkish-aggressiver Notenbank-Aussagen, schwächelnder KI-Infrastrukturwerte und regulatorischer Risiken.",
+   "gesamtstimmung": "Die Marktstimmung wird als überwiegend negativ und von Frustration geprägt beschrieben, insbesondere im Technologiesektor. Zwar bieten Inflationsdaten und einzelne Quartalszahlen Entlastung, doch dominieren Sorgen vor einer geldpolitischen Fehlentscheidung, sinkenden Investitionen und regulatorischen Hürden.",
+   "begruendung": "Der Sprecher vergleicht die aktuelle Lage mit dem historisch schwachen Jahresende 2018 und sieht eine Fülle negativer Faktoren von Finanzierungsproblemen bis zu Regulierungsvorhaben. Selbst solide Inflationszahlen können den anhaltenden Abgabedruck und die wachsende Skepsis der Marktteilnehmer kaum mildern.",
+   "indikatoren": [
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Falkenhafte Töne und wachsende Sorge vor geldpolitischer Überstraffung",
+     "pfeil": "runter",
+     "rolle": "Die restriktiven Aussagen schüren am Markt die Furcht vor einer geldpolitischen Fehlentscheidung der Fed."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Im Rahmen der Schätzungen, Dynamik verliert weiter an Schwung",
+     "pfeil": "hoch",
+     "rolle": "Die Verbraucherpreise deuten auf ein Überschreiten des Höhepunkts hin, was den Zinsdruck perspektivisch lindern sollte."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Renditen langlaufender Anleihen sinken, Zinskurve flacht ab",
+     "pfeil": "runter",
+     "rolle": "Fallende Langfristrenditen spiegeln wachsende Konjunktursorgen und belasten das Ertragsumfeld der Banken."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Finanzierungsengpässe bei Neo-Cloud-Anbietern und Sorge vor abkühlenden KI-Ausga",
+     "pfeil": "runter",
+     "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "Neue Restriktionen und politische Vorstöße für Moratorien bei Rechenzentren",
+     "pfeil": "runter",
+     "rolle": "Politische und regulatorische Unsicherheiten drohen Expansionspläne im Technologiesektor auszubremsen."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Schwaches Jahresende ähnlich wie 2018, verstärkt durch steuerliche Verkäufe",
+     "pfeil": "runter",
+     "rolle": "Das Glattstellen von Verlustpositionen vor Jahresschluss erzeugt zusätzlichen Verkaufsdruck am Markt."
+    }
+   ],
+   "zitate": [
+    "man greift ins Klo, anders kann man's nicht beschreiben",
+    "Wohin man auch schaut, it's a pile of shit"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 165129
+  },
+  {
    "id": "c3SJSgkuD_s",
    "titel": "Bounce vom FED-Tief |  Broadcom fest nach Zahlen. Adobe mit flauen Aussichten",
    "datum": "2026-12-09",
@@ -55,6 +181,62 @@
    "sicherheit": "hoch",
    "modell": "gemini-flash-latest",
    "tokens": 154066
+  },
+  {
+   "id": "XdEmUdMS33I",
+   "titel": "TEIL 2   FED-Pressekonferenz| LIVE mit Clemens Finck.",
+   "datum": "2026-12-09",
+   "zeit": "2026-12-09T20:05:09+00:00",
+   "art": "closing",
+   "score": -35,
+   "pfeil": "runter",
+   "thema": "Analyse der Pressekonferenz der Federal Reserve und der Marktreaktionen auf den restriktiven Zinskurs.",
+   "gesamtstimmung": "Markus Koch beurteilt den strikt restriktiven Kurs der Notenbank als Belastung für die Aktienmärkte, da die Fed entschlossen die Zinsen straff halten will. Zwar fangen zurücklaufende Anleiherenditen Teile der Verluste auf, doch wachsen die Sorgen vor einer Überstrapazierung der Wirtschaft.",
+   "begruendung": "Die Fed stellt klar, dass die Inflationsbekämpfung oberste Priorität hat und die finanziellen Rahmenbedingungen weiter gedämpft werden müssen. Die Schwäche der Banken sowie zunehmende Konjunkturrisiken wiegen schwerer als die kurzfristige Erholung zinssensitiver Sektoren.",
+   "indikatoren": [
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Notenbank hält an Zinsanhebungen und straffer Geldpolitik fest",
+     "pfeil": "runter",
+     "rolle": "Der fehlende Wille zu Zinssenkungen nimmt den Märkten wichtige Kursphantasie und erhöht den Druck auf Bewertungen."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Verharrt auf erhöhtem Niveau mit breitem Preisdruck",
+     "pfeil": "runter",
+     "rolle": "Die hartnäckige Inflation zwingt die Währungshüter zu einer anhaltend aggressiven geldpolitischen Linie."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Renditen am langen Ende laufen nach anfänglichem Schock wieder zurück",
+     "pfeil": "hoch",
+     "rolle": "Das Nachgeben der Renditen hilft dem Aktienmarkt, frühe Intraday-Verluste spürbar einzudämmen."
+    },
+    {
+     "kategorie": "Dollar & Währungen",
+     "name": "US-Dollar",
+     "lage": "Gibt Tagesgewinne nach anfänglichem Sprung wieder ab",
+     "pfeil": "hoch",
+     "rolle": "Ein nachgebender Dollar entspannt die internationalen Finanzierungsbedingungen und stützt Exportwerte."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Banken- und Bausektor",
+     "lage": "Banken unter Druck, während Hausbauwerte von fallenden Renditen profitieren",
+     "pfeil": "seitwaerts",
+     "rolle": "Die uneinheitliche Branchenentwicklung verdeutlicht die Zerrissenheit zwischen Rezessionsangst und Zinshoffnung."
+    }
+   ],
+   "zitate": [
+    "die Notenbank hat die Ampeln ganz klar auf Rot gehalten",
+    "was nicht unbedingt freundlich ist für den Aktienmarkt"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 185567
   },
   {
    "id": "MkRpQu4FJH0",
@@ -5028,9 +5210,13 @@
   "Gm6FjXK9gRU",
   "MkRpQu4FJH0",
   "521zbGjWIiE",
-  "c3SJSgkuD_s"
+  "c3SJSgkuD_s",
+  "SsNM0PuK12s",
+  "XdEmUdMS33I",
+  "Sl8SF6D6Su4",
+  "HVFuEiJ7zus"
  ],
- "stand": "2026-12-10T09:07Z",
+ "stand": "2026-12-11T12:00Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

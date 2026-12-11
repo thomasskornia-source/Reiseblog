@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 36,
+   "tage_anzahl": 37,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-10",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorrotation in Value- und Standardwerte",
     "Tech- und KI-Sektor"
    ],
-   "rolle": "Die gute Marktbreite stützte den späten Intraday-Bounce am Aktienmarkt.",
+   "rolle": "Die anhaltende Schwäche der Banken gilt für ihn als verlässlicher Frühindikator für konjunkturelle Probleme.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -275,9 +275,18 @@
     "2026-12-09": {
      "p": 1,
      "namen": [
-      "Marktbreite (S&P 500 vs. Equal Weight)"
+      "Marktbreite (S&P 500 vs. Equal Weight)",
+      "Banken- und Bausektor"
      ],
      "rolle": "Die gute Marktbreite stützte den späten Intraday-Bounce am Aktienmarkt."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Marktbreite (S&P 500 vs. Equal Weight)",
+      "Bankensektor"
+     ],
+     "rolle": "Die anhaltende Schwäche der Banken gilt für ihn als verlässlicher Frühindikator für konjunkturelle Probleme."
     }
    }
   },
@@ -541,14 +550,14 @@
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 31,
+   "tage_anzahl": 32,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-10",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Die Abflachung der Zinskurve belastet das Ertragsumfeld der Banken und deutet auf wachsende Konjunktursorgen hin.",
+   "rolle": "Wachsende Risikoprämien und Ausfallversicherungen deuten auf beginnenden Stress im Kreditsystem hin.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -761,20 +770,27 @@
      "rolle": "Der Rückgang gilt aktuell nicht als bullisch, da er vor allem die Furcht vor einer wirtschaftlichen Abkühlung widerspiegelt."
     },
     "2026-12-09": {
-     "p": -2,
+     "p": -1,
      "namen": [
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Die Abflachung der Zinskurve belastet das Ertragsumfeld der Banken und deutet auf wachsende Konjunktursorgen hin."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Wachsende Risikoprämien und Ausfallversicherungen deuten auf beginnenden Stress im Kreditsystem hin."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 31,
+   "tage_anzahl": 32,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-10",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -784,7 +800,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen.",
+   "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -1015,15 +1031,22 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern."
     }
    }
   },
   {
    "kategorie": "Sonstiges",
    "status": "bestaetigt",
-   "tage_anzahl": 27,
+   "tage_anzahl": 28,
    "erstmals": "2026-10-08",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-10",
    "name": "Tech-Investitionszyklus (CapEx)",
    "namen": [
     "Tech-Investitionszyklus (CapEx)",
@@ -1031,7 +1054,7 @@
     "Aktienrückkäufe",
     "US-Infrastrukturausfälle (IT Outages)"
    ],
-   "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor.",
+   "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer.",
    "tage": {
     "2026-10-08": {
      "p": 1,
@@ -1223,6 +1246,13 @@
       "Tech-Investitionszyklus (CapEx)"
      ],
      "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer."
     }
    }
   },
@@ -1626,9 +1656,9 @@
   {
    "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-10",
    "name": "Q4-Saisonalität & Positionierung",
    "namen": [
     "Q4-Saisonalität & Positionierung",
@@ -1638,7 +1668,7 @@
     "Technische Überverkauftheit",
     "200-Tage-Linie im S&P 500"
    ],
-   "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht.",
+   "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1811,20 +1841,27 @@
       "Dezember-Saisonalität & Risiken"
      ],
      "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
     }
    }
   },
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 23,
+   "tage_anzahl": 24,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-10",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte.",
+   "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1981,20 +2018,27 @@
      "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
     },
     "2026-12-09": {
-     "p": -2,
+     "p": -3,
      "namen": [
       "Fed-Zinserwartungen"
      ],
      "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
     }
    }
   },
   {
    "kategorie": "Politik & Zölle",
    "status": "bestaetigt",
-   "tage_anzahl": 19,
+   "tage_anzahl": 20,
    "erstmals": "2026-10-07",
-   "zuletzt": "2026-12-03",
+   "zuletzt": "2026-12-10",
    "name": "US-Zollpolitik & Schuldenpläne",
    "namen": [
     "US-Zollpolitik & Schuldenpläne",
@@ -2004,7 +2048,7 @@
     "US-Wahlen / Midterms",
     "US-Wahlergebnis & Machtverhältnisse"
    ],
-   "rolle": "Der anhaltende politische Gegenwind für den Branchenprimus Nvidia belastet das gesamte Halbleitersegment.",
+   "rolle": "Politische und regulatorische Unsicherheiten drohen Expansionspläne im Technologiesektor auszubremsen.",
    "tage": {
     "2026-10-07": {
      "p": -1,
@@ -2143,6 +2187,154 @@
       "Politische Untersuchungen (Nvidia)"
      ],
      "rolle": "Der anhaltende politische Gegenwind für den Branchenprimus Nvidia belastet das gesamte Halbleitersegment."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische und regulatorische Unsicherheiten drohen Expansionspläne im Technologiesektor auszubremsen."
+    }
+   }
+  },
+  {
+   "kategorie": "Inflation",
+   "status": "bestaetigt",
+   "tage_anzahl": 18,
+   "erstmals": "2026-10-01",
+   "zuletzt": "2026-12-10",
+   "name": "Inflationsdynamik",
+   "namen": [
+    "Inflationsdynamik",
+    "Bevorstehende Inflationsdaten (CPI)"
+   ],
+   "rolle": "Die Verbraucherpreise deuten auf ein Überschreiten des Höhepunkts hin, was den Zinsdruck perspektivisch lindern sollte.",
+   "tage": {
+    "2026-10-01": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Hartnäckige Teuerungsraten dämpfen Hoffnungen auf rasche Zinssenkungen der Notenbanken."
+    },
+    "2026-10-02": {
+     "p": -1,
+     "namen": [
+      "Bevorstehende Inflationsdaten (CPI)"
+     ],
+     "rolle": "Anhaltende Preissorgen könnten die Erholung am Anleihe- und Aktienmarkt dämpfen."
+    },
+    "2026-10-09": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Hartnäckige Inflationsdaten könnten die Notenbank zu längeren Zinserhöhungsphasen zwingen."
+    },
+    "2026-10-12": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Höhere Inflationsdaten könnten die Hoffnungen auf geldpolitische Lockerungen dämpfen und die Zinsängste wieder anfachen."
+    },
+    "2026-10-13": {
+     "p": 0,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Treffen die Daten die Schätzungen, könnte dies den Anleiherenditen weiteren Raum nach unten geben."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die hartnäckig hohe Kern- und Gesamtinflation zerstört Hoffnungen auf ein baldiges Ende des Zinsdrucks."
+    },
+    "2026-10-22": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Geplante Preiserhöhungen stehen einer schnellen Entspannung an der Zinsfront entgegen."
+    },
+    "2026-10-28": {
+     "p": 0,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Das Ausbleiben weiterer Fortschritte Richtung 2-Prozent-Ziel mahnt zur Vorsicht, wird aber durch stabile Inflationserwartungen abgefedert."
+    },
+    "2026-11-04": {
+     "p": 0,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die Teuerung bleibt auf hohem Niveau, doch der politische Druck könnte protektionistische Preistreiber bremsen."
+    },
+    "2026-11-09": {
+     "p": 0,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Trotz bevorstehender Verbraucherpreisdaten wirkt der deflationäre Impuls sinkender Rohstoffpreise beruhigend."
+    },
+    "2026-11-12": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Hartnäckige Teuerungsdaten schränken den Handlungsspielraum der Notenbank empfindlich ein."
+    },
+    "2026-11-13": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die moderaten Erzeugerpreise verschaffen den Märkten eine kleine Erleichterung gegenüber den zuvor heißeren Verbraucherpreisen."
+    },
+    "2026-11-16": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Nachlassender Preisdruck stützt das Basisszenario einer anhaltenden Wirtschaftsexpansion im kommenden Jahr."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Fallende Rohstoffpreise signalisieren eine deutliche Abkühlung des Inflationsdrucks."
+    },
+    "2026-11-24": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Ein abklingender Inflationsdruck dämpft die Zinsängste und hilft zyklisch-defensiven Konsumwerten."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Er thematisiert, ob schwächere Inflationsdaten vom Markt inzwischen als Signal von Nachfragedestruktion gefürchtet werden."
+    },
+    "2026-12-10": {
+     "p": 1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die Verbraucherpreise deuten auf ein Überschreiten des Höhepunkts hin, was den Zinsdruck perspektivisch lindern sollte."
     }
    }
   },
@@ -2294,140 +2486,6 @@
    }
   },
   {
-   "kategorie": "Inflation",
-   "status": "bestaetigt",
-   "tage_anzahl": 17,
-   "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-09",
-   "name": "Inflationsdynamik",
-   "namen": [
-    "Inflationsdynamik",
-    "Bevorstehende Inflationsdaten (CPI)"
-   ],
-   "rolle": "Er thematisiert, ob schwächere Inflationsdaten vom Markt inzwischen als Signal von Nachfragedestruktion gefürchtet werden.",
-   "tage": {
-    "2026-10-01": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Hartnäckige Teuerungsraten dämpfen Hoffnungen auf rasche Zinssenkungen der Notenbanken."
-    },
-    "2026-10-02": {
-     "p": -1,
-     "namen": [
-      "Bevorstehende Inflationsdaten (CPI)"
-     ],
-     "rolle": "Anhaltende Preissorgen könnten die Erholung am Anleihe- und Aktienmarkt dämpfen."
-    },
-    "2026-10-09": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Hartnäckige Inflationsdaten könnten die Notenbank zu längeren Zinserhöhungsphasen zwingen."
-    },
-    "2026-10-12": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Höhere Inflationsdaten könnten die Hoffnungen auf geldpolitische Lockerungen dämpfen und die Zinsängste wieder anfachen."
-    },
-    "2026-10-13": {
-     "p": 0,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Treffen die Daten die Schätzungen, könnte dies den Anleiherenditen weiteren Raum nach unten geben."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Die hartnäckig hohe Kern- und Gesamtinflation zerstört Hoffnungen auf ein baldiges Ende des Zinsdrucks."
-    },
-    "2026-10-22": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Geplante Preiserhöhungen stehen einer schnellen Entspannung an der Zinsfront entgegen."
-    },
-    "2026-10-28": {
-     "p": 0,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Das Ausbleiben weiterer Fortschritte Richtung 2-Prozent-Ziel mahnt zur Vorsicht, wird aber durch stabile Inflationserwartungen abgefedert."
-    },
-    "2026-11-04": {
-     "p": 0,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Die Teuerung bleibt auf hohem Niveau, doch der politische Druck könnte protektionistische Preistreiber bremsen."
-    },
-    "2026-11-09": {
-     "p": 0,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Trotz bevorstehender Verbraucherpreisdaten wirkt der deflationäre Impuls sinkender Rohstoffpreise beruhigend."
-    },
-    "2026-11-12": {
-     "p": -1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Hartnäckige Teuerungsdaten schränken den Handlungsspielraum der Notenbank empfindlich ein."
-    },
-    "2026-11-13": {
-     "p": 1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Die moderaten Erzeugerpreise verschaffen den Märkten eine kleine Erleichterung gegenüber den zuvor heißeren Verbraucherpreisen."
-    },
-    "2026-11-16": {
-     "p": 1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Nachlassender Preisdruck stützt das Basisszenario einer anhaltenden Wirtschaftsexpansion im kommenden Jahr."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Fallende Rohstoffpreise signalisieren eine deutliche Abkühlung des Inflationsdrucks."
-    },
-    "2026-11-24": {
-     "p": 1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Ein abklingender Inflationsdruck dämpft die Zinsängste und hilft zyklisch-defensiven Konsumwerten."
-    },
-    "2026-11-30": {
-     "p": 1,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Rückläufige Preisdaten signalisieren eine Entspannung des Teuerungsdrucks und entlasten die Aktienmärkte."
-    },
-    "2026-12-09": {
-     "p": 0,
-     "namen": [
-      "Inflationsdynamik"
-     ],
-     "rolle": "Er thematisiert, ob schwächere Inflationsdaten vom Markt inzwischen als Signal von Nachfragedestruktion gefürchtet werden."
-    }
-   }
-  },
-  {
    "kategorie": "Arbeitsmarkt",
    "status": "bestaetigt",
    "tage_anzahl": 9,
@@ -2514,7 +2572,7 @@
    "namen": [
     "US-Dollar"
    ],
-   "rolle": "Ein starker Dollar verteuert US-Exporte und schmälert die Auslandseinnahmen der Konzerne im S&P 500.",
+   "rolle": "Ein nachgebender Dollar entspannt die internationalen Finanzierungsbedingungen und stützt Exportwerte.",
    "tage": {
     "2026-10-16": {
      "p": 1,
@@ -2531,11 +2589,11 @@
      "rolle": "Unternehmen warnen zunehmend davor, dass ungünstige Währungseffekte das künftige Gewinnwachstum schmälern."
     },
     "2026-12-09": {
-     "p": -1,
+     "p": 0,
      "namen": [
       "US-Dollar"
      ],
-     "rolle": "Ein starker Dollar verteuert US-Exporte und schmälert die Auslandseinnahmen der Konzerne im S&P 500."
+     "rolle": "Ein nachgebender Dollar entspannt die internationalen Finanzierungsbedingungen und stützt Exportwerte."
     }
    }
   }
