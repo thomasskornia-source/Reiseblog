@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "eintraege": [
     {
       "id": "lidl-bmw-x3",
@@ -349,6 +349,17 @@
       "url": "https://www.rewe-reisen.de/adventskalender",
       "hinweis": "28 Türchen, meist Rabatte; Gewinnspiele hinter einzelnen Türchen (laut Seite v. a. 3, 6, 10, 24). Bedingungen beim jeweiligen Türchen prüfen.",
       "neu": "2026-12-05"
+    },
+    {
+      "id": "trendtours-andalusien",
+      "art": "reise",
+      "titel": "Andalusien-Rundreise für 2 (ab 1.099 € p. P.)",
+      "veranstalter": "trendtours",
+      "wert": 2200,
+      "bis": "2027-01-09",
+      "url": "https://www.trendtours.de/gewinnspiel",
+      "hinweis": "Monatliche Verlosung, Dezember-Runde bis 9.1. Anrede, Name, E-Mail; Teilnahme nur mit Newsletter-Anmeldung (widerrufbar), Bestätigungslink. Jeden Monat neu teilnehmbar.",
+      "neu": "2026-12-11"
     }
   ]
 }
