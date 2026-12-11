@@ -750,76 +750,6 @@
   "stand": "2026-12-06"
  },
  {
-  "id": "events-5407ff3ce9",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Catarina oder Von der Schönheit, Faschisten zu töten",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-08",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Schauspiel von Tiago Rodrigues in der Inszenierung von Christian Stückl auf Bühne 1.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-900e125119",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Der zerbrochne Krug",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-08",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "21 bis 64 €",
-  "dauer": "1 Std. 40 Min.",
-  "kurz": "Heinrich von Kleists Lustspiel um Dorfrichter Adam, der gezwungen wird, einen Vorfall aufzuklären, den er selbst verschuldet hat.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-2f837280df",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "Ethan Iverson / Greg Osby",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-08",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Pianist Ethan Iverson und Altsaxofonist Greg Osby treten als Duo auf und bieten einen spannenden musikalischen Dialog voller Offenheit und Spielfreude.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-08"
- },
- {
   "id": "events-9164cca804",
   "lat": 48.13819,
   "lon": 11.5824,
@@ -841,29 +771,6 @@
   "quelle": "Münchner Kammerspiele",
   "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-12-05"
- },
- {
-  "id": "events-cf5ee453a0",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "Wednesday 13 + The Birthday Massacre",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-08",
-  "datum_bis": "2026-12-08",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "4 Std.",
-  "kurz": "Konzertabend mit Wednesday 13 und The Birthday Massacre live auf dem Gelände des Backstage Kulturzentrums.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-08"
  },
  {
   "id": "events-900ec9929b",
@@ -1500,7 +1407,7 @@
   "zeit": "20:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Sängerin Carolina Serdeira verbindet die Rhythmik des brasilianischen Samba mit harmonischem Jazz und stellt ihr facettenreiches Album Doce vor.",
+  "kurz": "Die brasilianische Sängerin Carolina Serdeira verbindet Samba-Rhythmen mit modernem Jazz und stellt ihr aktuelles Album vor.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1509,7 +1416,7 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-08"
+  "stand": "2026-12-11"
  },
  {
   "id": "events-e077fcfa5f",
@@ -1698,14 +1605,14 @@
   "id": "events-ae9b309d53",
   "rubrik": "events",
   "titel": "Maria Pascual & Hugo Guezbar Quartet",
-  "ort": "Halle 4 des Einstein",
+  "ort": "Einstein (Halle 4)",
   "adresse": "Einsteinstraße 42, 81675 München",
   "datum": "2026-12-12",
   "datum_bis": "",
   "zeit": "20:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Das Ensemble verbindet traditionellen Pariser Gypsy Swing mit katalanischem Flair zum Jahresabschluss der renommierten Konzertreihe Swing Manouche.",
+  "kurz": "Zum Finale der Reihe Swing Manouche verschmilzt klassischer Gypsy Swing aus Paris mit katalanischem Flair in der Halle 4.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1714,7 +1621,7 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-08"
+  "stand": "2026-12-11"
  },
  {
   "id": "events-b61967dbe2",
@@ -1752,7 +1659,7 @@
   "zeit": "20:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Entertainer San2 und seine hochkarätige Soul Patrol begeistern mit Bluesharp-Virtuosität, souliger Leidenschaft und einer mitreißenden Bühnenshow.",
+  "kurz": "Der Bluesharp-Virtuose und Soulsänger SAN2 bringt mit seiner hochkarätig besetzten Band energiegeladenen Soul und Blues auf die Bühne.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1761,7 +1668,7 @@
   "thema": "Konzert & Musik",
   "quelle": "Jazzclub Unterfahrt",
   "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-08"
+  "stand": "2026-12-11"
  },
  {
   "id": "events-180f662758",
@@ -1830,6 +1737,99 @@
   "quelle": "Münchner Volkstheater (Spielplan)",
   "url": "https://www.muenchner-volkstheater.de/spielplan",
   "stand": "2026-12-10"
+ },
+ {
+  "id": "events-57db48db65",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "Jam Session mit Marie Kuhar",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-13",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Posaunistin Marie Kuhar leitet die offene Jam Session, die stilübergreifende Eigenkompositionen und Raum für Improvisation bietet.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-f3ba91f3db",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "Self Deception & Ankor",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-13",
+  "datum_bis": "",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "4 Std.",
+  "kurz": "Die Bands Self Deception und Ankor treten gemeinsam live auf dem Backstage-Gelände auf.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-ab2afcf70f",
+  "rubrik": "events",
+  "titel": "Clara Haberkamp",
+  "ort": "Einstein (Halle 4)",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Pianistin und Sängerin Clara Haberkamp begeistert im Rahmen der Reihe Einsteins Piano mit feinsinnigem Klavierspiel und Gesang.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-11"
+ },
+ {
+  "id": "events-f4b1f801ba",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "The Munich Lab Band",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Unter der Leitung von Felix Ecke und Vincent Eberle vereint die Bigband modernen Jazz mit Elementen der Klassik.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-11"
  },
  {
   "id": "food-bdfa06e2a6",
