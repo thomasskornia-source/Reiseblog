@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-11",
+  "stand": "2026-12-12",
   "eintraege": [
     {
       "id": "lidl-bmw-x3",
@@ -360,6 +360,30 @@
       "url": "https://www.trendtours.de/gewinnspiel",
       "hinweis": "Monatliche Verlosung, Dezember-Runde bis 9.1. Anrede, Name, E-Mail; Teilnahme nur mit Newsletter-Anmeldung (widerrufbar), Bestätigungslink. Jeden Monat neu teilnehmbar.",
       "neu": "2026-12-11"
+    },
+    {
+      "id": "advent-haz",
+      "art": "advent",
+      "preisart": "auto",
+      "titel": "Renault 5 E-Tech, Las-Vegas-Reise (5.000 €) und E-Bike",
+      "veranstalter": "HAZ / Neue Presse (Madsack)",
+      "wert": 28699,
+      "start": "2026-12-01",
+      "bis": "2026-12-24",
+      "url": "https://aktion.haz.de/haznp/kalender/adventskalender26",
+      "hinweis": "Verlosung ohne Frage, einmal pro Tag. Name, Adresse, E-Mail, Geburtsdatum; Newsletter „5in5“ und Werbeeinwilligung (Telefon/E-Mail) sind Pflicht.",
+      "neu": "2026-12-12"
+    },
+    {
+      "id": "eoft-wikinger-marokko",
+      "art": "reise",
+      "titel": "Trekkingreise „Panoramic High Atlas Crossing“ in Marokko (31.7.–7.8.2027)",
+      "veranstalter": "Wikinger Reisen / EOFT",
+      "wert": 2000,
+      "bis": "2027-02-01",
+      "url": "https://de.eoft.eu/en/wikinger",
+      "hinweis": "Bewerbung mit Jury, 5 Plätze; Kandidaten der Vorauswahl schicken Video/Fotos. Flüge, Transfers, Unterkunft, Verpflegung inklusive. Wert nicht angegeben (geschätzt). Kein Kauf nötig, Wanderkondition Stufe 2–3.",
+      "neu": "2026-12-12"
     }
   ]
 }
