@@ -2442,24 +2442,124 @@
   "thema": "Apple TV"
  },
  {
-  "id": "tv-1675d024fe",
+  "id": "tv-b5d0f05715",
   "rubrik": "tv",
-  "titel": "Ein Herz für Kinder",
-  "ort": "ZDF",
+  "titel": "Kaminer Inside",
+  "ort": "3sat",
   "adresse": "",
   "datum": "2026-12-12",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Spendengala zugunsten von Kindern mit einer Laufzeit von drei Stunden. Programm kann sich ändern.",
+  "kurz": "Kulturreportage mit Wladimir Kaminer auf Spurensuche im deutschsprachigen Raum. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-12",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-eaa20044b5",
+  "rubrik": "tv",
+  "titel": "Kaminer Inside",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zweite Ausgabe der Kulturreportage mit Wladimir Kaminer. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-12",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-b4755b3d1e",
+  "rubrik": "tv",
+  "titel": "Kaminer Inside",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dritter Teil der Kulturreportagereihe mit Wladimir Kaminer. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-12",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-c92ebcca8d",
+  "rubrik": "tv",
+  "titel": "Das Geheimnis der Jaguarmenschen",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über das Geheimnis und den Mythos der Jaguarmenschen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-12",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-dd30948c7c",
+  "rubrik": "tv",
+  "titel": "Homo sapiens: Wie Geschichten uns prägen",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarfilm über die prägende Kraft von Geschichten in der Menschheitsgeschichte. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-12",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-1c80ef518e",
+  "rubrik": "tv",
+  "titel": "Das Adventsfest der 100.000 Lichter",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große vorweihnachtliche Musikshow zur Einstimmung auf das Fest. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
   "stand": "2026-12-12",
-  "thema": "ZDF"
+  "thema": "BR"
  },
  {
   "id": "tv-fb39e448fb",
@@ -2472,31 +2572,11 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller-Spielfilm mit einer Sendedauer von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "kurz": "Rebecca und Carl wohnen an einem Dolomitengletscher. Als er heimlich verkaufen will, drohen schwere Konflikte im Dorf. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-12",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-6262259f5b",
-  "rubrik": "tv",
-  "titel": "Lotto am Samstag",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "19:57",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Auslosung der Lottozahlen am Samstagabend. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
+  "quelle": "tvinfo.de",
   "url": "https://www.daserste.de/",
   "stand": "2026-12-12",
   "thema": "Das Erste"
@@ -2512,7 +2592,7 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentarisches Porträt über Mike Krüger: 'Wie ich wurde, was ich blieb'. Programm kann sich ändern.",
+  "kurz": "Porträt über das Leben und Schaffen des Entertainers Mike Krüger. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
@@ -2532,7 +2612,7 @@
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Unterhaltungssendung mit Musik, Sketchen und guter Laune. Programm kann sich ändern.",
+  "kurz": "Unterhaltungssendung mit bekannten Hits, Humor und ausgelassener Feierstimmung. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
@@ -2540,5 +2620,85 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-12",
   "thema": "NDR"
+ },
+ {
+  "id": "tv-f6420ba971",
+  "rubrik": "tv",
+  "titel": "Wer zuletzt lacht, lacht am besten",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Musikkomödie aus dem Jahr 1971. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-12",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-57a788cf5b",
+  "rubrik": "tv",
+  "titel": "Charleys Tante",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Österreichische Verwechslungskomödie aus dem Jahr 1963. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-12",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-f33f2a5b72",
+  "rubrik": "tv",
+  "titel": "WDR 2 Weihnachtswunder",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Großer vorweihnachtlicher Spendenmarathon live aus Nordrhein-Westfalen. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-12",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-1675d024fe",
+  "rubrik": "tv",
+  "titel": "Ein Herz für Kinder",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Johannes B. Kerner moderiert die Spendengala, bei der Prominente Hilfsprojekte vorstellen und Spenden sammeln. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-12",
+  "thema": "ZDF"
  }
 ]
