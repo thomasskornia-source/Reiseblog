@@ -1741,6 +1741,29 @@
   "stand": "2026-12-12"
  },
  {
+  "id": "events-f354c1cc58",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Echtzeitalter",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Erstaufführung des Romans von Tonio Schachinger in einer Bühnenfassung und Inszenierung von Jan Friedrich.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-12-12"
+ },
+ {
   "id": "events-e4bfc2479b",
   "rubrik": "events",
   "titel": "Galapiat Cirque - MAD IN FINLAND",
@@ -1807,29 +1830,6 @@
   "thema": "Konzert & Musik",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-12"
- },
- {
-  "id": "events-eca4f9bd8f",
-  "lat": 48.13819,
-  "lon": 11.5824,
-  "rubrik": "events",
-  "titel": "Kommt halt mal vor",
-  "ort": "Münchner Kammerspiele (Schauspielhaus)",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gesprächsrunde über Gewalt gegen Frauen, moderiert von Annette Ramelsberger mit prominenten Gästen aus Politik und Gesellschaft.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-12-12"
  },
  {
@@ -2226,9 +2226,51 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-permafrost",
+  "id": "stream-a-charlie-brown-christmas",
   "rubrik": "stream",
-  "titel": "Permafrost",
+  "titel": "A Charlie Brown Christmas",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der Weihnachtsklassiker mit Charlie Brown und Snoopy, am 12./13. Dezember ohne Abo abrufbar.",
+  "tags": [
+   "Film",
+   "Familie"
+  ],
+  "quelle": "apfelpatient: Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com/de",
+  "stand": "2026-12-12",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-die-chefin",
+  "rubrik": "stream",
+  "titel": "Die Chefin",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neue Folgen der Krimiserie um die Münchner Kommissarin Vera Lanz, seit 4. Dezember. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi"
+  ],
+  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
+  "url": "https://www.zdf.de/filme",
+  "stand": "2026-12-12",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-die-re-morde-staffel-2",
+  "rubrik": "stream",
+  "titel": "Die Åre-Morde, Staffel 2",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2236,13 +2278,13 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Netflix-Neuzugang seit 10. Dezember: Komödie mit Actionanteil um eine Gruppe in eisiger Umgebung.",
+  "kurz": "Zweite Staffel des schwedischen Krimi-Thrillers aus dem Skiort Åre.",
   "tags": [
-   "Film",
-   "Komödie",
-   "Action"
+   "Serie",
+   "Thriller",
+   "Krimi"
   ],
-  "quelle": "kino.de: Neu bei Netflix Dezember 2026",
+  "quelle": "teltarif Streaming-Neuheiten Dezember 2026",
   "url": "https://www.netflix.com/de/",
   "stand": "2026-12-12",
   "thema": "Netflix"
@@ -2293,47 +2335,25 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-nord-nord-mord-30-fall",
+  "id": "stream-im-rausch-stell-dich-deiner-sucht",
   "rubrik": "stream",
-  "titel": "Nord Nord Mord (30. Fall)",
-  "ort": "ZDF Mediathek",
+  "titel": "Im Rausch – Stell dich deiner Sucht!",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Neuer Fall für das Sylter Ermittlerduo, ab 12. Dezember in der Mediathek. Verfügbarkeit bitte prüfen.",
+  "kurz": "Doku-Serie über Menschen, die sich ihrer Sucht stellen, seit 8. Dezember. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Krimi",
-   "Komödie"
+   "Serie",
+   "Doku"
   ],
-  "quelle": "teltarif / zdfheute Streaming-Tipps Dezember 2026",
-  "url": "https://www.zdf.de/filme",
+  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
+  "url": "https://www.ardmediathek.de/",
   "stand": "2026-12-12",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-a-charlie-brown-christmas",
-  "rubrik": "stream",
-  "titel": "A Charlie Brown Christmas",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der Weihnachtsklassiker mit Charlie Brown und Snoopy, am 12./13. Dezember ohne Abo abrufbar.",
-  "tags": [
-   "Film",
-   "Familie"
-  ],
-  "quelle": "apfelpatient: Apple TV im Dezember 2026",
-  "url": "https://tv.apple.com/de",
-  "stand": "2026-12-12",
-  "thema": "Apple TV"
+  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-maxton-hall-die-welt-zwischen-uns-staffel-3",
@@ -2357,6 +2377,50 @@
   "thema": "Amazon Prime"
  },
  {
+  "id": "stream-nord-nord-mord-30-fall",
+  "rubrik": "stream",
+  "titel": "Nord Nord Mord (30. Fall)",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neuer Fall für das Sylter Ermittlerduo, ab 12. Dezember in der Mediathek. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "teltarif / zdfheute Streaming-Tipps Dezember 2026",
+  "url": "https://www.zdf.de/filme",
+  "stand": "2026-12-12",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-permafrost",
+  "rubrik": "stream",
+  "titel": "Permafrost",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Netflix-Neuzugang seit 10. Dezember: Komödie mit Actionanteil um eine Gruppe in eisiger Umgebung.",
+  "tags": [
+   "Film",
+   "Komödie",
+   "Action"
+  ],
+  "quelle": "kino.de: Neu bei Netflix Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-12",
+  "thema": "Netflix"
+ },
+ {
   "id": "stream-timberlake",
   "rubrik": "stream",
   "titel": "TIMBERLAKE",
@@ -2378,88 +2442,24 @@
   "thema": "Apple TV"
  },
  {
-  "id": "stream-die-re-morde-staffel-2",
-  "rubrik": "stream",
-  "titel": "Die Åre-Morde, Staffel 2",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zweite Staffel des schwedischen Krimi-Thrillers aus dem Skiort Åre.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "teltarif Streaming-Neuheiten Dezember 2026",
-  "url": "https://www.netflix.com/de/",
-  "stand": "2026-12-12",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-im-rausch-stell-dich-deiner-sucht",
-  "rubrik": "stream",
-  "titel": "Im Rausch – Stell dich deiner Sucht!",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Doku-Serie über Menschen, die sich ihrer Sucht stellen, seit 8. Dezember. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Doku"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
-  "url": "https://www.ardmediathek.de/",
-  "stand": "2026-12-12",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-die-chefin",
-  "rubrik": "stream",
-  "titel": "Die Chefin",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Neue Folgen der Krimiserie um die Münchner Kommissarin Vera Lanz, seit 4. Dezember. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi"
-  ],
-  "quelle": "zdfheute Streaming-Tipps Dezember 2026",
-  "url": "https://www.zdf.de/filme",
-  "stand": "2026-12-12",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "tv-6262259f5b",
+  "id": "tv-1675d024fe",
   "rubrik": "tv",
-  "titel": "Lotto am Samstag",
-  "ort": "Das Erste",
+  "titel": "Ein Herz für Kinder",
+  "ort": "ZDF",
   "adresse": "",
   "datum": "2026-12-12",
   "datum_bis": "",
-  "zeit": "19:57",
+  "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Auslosung der Lottozahlen am Samstagabend. Programm kann sich ändern.",
+  "kurz": "Spendengala zugunsten von Kindern mit einer Laufzeit von drei Stunden. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
+  "url": "https://www.zdf.de/",
   "stand": "2026-12-12",
-  "thema": "Das Erste"
+  "thema": "ZDF"
  },
  {
   "id": "tv-fb39e448fb",
@@ -2475,6 +2475,26 @@
   "kurz": "Thriller-Spielfilm mit einer Sendedauer von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
   "tags": [
    "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-12",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-6262259f5b",
+  "rubrik": "tv",
+  "titel": "Lotto am Samstag",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "19:57",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Auslosung der Lottozahlen am Samstagabend. Programm kann sich ändern.",
+  "tags": [
+   "Show"
   ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
@@ -2520,25 +2540,5 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-12",
   "thema": "NDR"
- },
- {
-  "id": "tv-1675d024fe",
-  "rubrik": "tv",
-  "titel": "Ein Herz für Kinder",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Spendengala zugunsten von Kindern mit einer Laufzeit von drei Stunden. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-12",
-  "thema": "ZDF"
  }
 ]
