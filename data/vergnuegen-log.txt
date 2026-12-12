@@ -1,10 +1,16 @@
 FEHLER buehne-staatsoper HTTP Error 403: Forbidden
-ok musik-zenith 10 Tipps
-ok musik-alte-utting 4 Tipps
-gemini-3.8-flash: HTTP 503
+ok buehne-kammerspiele 10 Tipps
+gemini-3.8-flash: HTTP 429
+gemini-flash-latest: HTTP 429
+FEHLER buehne-volkstheater gemini-flash-latest: HTTP 429
 ok muenchen-de-wochenende 10 Tipps
+gemini-3.8-flash: HTTP 429
 ok muenchen-travel-kalender 0 Tipps
-ok eintrittfrei 3 Tipps
-ok mitvergnuegen-wochenende 0 Tipps
-ok buehne-residenztheater 10 Tipps
-Fertig: 7 Quellen ok, 1 Fehler, 31 neue Tipps, 108 gesamt
+ok eintrittfrei 4 Tipps
+gemini-3.8-flash: HTTP 429
+gemini-flash-latest: HTTP 429
+FEHLER geheimtipp-events gemini-flash-latest: HTTP 429
+gemini-3.8-flash: HTTP 429
+gemini-flash-latest: HTTP 429
+FEHLER mitvergnuegen-wochenende gemini-flash-latest: HTTP 429
+Fertig: 4 Quellen ok, 4 Fehler, 24 neue Tipps, 117 gesamt
