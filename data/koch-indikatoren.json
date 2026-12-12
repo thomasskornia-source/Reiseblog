@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-11",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 37,
+   "tage_anzahl": 38,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorrotation in Value- und Standardwerte",
     "Tech- und KI-Sektor"
    ],
-   "rolle": "Die anhaltende Schwäche der Banken gilt für ihn als verlässlicher Frühindikator für konjunkturelle Probleme.",
+   "rolle": "Die fehlende Fluchtmöglichkeit und ein hohes Abwärtsvolumen von 86 % belegen, dass der Ausverkauf die gesamte Marktbreite erfasst hat.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -287,15 +287,22 @@
       "Bankensektor"
      ],
      "rolle": "Die anhaltende Schwäche der Banken gilt für ihn als verlässlicher Frühindikator für konjunkturelle Probleme."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Marktbreite (S&P 500 vs. Equal Weight)"
+     ],
+     "rolle": "Die fehlende Fluchtmöglichkeit und ein hohes Abwärtsvolumen von 86 % belegen, dass der Ausverkauf die gesamte Marktbreite erfasst hat."
     }
    }
   },
   {
    "kategorie": "Öl & Rohstoffe",
    "status": "bestaetigt",
-   "tage_anzahl": 34,
+   "tage_anzahl": 35,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-04",
+   "zuletzt": "2026-12-11",
    "name": "Öl- und Dieselpreise",
    "namen": [
     "Öl- und Dieselpreise",
@@ -304,7 +311,7 @@
     "Kupferpreise",
     "Rohstoff- und Kupferpreise"
    ],
-   "rolle": "Die breite Schwäche bei Industriemetallen und Energie bestätigt für ihn die zunehmende Sorge vor einer konjunkturellen Delle.",
+   "rolle": "Der Preisverfall bei Rohöl wird als Symptom einer globalen Nachfragedestruktion und abkühlenden Konjunktur gewertet.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -544,20 +551,27 @@
       "Öl- und Rohstoffpreise"
      ],
      "rolle": "Die breite Schwäche bei Industriemetallen und Energie bestätigt für ihn die zunehmende Sorge vor einer konjunkturellen Delle."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Öl- und Dieselpreise"
+     ],
+     "rolle": "Der Preisverfall bei Rohöl wird als Symptom einer globalen Nachfragedestruktion und abkühlenden Konjunktur gewertet."
     }
    }
   },
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 32,
+   "tage_anzahl": 33,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Wachsende Risikoprämien und Ausfallversicherungen deuten auf beginnenden Stress im Kreditsystem hin.",
+   "rolle": "Trotz sinkender Staatsanleiherenditen sorgt der zunehmende Stress an den privaten Kreditmärkten für ernste Warnsignale.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -782,15 +796,22 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Wachsende Risikoprämien und Ausfallversicherungen deuten auf beginnenden Stress im Kreditsystem hin."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Trotz sinkender Staatsanleiherenditen sorgt der zunehmende Stress an den privaten Kreditmärkten für ernste Warnsignale."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 32,
+   "tage_anzahl": 33,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -800,7 +821,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern.",
+   "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -1038,15 +1059,22 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben."
     }
    }
   },
   {
    "kategorie": "Sonstiges",
    "status": "bestaetigt",
-   "tage_anzahl": 28,
+   "tage_anzahl": 29,
    "erstmals": "2026-10-08",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "name": "Tech-Investitionszyklus (CapEx)",
    "namen": [
     "Tech-Investitionszyklus (CapEx)",
@@ -1054,7 +1082,7 @@
     "Aktienrückkäufe",
     "US-Infrastrukturausfälle (IT Outages)"
    ],
-   "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer.",
+   "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate.",
    "tage": {
     "2026-10-08": {
      "p": 1,
@@ -1253,6 +1281,13 @@
       "Tech-Investitionszyklus (CapEx)"
      ],
      "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate."
     }
    }
   },
@@ -1854,14 +1889,14 @@
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-11",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen"
    ],
-   "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt.",
+   "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -2030,6 +2065,13 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
     }
    }
   },

@@ -1,6 +1,69 @@
 {
  "beitraege": [
   {
+   "id": "SvbCVO6rNds",
+   "titel": "Cybersicherheit rückt zunehmend in den Fokus",
+   "datum": "2026-12-11",
+   "zeit": "2026-12-11T14:33:08+00:00",
+   "art": "opening",
+   "score": -65,
+   "pfeil": "runter",
+   "thema": "Ein breiter Ausverkauf an der Wall Street, wachsende Zweifel am KI-Investitionszyklus und zunehmender Stress an den Kreditmärkten nähren Sorgen vor einem Bärenmarkt.",
+   "gesamtstimmung": "Markus Koch beschreibt die Marktverfassung als extrem angeschlagen und sieht klare Anzeichen für einen beginnenden Bärenmarkt mit anhaltendem Käuferstreik. Die Kombination aus breiten Kursverlusten, fallender Ölnachfrage als Konjunkturwarnsignal und Rissen bei Tech-Finanzierungen belastet die Stimmung spürbar.",
+   "begruendung": "Der breite Abverkauf erfasste nahezu alle Sektoren bei hohem Abwärtsvolumen, während die 'Buy-the-Dip'-Mentalität vollständig verschwunden ist. Zusätzliche Verunsicherung stiften aufreißende Kredit-Spreads, Finanzierungsprobleme bei KI-Infrastrukturprojekten und Anzeichen einer globalen Nachfrageschwäche bei Öl.",
+   "indikatoren": [
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "Breiter Abverkauf über alle Sektoren, Equal-Weight verliert im Gleichschritt",
+     "pfeil": "runter",
+     "rolle": "Die fehlende Fluchtmöglichkeit und ein hohes Abwärtsvolumen von 86 % belegen, dass der Ausverkauf die gesamte Marktbreite erfasst hat."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Deutlicher Käuferstreik, 'Buy the Dip' bleibt aus",
+     "pfeil": "runter",
+     "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Finanzierungsengpässe bei Rechenzentren und Warnlampen im KI-Sektor",
+     "pfeil": "runter",
+     "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Renditen laufen zurück, aber Kredit-Spreads und Kreditausfallversicherungen stei",
+     "pfeil": "runter",
+     "rolle": "Trotz sinkender Staatsanleiherenditen sorgt der zunehmende Stress an den privaten Kreditmärkten für ernste Warnsignale."
+    },
+    {
+     "kategorie": "Öl & Rohstoffe",
+     "name": "Öl- und Dieselpreise",
+     "lage": "Preise brechen ein, IEA meldet deutliche Nachfrageschwäche",
+     "pfeil": "runter",
+     "rolle": "Der Preisverfall bei Rohöl wird als Symptom einer globalen Nachfragedestruktion und abkühlenden Konjunktur gewertet."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Unsicherheit über weitere Zinsschritte bei abkühlendem Wachstum",
+     "pfeil": "runter",
+     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
+    }
+   ],
+   "zitate": [
+    "fühlt sich das ... zunehmend nach dem Beginn eines Bärenmarktes an",
+    "Buy the dip, das ist durch"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 157597
+  },
+  {
    "id": "Sl8SF6D6Su4",
    "titel": "Das Jahr 2026 ist abgeschrieben | Hoffnungslosigkeit | Alles stand zum Verkauf.",
    "datum": "2026-12-10",
@@ -5214,9 +5277,10 @@
   "SsNM0PuK12s",
   "XdEmUdMS33I",
   "Sl8SF6D6Su4",
-  "HVFuEiJ7zus"
+  "HVFuEiJ7zus",
+  "SvbCVO6rNds"
  ],
- "stand": "2026-12-11T12:00Z",
+ "stand": "2026-12-12T10:45Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

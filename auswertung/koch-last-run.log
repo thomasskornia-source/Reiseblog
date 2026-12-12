@@ -1,2 +1,44 @@
-Feed nicht lesbar: HTTP Error 503: Service Unavailable
-Nichts Neues.
+Feed: 15 Videos
+   mCQUn2QHoKA 2026-12-11 Cybersicherheit rückt zunehmend in den Fokus
+   SvbCVO6rNds 2026-12-11 Cybersicherheit rückt zunehmend in den Fokus
+   Sl8SF6D6Su4 2026-12-10 Das Jahr 2026 ist abgeschrieben | Hoffnungslosigkeit | Alles stand zum
+   HVFuEiJ7zus 2026-12-10 Erneute Verkaufswelle | Nscale hat Finanzierungsprobleme.
+   c3SJSgkuD_s 2026-12-09 Bounce vom FED-Tief |  Broadcom fest nach Zahlen. Adobe mit flauen Aus
+   SsNM0PuK12s 2026-12-09 Bounce vom Tagestief | Broadcom fest nach Zahlen. Adobe unter Druck.
+   XdEmUdMS33I 2026-12-09 TEIL 2   FED-Pressekonferenz| LIVE mit Clemens Finck.
+   MkRpQu4FJH0 2026-12-09 TEIL 1   FED-ENTSCHEIDUNG | LIVE mit Clemens Finck.
+Werte aus: mCQUn2QHoKA Cybersicherheit rückt zunehmend in den Fokus 2026-12-11 opening
+gemini-3.8-flash: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+gemini-3.7-flash: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+gemini-flash-latest: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+Werte aus: SvbCVO6rNds Cybersicherheit rückt zunehmend in den Fokus 2026-12-11 opening
+  Score -65 Pfeil runter (157597 Tokens)
