@@ -1,19 +1,19 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-12",
  "gesamt": {
-  "score": -50,
-  "pfeil": "runter",
+  "score": 0,
+  "pfeil": "seitwaerts",
   "anzahl": 4,
-  "text": "Die Stimmungsdaten belasten die Börse."
+  "text": "Die Stimmungsdaten sind gemischt."
  },
  "indikatoren": [
   {
    "id": "vix",
    "name": "VIX (Angstbarometer)",
-   "wert": 25.57,
+   "wert": 23.25,
    "einheit": "",
-   "pfeil": "runter",
-   "text": "Angst",
+   "pfeil": "seitwaerts",
+   "text": "normal bis nervös",
    "erklaerung": "Erwartete Schwankung des S&P 500 über 30 Tage aus Optionspreisen. Unter 17 ruhig, über 25 Angst. Sehr niedrige Werte bedeuten oft Sorglosigkeit.",
    "quelle": "Cboe über Yahoo (^VIX)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
@@ -77,23 +77,22 @@
     21.83,
     20.73,
     26.23,
-    25.57
+    23.25
    ],
    "datum": "2026-12-11",
-   "alter_tage": 0
+   "alter_tage": 1
   },
   {
    "id": "kurve",
    "name": "VIX-Kurve (VIX / VIX3M)",
-   "wert": 1.015,
+   "wert": 0.96,
    "einheit": "",
-   "pfeil": "runter",
-   "text": "Stress (Kurve umgekehrt)",
+   "pfeil": "seitwaerts",
+   "text": "neutral",
    "erklaerung": "Verhältnis der Angst von heute zur Angst der nächsten drei Monate. Über 1,0 rechnen Anleger kurzfristig mit mehr Ausschlägen als später: ein Stresszeichen.",
    "quelle": "Cboe über Yahoo (^VIX, ^VIX3M)",
    "url": "https://finance.yahoo.com/quote/%5EVIX3M",
    "reihe": [
-    0.832,
     0.812,
     0.822,
     0.807,
@@ -152,15 +151,16 @@
     0.977,
     0.957,
     0.939,
-    1.015
+    1.015,
+    0.96
    ],
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "alter_tage": 1
   },
   {
    "id": "breite",
    "name": "Marktbreite (RSP gegen SPY)",
-   "wert": 4.58,
+   "wert": 3.95,
    "einheit": " %",
    "pfeil": "hoch",
    "text": "breit getragen",
@@ -168,7 +168,6 @@
    "quelle": "Yahoo (RSP, SPY)",
    "url": "https://finance.yahoo.com/quote/RSP",
    "reihe": [
-    0.28,
     0.279,
     0.275,
     0.275,
@@ -227,9 +226,10 @@
     0.302,
     0.301,
     0.301,
-    0.302
+    0.302,
+    0.3
    ],
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "alter_tage": 1
   },
   {
@@ -305,7 +305,7 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2625,
+   "alter_tage": 2626,
    "veraltet": true
   },
   {
@@ -376,22 +376,22 @@
     31.286,
     29.286,
     27.914,
-    24.086,
-    24.086,
-    24.086
+    24.486,
+    24.457,
+    24.457
    ],
    "datum": "2026-12-11",
-   "alter_tage": 0
+   "alter_tage": 1
   }
  ],
  "makro": [
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 77.12,
+   "wert": 77.2,
    "einheit": " $",
    "pfeil": "hoch",
-   "text": "20 Tage: -13,1 %",
+   "text": "20 Tage: -13,0 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
@@ -455,11 +455,11 @@
     82.29,
     82.01,
     81.91,
-    77.12
+    77.2
    ],
    "datum": "2026-12-11",
    "max_alter": 7,
-   "alter_tage": 0
+   "alter_tage": 1
   }
  ],
  "verlauf": [
@@ -622,6 +622,10 @@
   {
    "d": "2026-12-11",
    "score": -50
+  },
+  {
+   "d": "2026-12-12",
+   "score": 0
   }
  ],
  "schwellen": {
