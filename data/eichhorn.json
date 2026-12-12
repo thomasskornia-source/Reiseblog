@@ -1,6 +1,31 @@
 {
  "beitraege": [
   {
+   "id": "q7ecSNpQQXw",
+   "titel": "Insiderhandel so krass wie nie? Mein Eindruck von 2026",
+   "datum": "2026-12-12",
+   "zeit": "2026-12-12T14:00:29+00:00",
+   "thema": "Beobachtungen zu vermehrtem Insiderhandel und positiven Nachrichtenveröffentlichungen über das Wochenende bis Montagmorgen.",
+   "marktlage": "Nachrichten und Kursbewegungen zeigen auffällige Muster von Freitag bis Montagmorgen, bei denen positive Meldungen die Börse antreiben.",
+   "regeln": [
+    {
+     "bereich": "Sonstiges",
+     "regel": "Sich nicht über vermeintlichen Insiderhandel aufregen, sondern die Marktbewegungen pragmatisch mitnehmen",
+     "zahl": "",
+     "begruendung": "Rechtliche Konsequenzen sind ungewiss, weshalb es für Händler sinnvoller ist, sich an die Gegebenheiten anzupassen.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "Ich würde mich da gar nicht so aufregen, sondern einfach ein bisschen mitschwimmen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 4670
+  },
+  {
    "id": "MKgxQH9UYao",
    "titel": "ETF angedient? Dann gelten plötzlich andere Steuerregeln",
    "datum": "2026-12-11",
@@ -2024,7 +2049,8 @@
   "ADox8ZFto6U",
   "YbJpj5lVrT8",
   "PlNFonHpbWc",
-  "MKgxQH9UYao"
+  "MKgxQH9UYao",
+  "q7ecSNpQQXw"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2041,5 +2067,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-11T22:08Z"
+ "stand": "2026-12-12T20:53Z"
 }
