@@ -1,6 +1,76 @@
 {
  "beitraege": [
   {
+   "id": "lZo-XT3rynI",
+   "titel": "Optionen verkaufen einfach erklärt: Warum Stillhalter wie eine Versicherung verdienen",
+   "datum": "2026-12-13",
+   "zeit": "2026-12-13T11:00:31+00:00",
+   "thema": "Erklärung des statistischen Vorteils beim Optionsverkauf über den Versicherungsvergleich und die historische Übertreibung der impliziten Volatilität.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Feste Exit-Regeln definieren und das Risiko systematisch kontrollieren, statt nur nach hohen Prämien zu suchen.",
+     "zahl": "",
+     "begruendung": "Extrembewegungen und Marktcrashes führen bei unkontrollierten Risiken zu existenzbedrohenden Verlusten für Stillhalter.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Gegebenenfalls Katastrophen-Hedges im Portfolio vorhalten, um unvorhersehbare Crash-Bewegungen abzufedern.",
+     "zahl": "",
+     "begruendung": "Bei seltenen Extremereignissen übersteigt der tatsächliche Schaden die eingenommene Optionsprämie um ein Vielfaches.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Marktphasen mit unterbewerteter Volatilität oder ungünstigem Umfeld meiden und gegebenenfalls an der Seitenlinie abwarten.",
+     "zahl": "",
+     "begruendung": "Das statistische Edge existiert primär dann, wenn die implizite Volatilität und die Optionsprämien überteuert eingepreist sind.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Implizite Volatilität",
+     "art": "Kennzahl",
+     "wozu": "Misst die vom Markt eingepreiste erwartete Schwankungsbreite, die in 81 % der Zeit über der tatsächlichen Marktbewegung liegt.",
+     "lage": ""
+    },
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Dient als Basiswert zur Demonstration der Standardabweichung und der Optionsbepreisung bei SPY-Puts.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "OptionStrat",
+     "wozu": "Visualisierung und Analyse von Gewinn- und Verlustprofilen bei Long- und Short-Optionen."
+    },
+    {
+     "name": "Tastytrade",
+     "wozu": "Historische Grafik zum Vergleich von erwarteter Schwankung (IV) und tatsächlicher Kursbewegung im SPY."
+    },
+    {
+     "name": "Trader Workstation",
+     "wozu": "Broker-Handelsplattform für praktische Tipps und Ausführung von Optionsstrategien."
+    },
+    {
+     "name": "Eichhorn Coaching Optionsbrief",
+     "wozu": "Begleitender Newsletter mit Marktchancen, Volatilitätsumfeld und konkreten Handelsideen."
+    }
+   ],
+   "zitate": [
+    "Das Drama ist stärker eingepreist, als es dann tatsächlich passiert.",
+    "Das Wichtigste ist, dass wir unser Kapital und unser Risiko schützen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 82084
+  },
+  {
    "id": "q7ecSNpQQXw",
    "titel": "Insiderhandel so krass wie nie? Mein Eindruck von 2026",
    "datum": "2026-12-12",
@@ -2050,7 +2120,8 @@
   "YbJpj5lVrT8",
   "PlNFonHpbWc",
   "MKgxQH9UYao",
-  "q7ecSNpQQXw"
+  "q7ecSNpQQXw",
+  "lZo-XT3rynI"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2067,5 +2138,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-12T20:53Z"
+ "stand": "2026-12-13T20:04Z"
 }
