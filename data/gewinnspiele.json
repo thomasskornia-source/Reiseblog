@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-12",
+  "stand": "2026-12-13",
   "eintraege": [
     {
       "id": "lidl-bmw-x3",
@@ -384,6 +384,17 @@
       "url": "https://de.eoft.eu/en/wikinger",
       "hinweis": "Bewerbung mit Jury, 5 Plätze; Kandidaten der Vorauswahl schicken Video/Fotos. Flüge, Transfers, Unterkunft, Verpflegung inklusive. Wert nicht angegeben (geschätzt). Kein Kauf nötig, Wanderkondition Stufe 2–3.",
       "neu": "2026-12-12"
+    },
+    {
+      "id": "ferrero-rewe-troc",
+      "art": "auto",
+      "titel": "VW T-Roc R-Line 1.5 + 6.500 Schokopakete",
+      "veranstalter": "Ferrero und REWE",
+      "wert": 35000,
+      "bis": "2026-12-27",
+      "url": "https://www.doppelte-freude-rewe.de/",
+      "hinweis": "Nur E-Mail-Adresse (bestätigen), dann tägliches Klickspiel; einmal pro Tag, ab 18, Wohnsitz Deutschland. Kein Kauf nötig. Wert geschätzt.",
+      "neu": "2026-12-13"
     }
   ]
 }
