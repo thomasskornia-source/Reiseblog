@@ -844,49 +844,6 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-17f59a1b8f",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Die Räuber – Erstes internationales Schlachthoftheater",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Öffentliche Probe der Schiller-Adaption von Sofie Boiten und Lorenz Nolting auf Bühne 2 mit Fotoaufnahmen.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-8e9d80f15b",
-  "rubrik": "events",
-  "titel": "Die Suche nach dem Schneeleoparden",
-  "ort": "",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "Spendenbasis",
-  "dauer": "",
-  "kurz": "Ein Naturfotograf und ein Schriftsteller begeben sich auf die Spuren des scheuen und bedrohten Schneeleoparden in freier Wildbahn.",
-  "tags": [
-   "Kultur"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-10"
- },
- {
   "id": "events-0bc6a9c4c3",
   "lat": 48.1369,
   "lon": 11.56204,
@@ -908,147 +865,6 @@
   "thema": "Kabarett & Theater",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-b119fde2c7",
-  "lat": 48.11357,
-  "lon": 11.60301,
-  "rubrik": "events",
-  "titel": "Gemeinsames Adventsliedersingen",
-  "ort": "BildungsLokal",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Alpenländisches Adventsliedersingen unter freiem Himmel mit der Würmtaler Blaskapelle, gefolgt von warmem Punsch und Plätzchen.",
-  "tags": [
-   "Musik",
-   "Draußen",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-65fdcc0190",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Gschichtn vom Brandner Kaspar",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "25 bis 69 €",
-  "dauer": "1 Std. 45 Min.",
-  "kurz": "Philipp Stölzl inszeniert Franz Xaver Kroetz' Neufassung der bayerischen Volkserzählung um den Brandner Kaspar und den Tod als bildgewaltiges Märchen.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-f621a31e7c",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "Jane Monheit",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Die US-Sängerin Jane Monheit interpretiert mit zeitloser Eleganz und Charme große Klassiker des amerikanischen Komponisten Cole Porter.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-08"
- },
- {
-  "id": "events-39ddb7497b",
-  "lat": 48.13819,
-  "lon": 11.5824,
-  "rubrik": "events",
-  "titel": "Manuel Rubey und Simon Schwarz – Das Restaurant",
-  "ort": "Münchner Kammerspiele – Schauspielhaus",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "2 Std.",
-  "kurz": "Manuel Rubey und Simon Schwarz gastieren mit ihrem gemeinsamen Programm im Schauspielhaus.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-f00b767c8d",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Mareike Fallwickl Lesung",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Autorin Mareike Fallwickl liest auf Bühne 1 aus ihrem Werk „Haltet euch fest“.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-139eeff744",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Mareike Fallwickl: Haltet euch fest",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Autorin Mareike Fallwickl liest aus ihrem Werk auf Bühne 1. Eventuell sind noch Restkarten an der Abendkasse verfügbar.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
   "stand": "2026-12-10"
  },
  {
@@ -1122,29 +938,6 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-39517f72cb",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "SWISS & DIE ANDERN",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-10",
-  "datum_bis": "2026-12-10",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "3,5 Std.",
-  "kurz": "Live-Auftritt der Band Swiss & Die Andern im Backstage Kulturzentrum.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-08"
- },
- {
   "id": "events-d5023940a1",
   "lat": 48.13567,
   "lon": 11.55223,
@@ -1167,95 +960,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-10"
- },
- {
-  "id": "events-6af1d58a76",
-  "rubrik": "events",
-  "titel": "Toxic (Techno)cultures",
-  "ort": "Habibi Kiosk (Münchner Kammerspiele)",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "19:00",
-  "preis": "kostenfrei",
-  "dauer": "",
-  "kurz": "Ausstellung über digitale Machtstrukturen und Körperpolitik im Rahmen der Reihe zum Thema Patriarchat verlernen.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Ausstellung & Museum",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-3427a1ad33",
-  "rubrik": "events",
-  "titel": "Trump-Cartoons",
-  "ort": "",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Ein Münchner Maler und Cartoonist präsentiert seine gesammelten humoristischen Werke zum Thema Donald Trump.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Ausstellung & Museum",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-1bd683cf0b",
-  "lat": 48.15562,
-  "lon": 11.60908,
-  "rubrik": "events",
-  "titel": "Vorweihnachtlicher Nachmittag",
-  "ort": "Wastl Fanderl Schule",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Gemütliches Beisammensein bei Kaffee, Kuchen und Punsch mit musikalischen und literarischen Darbietungen von Moritz Demer und Musikschülern.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-50913053d4",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "wylhem",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-10",
-  "datum_bis": "2026-12-10",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "3 Std.",
-  "kurz": "Künstler wylhem steht für ein Abendkonzert im Münchner Backstage auf der Bühne.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-08"
  },
  {
   "id": "events-9f7a7c8f62",
@@ -1831,6 +1535,301 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-12"
+ },
+ {
+  "id": "events-6375aabe52",
+  "rubrik": "events",
+  "titel": "Biedermann und die Brandstifter",
+  "ort": "Cuvilliéstheater",
+  "adresse": "",
+  "datum": "2026-12-13",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "21 bis 64 €",
+  "dauer": "90 Min.",
+  "kurz": "Max Frischs bitterböse Parabel über Verdrängung und Opportunismus: Ein Unternehmer beherbergt Brandstifter und liefert ihnen selbst Streichhölzer aus.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-f3ba91f3db",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "Self Deception & Ankor",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-13",
+  "datum_bis": "2026-12-13",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "4 Std.",
+  "kurz": "Die beiden Rock- und Metal-Bands Self Deception und Ankor treten live im Backstage auf.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-522fa3bc74",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Sternenflotte",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-13",
+  "datum_bis": "2026-12-23",
+  "zeit": "",
+  "preis": "kostenlos",
+  "dauer": "",
+  "kurz": "Stimmungsvoller Weihnachtsmarkt auf dem Schiff mit Kunsthandwerk, Streetfood, Musik und Heißgetränken.",
+  "tags": [
+   "Märkte",
+   "Kultur",
+   "Kostenlos",
+   "Draußen",
+   "Musik"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-b7f8448462",
+  "lat": 48.14011,
+  "lon": 11.57943,
+  "rubrik": "events",
+  "titel": "Abschied",
+  "ort": "Residenztheater",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "13 bis 48 €",
+  "dauer": "90 Min.",
+  "kurz": "Matthias Rippert bringt Sebastian Haffners Roman über die letzten Stunden eines Paares im Paris der frühen 1930er-Jahre auf die Bühne.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-f309d89d2a",
+  "rubrik": "events",
+  "titel": "Der Untertan",
+  "ort": "Cuvilliéstheater",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "18/12€",
+  "dauer": "120 Min.",
+  "kurz": "Heinrich Manns scharfe Satire auf das Wilhelminische Kaiserreich und den opportunistischen Untertanengeist in einer Bühnenfassung von Alexander Eisenach.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-346a0bd8d2",
+  "lat": 48.14007,
+  "lon": 11.58154,
+  "rubrik": "events",
+  "titel": "Meine Königin",
+  "ort": "Marstall",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "33 €",
+  "dauer": "110 Min.",
+  "kurz": "Uraufführung von Caren Jeß über familiäres Erbe, Empathie und die erfindungsreichen Geschichten, die Menschen übereinander konstruieren.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-5d34dd30ce",
+  "lat": 48.14007,
+  "lon": 11.58154,
+  "rubrik": "events",
+  "titel": "Nach Mitternacht",
+  "ort": "Marstall",
+  "adresse": "",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "33 €",
+  "dauer": "105 Min.",
+  "kurz": "Irmgard Keuns Exilroman über die neunzehnjährige Sanna, die 1936 die schleichende faschistische Durchdringung ihres Alltags miterlebt.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-de0e9804ec",
+  "lat": 48.14011,
+  "lon": 11.57943,
+  "rubrik": "events",
+  "titel": "Prima Facie",
+  "ort": "Residenztheater",
+  "adresse": "",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "13 bis 48 €",
+  "dauer": "90 Min.",
+  "kurz": "Suzie Millers eindringliches Justizdrama über eine erfolgreiche Strafverteidigerin, die nach einem sexuellen Übergriff plötzlich selbst als Opfer aussagen muss.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-2b824ea73d",
+  "lat": 48.14011,
+  "lon": 11.57943,
+  "rubrik": "events",
+  "titel": "Cabaret",
+  "ort": "Residenztheater",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "29 bis 74 €",
+  "dauer": "180 Min.",
+  "kurz": "Das legendäre Musical entführt in die Welt des Berliner Kit-Kat-Clubs der 1930er-Jahre im Angesicht des drohenden politischen Umbruchs.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-440c23bafb",
+  "rubrik": "events",
+  "titel": "Heartship",
+  "ort": "Marstall Salon",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "20/10 €",
+  "dauer": "70 Min.",
+  "kurz": "Die deutsche Erstaufführung von Caren Jeß thematisiert eine besondere Verbindung zwischen einer rationalen Augenärztin und einer Stand-up-Künstlerin.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-a2abc1efa2",
+  "lat": 48.14011,
+  "lon": 11.57943,
+  "rubrik": "events",
+  "titel": "Die Präsidentinnen",
+  "ort": "Residenztheater",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "17 bis 57 €",
+  "dauer": "105 Min.",
+  "kurz": "Werner Schwabs sprachakrobatische Komödie begleitet drei eigenwillige Frauenfiguren, die zwischen Lebenskampf und Größenwahn lavieren.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-07c17c2e73",
+  "rubrik": "events",
+  "titel": "Die Wildente",
+  "ort": "Cuvilliéstheater",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "17 bis 57 €",
+  "dauer": "120 Min.",
+  "kurz": "Henrik Ibsens Familiendrama über Lebenslügen, verdeckte Abhängigkeiten und die Zerstörung zwischenmenschlicher Bindungen durch kapitalistische Zwänge.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Residenztheater (Spielplan)",
+  "url": "https://www.residenztheater.de/spielplan",
+  "stand": "2026-12-13"
+ },
+ {
+  "id": "events-d7b46a7d7f",
+  "lat": 48.14498,
+  "lon": 11.52197,
+  "rubrik": "events",
+  "titel": "Mental Cruelty",
+  "ort": "Backstage",
+  "adresse": "Reitknechtstr. 6, 80639 München",
+  "datum": "2026-12-17",
+  "datum_bis": "2026-12-17",
+  "zeit": "19:00",
+  "preis": "",
+  "dauer": "4 Std.",
+  "kurz": "Mental Cruelty bringen harten Deathcore und Metal auf die Bühne des Kulturzentrums.",
+  "tags": [
+   "Musik",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Backstage München (Konzerte)",
+  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
+  "stand": "2026-12-13"
  },
  {
   "id": "food-bdfa06e2a6",
@@ -2442,6 +2441,126 @@
   "thema": "Apple TV"
  },
  {
+  "id": "tv-57a788cf5b",
+  "rubrik": "tv",
+  "titel": "Charleys Tante",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Österreichische Verwechslungskomödie aus dem Jahr 1963. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-12",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-1c80ef518e",
+  "rubrik": "tv",
+  "titel": "Das Adventsfest der 100.000 Lichter",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große vorweihnachtliche Musikshow zur Einstimmung auf das Fest. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-12",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-c92ebcca8d",
+  "rubrik": "tv",
+  "titel": "Das Geheimnis der Jaguarmenschen",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über das Geheimnis und den Mythos der Jaguarmenschen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-12",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-1675d024fe",
+  "rubrik": "tv",
+  "titel": "Ein Herz für Kinder",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Johannes B. Kerner moderiert die Spendengala, bei der Prominente Hilfsprojekte vorstellen und Spenden sammeln. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-12",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-fb39e448fb",
+  "rubrik": "tv",
+  "titel": "Eisgrab - Das Haus am Gletscher",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Rebecca und Carl wohnen an einem Dolomitengletscher. Als er heimlich verkaufen will, drohen schwere Konflikte im Dorf. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-12",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-dd30948c7c",
+  "rubrik": "tv",
+  "titel": "Homo sapiens: Wie Geschichten uns prägen",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-12",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarfilm über die prägende Kraft von Geschichten in der Menschheitsgeschichte. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-12",
+  "thema": "ARTE"
+ },
+ {
   "id": "tv-b5d0f05715",
   "rubrik": "tv",
   "titel": "Kaminer Inside",
@@ -2502,86 +2621,6 @@
   "thema": "3sat"
  },
  {
-  "id": "tv-c92ebcca8d",
-  "rubrik": "tv",
-  "titel": "Das Geheimnis der Jaguarmenschen",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über das Geheimnis und den Mythos der Jaguarmenschen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-12",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-dd30948c7c",
-  "rubrik": "tv",
-  "titel": "Homo sapiens: Wie Geschichten uns prägen",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentarfilm über die prägende Kraft von Geschichten in der Menschheitsgeschichte. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-12",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-1c80ef518e",
-  "rubrik": "tv",
-  "titel": "Das Adventsfest der 100.000 Lichter",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Große vorweihnachtliche Musikshow zur Einstimmung auf das Fest. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-12",
-  "thema": "BR"
- },
- {
-  "id": "tv-fb39e448fb",
-  "rubrik": "tv",
-  "titel": "Eisgrab - Das Haus am Gletscher",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Rebecca und Carl wohnen an einem Dolomitengletscher. Als er heimlich verkaufen will, drohen schwere Konflikte im Dorf. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-12",
-  "thema": "Das Erste"
- },
- {
   "id": "tv-7bf09517c0",
   "rubrik": "tv",
   "titel": "Mike Krüger – Ein Porträt",
@@ -2622,46 +2661,6 @@
   "thema": "NDR"
  },
  {
-  "id": "tv-f6420ba971",
-  "rubrik": "tv",
-  "titel": "Wer zuletzt lacht, lacht am besten",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Musikkomödie aus dem Jahr 1971. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-12",
-  "thema": "SWR"
- },
- {
-  "id": "tv-57a788cf5b",
-  "rubrik": "tv",
-  "titel": "Charleys Tante",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Österreichische Verwechslungskomödie aus dem Jahr 1963. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-12",
-  "thema": "SWR"
- },
- {
   "id": "tv-f33f2a5b72",
   "rubrik": "tv",
   "titel": "WDR 2 Weihnachtswunder",
@@ -2682,23 +2681,23 @@
   "thema": "WDR"
  },
  {
-  "id": "tv-1675d024fe",
+  "id": "tv-f6420ba971",
   "rubrik": "tv",
-  "titel": "Ein Herz für Kinder",
-  "ort": "ZDF",
+  "titel": "Wer zuletzt lacht, lacht am besten",
+  "ort": "SWR",
   "adresse": "",
   "datum": "2026-12-12",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Johannes B. Kerner moderiert die Spendengala, bei der Prominente Hilfsprojekte vorstellen und Spenden sammeln. Programm kann sich ändern.",
+  "kurz": "Deutsche Musikkomödie aus dem Jahr 1971. Programm kann sich ändern.",
   "tags": [
-   "Show"
+   "Film"
   ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
   "stand": "2026-12-12",
-  "thema": "ZDF"
+  "thema": "SWR"
  }
 ]
