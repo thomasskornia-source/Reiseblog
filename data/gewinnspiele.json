@@ -395,6 +395,31 @@
       "url": "https://www.doppelte-freude-rewe.de/",
       "hinweis": "Nur E-Mail-Adresse (bestätigen), dann tägliches Klickspiel; einmal pro Tag, ab 18, Wohnsitz Deutschland. Kein Kauf nötig. Wert geschätzt.",
       "neu": "2026-12-13"
+    },
+    {
+      "id": "wicklein-nuernberg",
+      "art": "hotel",
+      "titel": "3× Übernachtung in Nürnberg für 2 mit Lebkuchen-Workshop",
+      "veranstalter": "Wicklein",
+      "wert": 3750,
+      "bis": "2026-12-31",
+      "url": "https://wicklein.de/highlights/gewinnspiel-zum-wicklein-lebkuchenstart",
+      "frage": "Wie zelebrierst du deinen ganz persönlichen Lebkuchenmoment?",
+      "hinweis": "Per E-Mail an gewinnspiel@wicklein.de, Betreff „Wicklein Gewinnspiel 2026“, eigene Antwort. Ab 18, Wohnsitz DE/AT. Kein Kauf, kein Newsletter. Wert inkl. 100 Lebkuchenboxen.",
+      "neu": "2026-12-13"
+    },
+    {
+      "id": "advent-hoernerdoerfer",
+      "art": "advent",
+      "preisart": "hotel",
+      "titel": "Hörnerdörfer-Adventskalender (Allgäu)",
+      "veranstalter": "Tourismus Hörnerdörfer",
+      "wert": 550,
+      "start": "2026-12-01",
+      "bis": "2026-12-24",
+      "url": "https://www.hoernerdoerfer.de/adventskalender",
+      "hinweis": "Täglich Türchen, Name und E-Mail. Ab 16, Wohnsitz DE. Hauptpreis Übernachtung Hotel die enzensberger (550 €), Gesamtwert ca. 4.300 €.",
+      "neu": "2026-12-13"
     }
   ]
 }
