@@ -420,6 +420,17 @@
       "url": "https://www.hoernerdoerfer.de/adventskalender",
       "hinweis": "Täglich Türchen, Name und E-Mail. Ab 16, Wohnsitz DE. Hauptpreis Übernachtung Hotel die enzensberger (550 €), Gesamtwert ca. 4.300 €.",
       "neu": "2026-12-13"
+    },
+    {
+      "id": "europapark-rulantica",
+      "art": "hotel",
+      "titel": "Übernachtung Hotel Krønasår für bis zu 4 + 4 Rulantica-Tickets",
+      "veranstalter": "Europa-Park",
+      "wert": 1500,
+      "bis": "2027-01-11",
+      "url": "https://www.europapark.de/de/rulantica/grosses-rulantica-gewinnspiel",
+      "hinweis": "Formular mit Name, E-Mail, Adresse; Frage zum neuen 4D-Film im Magic Cinema. Newsletter freiwillig, kein Kauf. Tickets gültig bis 31.12.2027.",
+      "neu": "2026-12-13"
     }
   ]
 }
