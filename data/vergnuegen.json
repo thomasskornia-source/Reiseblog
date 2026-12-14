@@ -962,30 +962,6 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-9f7a7c8f62",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "Carolina Serdeira Quartet",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Die brasilianische Sängerin Carolina Serdeira verbindet Samba-Rhythmen mit modernem Jazz und stellt ihr aktuelles Album vor.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-11"
- },
- {
   "id": "events-c6a6845de5",
   "lat": 48.13511,
   "lon": 11.58204,
@@ -1006,27 +982,6 @@
   "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-e077fcfa5f",
-  "rubrik": "events",
-  "titel": "Die Wildente",
-  "ort": "Cuvilliéstheater",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "17 bis 57 €",
-  "dauer": "120 Min.",
-  "kurz": "Henrik Ibsens Schauspiel über zerstörerische Lebenslügen, familiäre Abgründe und den Einfluss des Kapitals auf das Privatleben.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
   "stand": "2026-12-11"
  },
  {
@@ -1051,146 +1006,6 @@
   "thema": "Kabarett & Theater",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-1d8bc13a59",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Ein Volksfeind",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Henrik Ibsens gesellschaftskritisches Drama inszeniert von Sapir Heller auf Bühne 1 des Volkstheaters.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-6efa259cac",
-  "lat": 48.13711,
-  "lon": 11.57538,
-  "rubrik": "events",
-  "titel": "Gemütlicher Nachbarschafts-Wintergarten",
-  "ort": "Bavaria",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Gemütlicher Treffpunkt im Freien unter alten Kastanien abseits des Trubels mit optionalen Eisstockbahnen bei freiem Eintritt.",
-  "tags": [
-   "Draußen",
-   "Kostenlos"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-160e476d03",
-  "lat": 48.13897,
-  "lon": 11.60562,
-  "rubrik": "events",
-  "titel": "Georg Ringsgwandl",
-  "ort": "Prinzregententheater",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "2026-12-11",
-  "zeit": "20:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Konzertabend des bayerischen Liedermachers und Kabarettisten mit eigenwilligen Songs und scharfzüngigen Texten.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-4f87c25a75",
-  "rubrik": "events",
-  "titel": "In Defiance, We Listen Deeper",
-  "ort": "Habibi Kiosk (Münchner Kammerspiele)",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "kostenfrei",
-  "dauer": "",
-  "kurz": "Listening Session und Präsentation des neuen Buchs mit Luïza Luz im Habibi Kiosk.",
-  "tags": [
-   "Kultur",
-   "Musik",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-205905ee9e",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Kien",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "15 bis 52 €",
-  "dauer": "",
-  "kurz": "Uraufführung von Maxim Biller über ein brisantes Fernsehgespräch 1964 zwischen einem jüdischen Emigranten und einem Moderator mit NS-Vergangenheit.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-b4b6ef355c",
-  "lat": 48.13711,
-  "lon": 11.57538,
-  "rubrik": "events",
-  "titel": "Konzertabend: Transatlantischer Musikgeist",
-  "ort": "München",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Abwechslungsreicher Musikabend mit bekannten Künstlern und Nachwuchstalenten bei freiem Eintritt mit begrenzter Raumkapazität.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
   "stand": "2026-12-11"
  },
  {
@@ -1307,29 +1122,6 @@
   "stand": "2026-12-11"
  },
  {
-  "id": "events-680736e6e1",
-  "lat": 48.13819,
-  "lon": 11.5824,
-  "rubrik": "events",
-  "titel": "The Truest True Crime",
-  "ort": "Münchner Kammerspiele – Schauspielhaus",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Uraufführung des Theaterstücks von Anne Jelena Schulte über das Überleben und den Umgang mit Gewalt.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-10"
- },
- {
   "id": "events-ca9263eab0",
   "lat": 48.13567,
   "lon": 11.55223,
@@ -1351,27 +1143,6 @@
   "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-52bdb9a7fe",
-  "rubrik": "events",
-  "titel": "Weihnachtshaus im Perlacher Forst",
-  "ort": "Kitarino Kita Perlacher Forst",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "",
-  "zeit": "15:00",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Festlich erleuchtetes Weihnachtshaus für Familien mit Crêpes, Punsch und Glühwein in gemütlicher Adventsatmosphäre.",
-  "tags": [
-   "Familie",
-   "Kostenlos"
-  ],
-  "thema": "Familie & Kinder",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
   "stand": "2026-12-11"
  },
  {
@@ -1630,6 +1401,28 @@
   "stand": "2026-12-13"
  },
  {
+  "id": "events-ab2afcf70f",
+  "rubrik": "events",
+  "titel": "Clara Haberkamp",
+  "ort": "Halle 4 des Einstein",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "ab 15 €",
+  "dauer": "",
+  "kurz": "Pianistin und Sängerin Clara Haberkamp präsentiert nuancierten Jazz und feine Melodien in der Reihe Einsteins Piano.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "events-f309d89d2a",
   "rubrik": "events",
   "titel": "Der Untertan",
@@ -1649,6 +1442,53 @@
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
   "stand": "2026-12-13"
+ },
+ {
+  "id": "events-71efe9e3f2",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Die Räuber – Erstes internationales Schlachthoftheater",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Öffentliche Probe mit Filmaufnahmen zur Uraufführung frei nach Friedrich Schiller in der Regie von Lorenz Nolting.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-bb6327cbd9",
+  "lat": 48.13845,
+  "lon": 11.58272,
+  "rubrik": "events",
+  "titel": "Junge Nacht: The Truest True Crime",
+  "ort": "Münchner Kammerspiele (Habibi Kiosk)",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Gesprächsrunde und Artist-Talk mit Schauspielerinnen der Produktion und dem Publikum im Habibi Kiosk.",
+  "tags": [
+   "Kultur",
+   "Kostenlos",
+   "Abends"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-14"
  },
  {
   "id": "events-346a0bd8d2",
@@ -1672,6 +1512,165 @@
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
   "stand": "2026-12-13"
+ },
+ {
+  "id": "events-9b195b2709",
+  "rubrik": "events",
+  "titel": "Präsentation Grundlagen der Schauspielkunst",
+  "ort": "",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Laien präsentieren die im Schauspielkurs unter Spielleitung von Doro Engel erarbeiteten Rollen und Charaktere.",
+  "tags": [
+   "Kultur",
+   "Kostenlos",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-1c53dfb2aa",
+  "lat": 48.12305,
+  "lon": 11.55323,
+  "rubrik": "events",
+  "titel": "Strick-Cornern",
+  "ort": "Kulturzentrum LUISE",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Gemeinsames Stricken und kreativer Austausch bei Tee und Keksen mit Unterstützung von Profis im Kulturzentrum LUISE.",
+  "tags": [
+   "Kultur",
+   "Kostenlos"
+  ],
+  "thema": "Sonstiges",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-f4b1f801ba",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "The Munich Lab Band",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "ab 15 €",
+  "dauer": "",
+  "kurz": "Das Ensemble verbindet kraftvollen Bigband-Sound mit klassischer Musik und modernem Jazz voller musikalischer Freiheit.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-9a766971d0",
+  "lat": 48.13819,
+  "lon": 11.5824,
+  "rubrik": "events",
+  "titel": "The Truest True Crime",
+  "ort": "Münchner Kammerspiele (Schauspielhaus)",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Theaterstück von Anne Jelena Schulte über das Überleben, mit vorausgehender Werk-Einführung ab 19 Uhr.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-1b126e66a8",
+  "rubrik": "events",
+  "titel": "Verleihung des Thomas-Mann-Stipendiums",
+  "ort": "",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Verleihung des Stipendiums an die belarussische Autorin Volha Hapeyeva mit Ministeransprache und Live-Klaviermusik von Carlos Cipa.",
+  "tags": [
+   "Kultur",
+   "Musik",
+   "Kostenlos"
+  ],
+  "thema": "Sonstiges",
+  "quelle": "Eintritt frei München",
+  "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-bd9dc2632a",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Volkstour Führung",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "16:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein geführter Rundgang mit spannenden Einblicken hinter die Kulissen des Volkstheaters.",
+  "tags": [
+   "Kultur"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-e0ab258420",
+  "lat": 48.12366,
+  "lon": 11.5559,
+  "rubrik": "events",
+  "titel": "Der Brandner Kaspar und das ewig' Leben",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der bayerische Theaterklassiker über das Überlisten des Boandlkramers in der Regie von Christian Stückl.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-12-14"
  },
  {
   "id": "events-5d34dd30ce",
@@ -1720,6 +1719,77 @@
   "stand": "2026-12-13"
  },
  {
+  "id": "events-cc0e1039a9",
+  "lat": 48.1354,
+  "lon": 11.60088,
+  "rubrik": "events",
+  "titel": "Tineke Postma Group",
+  "ort": "Jazzclub Unterfahrt",
+  "adresse": "Einsteinstraße 42, 81675 München",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "20:30",
+  "preis": "ab 15 €",
+  "dauer": "",
+  "kurz": "Die niederländische Saxofonistin Tineke Postma tritt im Quintett gemeinsam mit dem Sänger Theo Bleckmann auf.",
+  "tags": [
+   "Musik",
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Konzert & Musik",
+  "quelle": "Jazzclub Unterfahrt",
+  "url": "https://www.unterfahrt.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-e2a6481272",
+  "lat": 48.13819,
+  "lon": 11.5824,
+  "rubrik": "events",
+  "titel": "„Justitias Töchter“ live",
+  "ort": "Münchner Kammerspiele (Schauspielhaus)",
+  "adresse": "",
+  "datum": "2026-12-15",
+  "datum_bis": "",
+  "zeit": "20:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Live-Ausgabe des Podcasts über feministische Rechtspolitik mit Gast Collien Monica Fernandes.",
+  "tags": [
+   "Kultur",
+   "Abends"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-362beb39d9",
+  "lat": 48.13845,
+  "lon": 11.58272,
+  "rubrik": "events",
+  "titel": "Bestandsaufnahme",
+  "ort": "Münchner Kammerspiele (Habibi Kiosk)",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Informative Runde über Beratungswege und Unterstützungsmöglichkeiten im offenen Rahmen des Habibi Kiosks.",
+  "tags": [
+   "Kultur",
+   "Kostenlos",
+   "Abends"
+  ],
+  "thema": "Führung & Vortrag",
+  "quelle": "Münchner Kammerspiele",
+  "url": "https://www.muenchner-kammerspiele.de/",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "events-2b824ea73d",
   "lat": 48.14011,
   "lon": 11.57943,
@@ -1744,92 +1814,27 @@
   "stand": "2026-12-13"
  },
  {
-  "id": "events-440c23bafb",
+  "id": "events-833312ac8f",
+  "lat": 48.12366,
+  "lon": 11.5559,
   "rubrik": "events",
-  "titel": "Heartship",
-  "ort": "Marstall Salon",
-  "adresse": "",
+  "titel": "Der blinde Passagier",
+  "ort": "Münchner Volkstheater",
+  "adresse": "Tumblingerstraße 29, 80337 München",
   "datum": "2026-12-16",
   "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "20/10 €",
-  "dauer": "70 Min.",
-  "kurz": "Die deutsche Erstaufführung von Caren Jeß thematisiert eine besondere Verbindung zwischen einer rationalen Augenärztin und einer Stand-up-Künstlerin.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-a2abc1efa2",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Die Präsidentinnen",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-17",
-  "datum_bis": "",
   "zeit": "19:30",
-  "preis": "17 bis 57 €",
-  "dauer": "105 Min.",
-  "kurz": "Werner Schwabs sprachakrobatische Komödie begleitet drei eigenwillige Frauenfiguren, die zwischen Lebenskampf und Größenwahn lavieren.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-07c17c2e73",
-  "rubrik": "events",
-  "titel": "Die Wildente",
-  "ort": "Cuvilliéstheater",
-  "adresse": "",
-  "datum": "2026-12-17",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "17 bis 57 €",
-  "dauer": "120 Min.",
-  "kurz": "Henrik Ibsens Familiendrama über Lebenslügen, verdeckte Abhängigkeiten und die Zerstörung zwischenmenschlicher Bindungen durch kapitalistische Zwänge.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-d7b46a7d7f",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "Mental Cruelty",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-17",
-  "datum_bis": "2026-12-17",
-  "zeit": "19:00",
   "preis": "",
-  "dauer": "4 Std.",
-  "kurz": "Mental Cruelty bringen harten Deathcore und Metal auf die Bühne des Kulturzentrums.",
+  "dauer": "",
+  "kurz": "Maria Lazars Schauspiel unter der Regie von Adrian Figueroa, mit einer vorherigen Werk-Einführung auf Bühne 3.",
   "tags": [
-   "Musik",
+   "Kultur",
    "Abends"
   ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-13"
+  "thema": "Kabarett & Theater",
+  "quelle": "Münchner Volkstheater (Spielplan)",
+  "url": "https://www.muenchner-volkstheater.de/spielplan",
+  "stand": "2026-12-14"
  },
  {
   "id": "food-bdfa06e2a6",
