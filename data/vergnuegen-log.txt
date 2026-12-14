@@ -1,9 +1,11 @@
 FEHLER buehne-staatsoper HTTP Error 403: Forbidden
-ok musik-unterfahrt 10 Tipps
-ok muenchen-de-wochenende 10 Tipps
-ok eintrittfrei 3 Tipps
-ok geheimtipp-events 0 Tipps
-ok mitvergnuegen-wochenende 0 Tipps
-ok buehne-kammerspiele 10 Tipps
-ok buehne-volkstheater 10 Tipps
-Fertig: 7 Quellen ok, 1 Fehler, 43 neue Tipps, 116 gesamt
+ok muenchen-travel-kalender 0 Tipps
+ok musik-zenith 10 Tipps
+gemini-3.8-flash: HTTP 429
+ok musik-backstage 10 Tipps
+gemini-3.8-flash: HTTP 429
+ok musik-alte-utting 4 Tipps
+ok buehne-residenztheater 10 Tipps
+ok mrmuenchen-neu 8 Tipps
+ok geheimtipp-food 10 Tipps
+Fertig: 7 Quellen ok, 1 Fehler, 46 neue Tipps, 134 gesamt

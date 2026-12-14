@@ -1389,8 +1389,8 @@
   "datum_bis": "",
   "zeit": "19:30",
   "preis": "13 bis 48 €",
-  "dauer": "90 Min.",
-  "kurz": "Matthias Rippert bringt Sebastian Haffners Roman über die letzten Stunden eines Paares im Paris der frühen 1930er-Jahre auf die Bühne.",
+  "dauer": "1 Std. 30 Min.",
+  "kurz": "Matthias Rippert bringt Sebastian Haffners autobiografischen Roman über den Abschied zweier Liebender im Paris der 1930er-Jahre als Uraufführung auf die Bühne.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1398,7 +1398,7 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  {
   "id": "events-ab2afcf70f",
@@ -1431,9 +1431,9 @@
   "datum": "2026-12-14",
   "datum_bis": "",
   "zeit": "19:30",
-  "preis": "18/12€",
-  "dauer": "120 Min.",
-  "kurz": "Heinrich Manns scharfe Satire auf das Wilhelminische Kaiserreich und den opportunistischen Untertanengeist in einer Bühnenfassung von Alexander Eisenach.",
+  "preis": "18/12 €",
+  "dauer": "2 Std.",
+  "kurz": "Heinrich Manns scharfe Satire über Untertanengeist und Nationalismus im Wilhelminischen Kaiserreich in einer Bühnenfassung von Alexander Eisenach.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1441,7 +1441,7 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  {
   "id": "events-71efe9e3f2",
@@ -1502,8 +1502,8 @@
   "datum_bis": "",
   "zeit": "20:00",
   "preis": "33 €",
-  "dauer": "110 Min.",
-  "kurz": "Uraufführung von Caren Jeß über familiäres Erbe, Empathie und die erfindungsreichen Geschichten, die Menschen übereinander konstruieren.",
+  "dauer": "1 Std. 50 Min.",
+  "kurz": "Caren Jeß verhandelt in ihrem neuen Stück das Ringen mit dem eigenen Erbe und die Macht erfundener Geschichten über Empathie und Entfremdung.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1511,7 +1511,7 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  {
   "id": "events-9b195b2709",
@@ -1533,6 +1533,30 @@
   "thema": "Kabarett & Theater",
   "quelle": "Eintritt frei München",
   "url": "https://www.eintrittfrei-muenchen.de/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "events-7013be1d41",
+  "lat": 48.11998,
+  "lon": 11.55626,
+  "rubrik": "events",
+  "titel": "Sternenflotte Weihnachtshafen",
+  "ort": "Alte Utting",
+  "adresse": "Lagerhausstraße 15, 81371 München",
+  "datum": "2026-12-14",
+  "datum_bis": "2026-12-23",
+  "zeit": "",
+  "preis": "frei",
+  "dauer": "",
+  "kurz": "Kunsthandwerk, Streetfood, Glühwein und winterliche Stimmung auf dem Ausflugsschiff auf der Brücke mit wöchentlich wechselnden Ausstellern.",
+  "tags": [
+   "Märkte",
+   "Kultur",
+   "Kostenlos"
+  ],
+  "thema": "Feste & Märkte",
+  "quelle": "Alte Utting (Musik und Kultur)",
+  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
   "stand": "2026-12-14"
  },
  {
@@ -1684,8 +1708,8 @@
   "datum_bis": "",
   "zeit": "20:00",
   "preis": "33 €",
-  "dauer": "105 Min.",
-  "kurz": "Irmgard Keuns Exilroman über die neunzehnjährige Sanna, die 1936 die schleichende faschistische Durchdringung ihres Alltags miterlebt.",
+  "dauer": "1 Std. 45 Min.",
+  "kurz": "Irmgard Keuns Roman schildert eindringlich das Erwachsenwerden und den zunehmend faschistischen Alltag im Deutschland des Jahres 1936.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1693,7 +1717,7 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  {
   "id": "events-de0e9804ec",
@@ -1707,8 +1731,8 @@
   "datum_bis": "",
   "zeit": "19:30",
   "preis": "13 bis 48 €",
-  "dauer": "90 Min.",
-  "kurz": "Suzie Millers eindringliches Justizdrama über eine erfolgreiche Strafverteidigerin, die nach einem sexuellen Übergriff plötzlich selbst als Opfer aussagen muss.",
+  "dauer": "1 Std. 30 Min.",
+  "kurz": "Eine erfolgreiche Strafverteidigerin wird nach einem Übergriff durch einen Kollegen selbst zur Zeugin und erlebt die Härten des Justizsystems.",
   "tags": [
    "Kultur",
    "Abends"
@@ -1716,7 +1740,7 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  {
   "id": "events-cc0e1039a9",
@@ -1801,8 +1825,8 @@
   "datum_bis": "",
   "zeit": "19:30",
   "preis": "29 bis 74 €",
-  "dauer": "180 Min.",
-  "kurz": "Das legendäre Musical entführt in die Welt des Berliner Kit-Kat-Clubs der 1930er-Jahre im Angesicht des drohenden politischen Umbruchs.",
+  "dauer": "3 Std.",
+  "kurz": "Das Musical entführt in das schillernde Berliner Nachtleben der 1930er-Jahre, während sich allmählich das Unheil des Nationalsozialismus ankündigt.",
   "tags": [
    "Musik",
    "Kultur",
@@ -1811,29 +1835,6 @@
   "thema": "Kabarett & Theater",
   "quelle": "Residenztheater (Spielplan)",
   "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-833312ac8f",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Der blinde Passagier",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Maria Lazars Schauspiel unter der Regie von Adrian Figueroa, mit einer vorherigen Werk-Einführung auf Bühne 3.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
   "stand": "2026-12-14"
  },
  {
@@ -1926,6 +1927,30 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "food-e765c6b929",
+  "lat": 48.15988,
+  "lon": 11.57997,
+  "rubrik": "food",
+  "titel": "All Day Italian Breakfast im Bravo GRANDE",
+  "ort": "Bravo GRANDE",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Italienisches ganztägiges Frühstück mit besonderem Twist in stilvollem Münchner Ambiente.",
+  "tags": [
+   "Italienisch",
+   "Brunch",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "food-5f47197cd4",
   "lat": 48.12511,
   "lon": 11.58064,
@@ -1950,6 +1975,29 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "food-9803b7bb2b",
+  "lat": 48.13089,
+  "lon": 11.57091,
+  "rubrik": "food",
+  "titel": "Casele",
+  "ort": "Casele",
+  "adresse": "Müllerstraße 25, 80469 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Stylisches Restaurant im Glockenbachviertel mit süditalienischer Küche, Pasta, Tiramisu und entspannter Atmosphäre für Dinner und Drinks.",
+  "tags": [
+   "Italienisch",
+   "Vegetarisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "food-beb6d500bc",
   "rubrik": "food",
   "titel": "Dizzy Daisy Weinbar",
@@ -1966,6 +2014,28 @@
   "quelle": "MUCBOOK – Neueröffnungen",
   "url": "https://www.mucbook.de/die-10-wirklich-besten-neueroeffnungen-in-muenchen/",
   "stand": "2026-10-18"
+ },
+ {
+  "id": "food-bffe63c6da",
+  "rubrik": "food",
+  "titel": "Dolce Vita im Capri Schwabing",
+  "ort": "Capri Pizzaria Bar Café",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Pizzeria, Bar und Café in Schwabing mit klassischen italienischen Spezialitäten und Kaffeekultur.",
+  "tags": [
+   "Italienisch",
+   "Café",
+   "Vegetarisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
  },
  {
   "id": "food-b4ef5a1da4",
@@ -2013,6 +2083,28 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "food-4042d3a948",
+  "rubrik": "food",
+  "titel": "Florentine Tagesbar",
+  "ort": "Florentine Tagesbar",
+  "adresse": "Gabelsbergerstraße 63, 80333 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Moderne Tagesbar in der Maxvorstadt, die Frühstück, Brunch, Lunch, Kuchen und abendliche Drinks serviert.",
+  "tags": [
+   "Brunch",
+   "Café",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "food-c946517c13",
   "lat": 48.12918,
   "lon": 11.58195,
@@ -2033,6 +2125,65 @@
   "quelle": "Insiderei – neue Lokale",
   "url": "https://insiderei.com/listen/neue-lokale-muenchen",
   "stand": "2026-10-18"
+ },
+ {
+  "id": "food-dba93fd686",
+  "rubrik": "food",
+  "titel": "Frida - Mexican Food",
+  "ort": "Frida - Mexican Food",
+  "adresse": "Leopoldstraße 13, 80802 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Mexikanisches Lokal an der Leopoldstraße mit Tacos, Quesadillas und Bowls für ein unkompliziertes Essen mit Freunden.",
+  "tags": [
+   "Vegetarisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-690176771c",
+  "rubrik": "food",
+  "titel": "Frische Pasta bei AMURI",
+  "ort": "AMURI Restaurant & Pastabar",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Italienische Gastfreundschaft und frische Pastagerichte, die vor den Gästen zubereitet werden.",
+  "tags": [
+   "Italienisch",
+   "Vegetarisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-8854cdfe59",
+  "rubrik": "food",
+  "titel": "Genuss im Haidhausener Gewölbe bei Easy Rabbit",
+  "ort": "Easy Rabbit",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Stilvolle Gastronomie und entspannte Abende im charmanten historischen Gewölbekeller in Haidhausen.",
+  "tags": [],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
  },
  {
   "id": "food-e83244705b",
@@ -2058,6 +2209,94 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "food-4ce1e6e683",
+  "rubrik": "food",
+  "titel": "HAUS12",
+  "ort": "HAUS12",
+  "adresse": "Occamstraße 20, 80802 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Gesunder Spot in Schwabing mit Longevity-Konzept, frischen Smoothies, Protein-Chia-Pudding und nährstoffreichen Bowls.",
+  "tags": [
+   "Café",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-f36e84ff80",
+  "lat": 48.13219,
+  "lon": 11.57167,
+  "rubrik": "food",
+  "titel": "Herr Bartels",
+  "ort": "Herr Bartels",
+  "adresse": "Blumenstraße 21A, 80331 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Urbane Bar im Industrial-Look mit breitem Getränkeangebot von Bier bis zu kreativen Martinis und Mocktails.",
+  "tags": [],
+  "thema": "Neueröffnung",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-f47d287794",
+  "lat": 48.13668,
+  "lon": 11.54596,
+  "rubrik": "food",
+  "titel": "Hotpot-Neueröffnung bei Shoo Loong Kan",
+  "ort": "Shoo Loong Kan",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Traditioneller chinesischer Feuertopf in München, serviert in lebhafter Atmosphäre mit moderner Serviertechnik.",
+  "tags": [
+   "Asiatisch"
+  ],
+  "thema": "Neueröffnung",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-ab4203627d",
+  "lat": 48.14735,
+  "lon": 11.5742,
+  "rubrik": "food",
+  "titel": "Japanische Soufflé-Pancakes bei Fluffy Fuwa",
+  "ort": "Fluffy Fuwa",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Fluffige japanische Soufflé-Pancakes und süße Verführungen in pastellfarbener Café-Atmosphäre.",
+  "tags": [
+   "Asiatisch",
+   "Café",
+   "Brunch",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "food-cb3958b7d7",
   "lat": 48.13617,
   "lon": 11.56844,
@@ -2078,6 +2317,26 @@
   "quelle": "MUCBOOK – Neueröffnungen",
   "url": "https://www.mucbook.de/die-10-wirklich-besten-neueroeffnungen-in-muenchen/",
   "stand": "2026-10-18"
+ },
+ {
+  "id": "food-7adedc4ac5",
+  "rubrik": "food",
+  "titel": "Koreanisch schlemmen im Danbam K-Food Lab",
+  "ort": "Danbam K-Food Lab",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zentral in München gelegenes Lokal für traditionelle und moderne Spezialitäten der koreanischen Küche.",
+  "tags": [
+   "Asiatisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
  },
  {
   "id": "food-ee71392b4c",
@@ -2190,6 +2449,137 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "food-c49d1b4825",
+  "rubrik": "food",
+  "titel": "Neapolitanische Pizza bei Grazia",
+  "ort": "Grazia Pizza Napoletana",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Authentische Holzofenpizza nach neapolitanischer Art mit vegetarischen Optionen nahe der Isar.",
+  "tags": [
+   "Italienisch",
+   "Vegetarisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-f434ae5058",
+  "rubrik": "food",
+  "titel": "Neue Tagesbar Emilia im Glockenbach",
+  "ort": "Emilia Tagesbar",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neueröffnung im Glockenbachviertel für entspannten Kaffeegenuss, Frühstück und Aperitivo.",
+  "tags": [
+   "Café",
+   "Brunch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-925693520d",
+  "rubrik": "food",
+  "titel": "ORII Matcha",
+  "ort": "ORII Matcha",
+  "adresse": "Rosental 7, 80331 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Futuristischer Spot am Viktualienmarkt für frisch zubereitete Matcha-Kreationen aus hochwertigem japanischem Bio-Matcha und Früchten.",
+  "tags": [
+   "Asiatisch",
+   "Café",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-b2df92d150",
+  "lat": 48.16644,
+  "lon": 11.58097,
+  "rubrik": "food",
+  "titel": "Orfanōs Croissanterie",
+  "ort": "Orfanōs Croissanterie",
+  "adresse": "Mainzerstrassetr 1, 80803 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Schwabinger Café für handgemachte süße und herzhafte Croissant-Variationen mit feinen Füllungen und Kaffee-Spezialitäten.",
+  "tags": [
+   "Café",
+   "Vegetarisch"
+  ],
+  "thema": "Café & Brunch",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-d357d65af4",
+  "lat": 48.13259,
+  "lon": 11.57297,
+  "rubrik": "food",
+  "titel": "SPIN Bar",
+  "ort": "SPIN Bar",
+  "adresse": "Theklastraße 1, 80469 München",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Von japanischen Jazz Kissas inspirierte Bar im Glockenbachviertel mit HiFi-Vinyl-Sound und präzise abgestimmten Drinks.",
+  "tags": [
+   "Asiatisch"
+  ],
+  "thema": "Neueröffnung",
+  "quelle": "Mr. München – Neueröffnungen",
+  "url": "https://www.mrmuenchen.com/toplisten/essen-trinken/neueroeffnungen-in-muenchen",
+  "stand": "2026-12-14"
+ },
+ {
+  "id": "food-f01e77d89e",
+  "lat": 48.11943,
+  "lon": 11.49063,
+  "rubrik": "food",
+  "titel": "Sichuan-Aromen im YANOVA Restaurant",
+  "ort": "YANOVA Restaurant",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Chinesische Kochkunst mit den typischen, feurigen Gewürzen und Geschmäckern der Sichuan-Küche.",
+  "tags": [
+   "Asiatisch"
+  ],
+  "thema": "Restaurant",
+  "quelle": "Geheimtipp München – Essen und Trinken",
+  "url": "https://geheimtippmuenchen.de/kategorie/essen-und-trinken/",
+  "stand": "2026-12-14"
+ },
+ {
   "id": "food-e106709749",
   "rubrik": "food",
   "titel": "Sojo",
@@ -2228,6 +2618,224 @@
   "quelle": "Insiderei – neue Lokale",
   "url": "https://insiderei.com/listen/neue-lokale-muenchen",
   "stand": "2026-10-18"
+ },
+ {
+  "id": "stream-die-falsche-tochter",
+  "rubrik": "stream",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama-Serie um eine Familie und eine Tochter, die vielleicht keine ist. Seit 4. Dezember. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama"
+  ],
+  "quelle": "zdfheute.de: Streaming-Highlights im Dezember",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-14",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-fuehrer-und-verfuehrer",
+  "rubrik": "stream",
+  "titel": "Führer und Verführer",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Historiendrama über Propaganda im NS-Staat, seit 11. Dezember bei Prime.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
+  "url": "https://www.primevideo.com/",
+  "stand": "2026-12-14",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-green-book",
+  "rubrik": "stream",
+  "titel": "Green Book – Eine besondere Freundschaft",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Roadmovie-Komödie: Ein Türsteher fährt einen Jazzpianisten durch den Süden der USA. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Komödie",
+   "Drama"
+  ],
+  "quelle": "JustWatch: Neu in der ARD Mediathek (Filme)",
+  "url": "https://www.ardmediathek.de/",
+  "stand": "2026-12-14",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-irgendwann-werden-wir-uns-alles-erzaehlen",
+  "rubrik": "stream",
+  "titel": "Irgendwann werden wir uns alles erzählen",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama über eine Sommerliebe im Osten kurz vor der Wende. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama"
+  ],
+  "quelle": "JustWatch: Neu in der ARD Mediathek (Filme)",
+  "url": "https://www.ardmediathek.de/",
+  "stand": "2026-12-14",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-jean-michel-basquiat",
+  "rubrik": "stream",
+  "titel": "Jean-Michel Basquiat",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Doku über den Maler Basquiat, seit 11. Dezember bei Netflix.",
+  "tags": [
+   "Film",
+   "Doku",
+   "Drama"
+  ],
+  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-14",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-lost",
+  "rubrik": "stream",
+  "titel": "Lost, Staffel 1–6",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Mystery-Serie über Flugzeugabsturzüberlebende auf einer rätselhaften Insel, seit 14. Dezember.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Abenteuer"
+  ],
+  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
+  "url": "https://www.primevideo.com/",
+  "stand": "2026-12-14",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-minority-report",
+  "rubrik": "stream",
+  "titel": "Minority Report",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sci-Fi-Thriller (2002): Ein Polizist wird selbst eines künftigen Mordes verdächtigt. Seit 1. Dezember im Abo.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Action"
+  ],
+  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com/de",
+  "stand": "2026-12-14",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-nocturne",
+  "rubrik": "stream",
+  "titel": "Nocturne",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi-Drama-Serie, seit 11. Dezember bei Apple TV.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
+  ],
+  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com/de",
+  "stand": "2026-12-14",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-smillas-gespuer-fuer-schnee",
+  "rubrik": "stream",
+  "titel": "Smillas Gespür für Schnee",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller-Serie: Eine Grönländerin geht dem Tod eines Jungen nach. Seit 11. Dezember. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "zdfheute.de: Streaming-Highlights im Dezember",
+  "url": "https://www.ardmediathek.de/",
+  "stand": "2026-12-14",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-stolz-und-vorurteil-serie",
+  "rubrik": "stream",
+  "titel": "Stolz und Vorurteil",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neuverfilmung des Klassikers über Elizabeth Bennet und Mr. Darcy, seit 3. Dezember.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-14",
+  "thema": "Netflix"
  },
  {
   "id": "tv-ca70d1d5e9",
@@ -2388,223 +2996,5 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-13",
   "thema": "NDR"
- },
- {
-  "id": "stream-jean-michel-basquiat",
-  "rubrik": "stream",
-  "titel": "Jean-Michel Basquiat",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Doku über den Maler Basquiat, seit 11. Dezember bei Netflix.",
-  "tags": [
-   "Film",
-   "Doku",
-   "Drama"
-  ],
-  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com/de/",
-  "stand": "2026-12-14",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-fuehrer-und-verfuehrer",
-  "rubrik": "stream",
-  "titel": "Führer und Verführer",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historiendrama über Propaganda im NS-Staat, seit 11. Dezember bei Prime.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
-  "url": "https://www.primevideo.com/",
-  "stand": "2026-12-14",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-minority-report",
-  "rubrik": "stream",
-  "titel": "Minority Report",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sci-Fi-Thriller (2002): Ein Polizist wird selbst eines künftigen Mordes verdächtigt. Seit 1. Dezember im Abo.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
-  "url": "https://tv.apple.com/de",
-  "stand": "2026-12-14",
-  "thema": "Apple TV"
- },
- {
-  "id": "stream-green-book",
-  "rubrik": "stream",
-  "titel": "Green Book – Eine besondere Freundschaft",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Roadmovie-Komödie: Ein Türsteher fährt einen Jazzpianisten durch den Süden der USA. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Komödie",
-   "Drama"
-  ],
-  "quelle": "JustWatch: Neu in der ARD Mediathek (Filme)",
-  "url": "https://www.ardmediathek.de/",
-  "stand": "2026-12-14",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-irgendwann-werden-wir-uns-alles-erzaehlen",
-  "rubrik": "stream",
-  "titel": "Irgendwann werden wir uns alles erzählen",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama über eine Sommerliebe im Osten kurz vor der Wende. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama"
-  ],
-  "quelle": "JustWatch: Neu in der ARD Mediathek (Filme)",
-  "url": "https://www.ardmediathek.de/",
-  "stand": "2026-12-14",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-smillas-gespuer-fuer-schnee",
-  "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller-Serie: Eine Grönländerin geht dem Tod eines Jungen nach. Seit 11. Dezember. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute.de: Streaming-Highlights im Dezember",
-  "url": "https://www.ardmediathek.de/",
-  "stand": "2026-12-14",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-die-falsche-tochter",
-  "rubrik": "stream",
-  "titel": "Die falsche Tochter",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Drama-Serie um eine Familie und eine Tochter, die vielleicht keine ist. Seit 4. Dezember. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama"
-  ],
-  "quelle": "zdfheute.de: Streaming-Highlights im Dezember",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-14",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-nocturne",
-  "rubrik": "stream",
-  "titel": "Nocturne",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimi-Drama-Serie, seit 11. Dezember bei Apple TV.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
-  "url": "https://tv.apple.com/de",
-  "stand": "2026-12-14",
-  "thema": "Apple TV"
- },
- {
-  "id": "stream-stolz-und-vorurteil-serie",
-  "rubrik": "stream",
-  "titel": "Stolz und Vorurteil",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Neuverfilmung des Klassikers über Elizabeth Bennet und Mr. Darcy, seit 3. Dezember.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com/de/",
-  "stand": "2026-12-14",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-lost",
-  "rubrik": "stream",
-  "titel": "Lost, Staffel 1–6",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Mystery-Serie über Flugzeugabsturzüberlebende auf einer rätselhaften Insel, seit 14. Dezember.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Abenteuer"
-  ],
-  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
-  "url": "https://www.primevideo.com/",
-  "stand": "2026-12-14",
-  "thema": "Amazon Prime"
  }
 ]
