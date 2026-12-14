@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-14",
  "quelle": "Wikipedia-Seitenaufrufe (englisch), kein Tonwert, Yahoo (Kurse)",
  "art": "wiki",
  "hinweis": "Messwerkzeug, kein Handelssignal. Zusammenhänge unter der Schwelle sind nicht belastbar.",
  "pool": {
   "aufm_vol_gleich": 0.424,
   "ton_ret_gleich": null,
-  "n": 900,
+  "n": 882,
   "schwelle": 0.07
  },
  "aktien": {
   "KO": {
    "r": {
-    "aufm_vol_gleich": 0.04,
+    "aufm_vol_gleich": 0.03,
     "aufm_vol_folge": -0.11,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -282,8 +282,8 @@
     "aufm_vol_folge": 0.03,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -545,11 +545,11 @@
   "BRK-B": {
    "r": {
     "aufm_vol_gleich": -0.18,
-    "aufm_vol_folge": -0.13,
+    "aufm_vol_folge": -0.14,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -811,11 +811,11 @@
   "NVDA": {
    "r": {
     "aufm_vol_gleich": 0.03,
-    "aufm_vol_folge": 0.06,
+    "aufm_vol_folge": 0.05,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -1076,12 +1076,12 @@
   },
   "TTWO": {
    "r": {
-    "aufm_vol_gleich": 0.06,
-    "aufm_vol_folge": -0.07,
+    "aufm_vol_gleich": 0.05,
+    "aufm_vol_folge": -0.08,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -1343,11 +1343,11 @@
   "AMZN": {
    "r": {
     "aufm_vol_gleich": 0.07,
-    "aufm_vol_folge": -0.05,
+    "aufm_vol_folge": -0.07,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -1609,11 +1609,11 @@
   "INTC": {
    "r": {
     "aufm_vol_gleich": 0.7,
-    "aufm_vol_folge": 0.2,
+    "aufm_vol_folge": 0.19,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -1874,12 +1874,12 @@
   },
   "UBER": {
    "r": {
-    "aufm_vol_gleich": 0.24,
-    "aufm_vol_folge": -0.03,
+    "aufm_vol_gleich": 0.23,
+    "aufm_vol_folge": -0.02,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -2141,11 +2141,11 @@
   "DIS": {
    "r": {
     "aufm_vol_gleich": -0.05,
-    "aufm_vol_folge": -0.06,
+    "aufm_vol_folge": -0.07,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -2410,8 +2410,8 @@
     "aufm_vol_folge": -0.09,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -2676,8 +2676,8 @@
     "aufm_vol_folge": -0.02,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -2942,8 +2942,8 @@
     "aufm_vol_folge": -0.04,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -3204,12 +3204,12 @@
   },
   "VRSN": {
    "r": {
-    "aufm_vol_gleich": 0.1,
+    "aufm_vol_gleich": 0.09,
     "aufm_vol_folge": 0.02,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -3470,12 +3470,12 @@
   },
   "ADP": {
    "r": {
-    "aufm_vol_gleich": -0.17,
-    "aufm_vol_folge": 0.02,
+    "aufm_vol_gleich": -0.15,
+    "aufm_vol_folge": 0.01,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -3736,12 +3736,12 @@
   },
   "MSI": {
    "r": {
-    "aufm_vol_gleich": 0.39,
-    "aufm_vol_folge": -0.2,
+    "aufm_vol_gleich": 0.38,
+    "aufm_vol_folge": -0.18,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -4003,11 +4003,11 @@
   "PTC": {
    "r": {
     "aufm_vol_gleich": 1.0,
-    "aufm_vol_folge": -0.02,
+    "aufm_vol_folge": 0.15,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -4268,12 +4268,12 @@
   },
   "PG": {
    "r": {
-    "aufm_vol_gleich": 0.22,
-    "aufm_vol_folge": 0.18,
+    "aufm_vol_gleich": 0.21,
+    "aufm_vol_folge": 0.17,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
@@ -4538,8 +4538,8 @@
     "aufm_vol_folge": 0.02,
     "ton_ret_gleich": null,
     "ton_ret_folge": null,
-    "n": 50,
-    "schwelle": 0.28
+    "n": 49,
+    "schwelle": 0.29
    },
    "serie": {
     "d": [
