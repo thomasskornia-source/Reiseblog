@@ -1,6 +1,74 @@
 {
  "beitraege": [
   {
+   "id": "LvpBBtsB_-A",
+   "titel": "#158: Black Monday ist Geschichte – Montag +17,6%, alle anderen Tage im Minus",
+   "datum": "2026-12-14",
+   "zeit": "2026-12-14T11:00:16+00:00",
+   "thema": "Untersuchung des historischen 'Black Monday'-Effekts und der statistischen Entwicklung von Montagen als Handelstage in jüngerer Zeit.",
+   "marktlage": "In den jüngsten Jahren haben sich Montage entgegen dem langfristigen historischen Trend zu überdurchschnittlich starken Börsentagen entwickelt.",
+   "regeln": [
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Absicherungstrades nach starken Abverkäufen am Freitag vor dem Wochenende im Gewinn schließen und über das Wochenende neutraler positioniert bleiben.",
+     "zahl": "",
+     "begruendung": "Montags kommt es nach Wochenend-Nachrichten häufiger zu Aufwärts-Gaps oder direkten Gegenbewegungen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "In schweren Krisenphasen nach schwachen Freitagen vor dem Wochenende nicht voreilig Long-Positionen aufbauen.",
+     "zahl": "",
+     "begruendung": "Schlechte oder unbequeme politische Krisenentscheidungen werden häufig an Sonntagen verkündet.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Positionsgrößen konservativ dimensionieren, um kurzfristige, scharfe Ausschläge bei dünner Liquidität ohne Panikverkäufe aushalten zu können.",
+     "zahl": "",
+     "begruendung": "Durch Algorithmen, KI und ausgedehnten 24-Stunden-Handel fallen kurzfristige Marktbewegungen schneller und heftiger aus.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Kaufsignale nach Panikphasen bevorzugt an Montagen mit extrem erhöhter Volatilität als Kapitulationspunkt suchen.",
+     "zahl": "",
+     "begruendung": "Große Krisentiefs und finale Verkaufswellen gipfeln statistisch oft an einem Montag und bieten günstige Reversal-Einstiege.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Dient als Benchmark zur statistischen Auswertung der Performance einzelner Wochentage.",
+     "lage": ""
+    },
+    {
+     "name": "Börsenampel",
+     "art": "Werkzeug",
+     "wozu": "Generiert unter Berücksichtigung von Wochentagen und Volatilität übergeordnete Kaufsignale nach Marktkapitulationen.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Kenneth French Data Library / Studien",
+     "wozu": "Wissenschaftliche Datenreihen und Studien zur Wochentagsanomalie an den US-Märkten."
+    },
+    {
+     "name": "Eichhorn Coaching Optionsbrief",
+     "wozu": "Eigener Publikationsdienst mit konkreten Signalen der Börsenampel."
+    }
+   ],
+   "zitate": [
+    "{'zitat': 'war Montag der beste Wochentag'}"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 95861
+  },
+  {
    "id": "lZo-XT3rynI",
    "titel": "Optionen verkaufen einfach erklärt: Warum Stillhalter wie eine Versicherung verdienen",
    "datum": "2026-12-13",
@@ -2121,7 +2189,8 @@
   "PlNFonHpbWc",
   "MKgxQH9UYao",
   "q7ecSNpQQXw",
-  "lZo-XT3rynI"
+  "lZo-XT3rynI",
+  "LvpBBtsB_-A"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2138,5 +2207,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-13T20:04Z"
+ "stand": "2026-12-14T22:57Z"
 }
