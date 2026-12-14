@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "eintraege": [
     {
       "id": "lidl-bmw-x3",
@@ -315,17 +315,6 @@
       "neu": "2026-12-04"
     },
     {
-      "id": "dav-weihnachtsraetsel",
-      "art": "reise",
-      "titel": "DAV-Weihnachtsrätsel: Reisegutschein, Nächte im Hotel DAS TEGERNSEE u. a.",
-      "veranstalter": "Deutscher Alpenverein",
-      "wert": 200,
-      "bis": "2026-12-13",
-      "url": "https://www.alpenverein.de/weihnachtsraetsel",
-      "hinweis": "Rätselfragen lösen, ergeben ein Lösungswort mit Bergbezug. Hauptpreise laut DAV je über 200 €, genaue Werte nicht genannt. Kein Kauf nötig.",
-      "neu": "2026-12-05"
-    },
-    {
       "id": "tourispo-ski-juwel",
       "art": "reise",
       "titel": "Skiurlaub für 2 im Ski Juwel Alpbachtal Wildschönau (2 Nächte mit Frühstück + Skipässe)",
@@ -431,6 +420,18 @@
       "url": "https://www.europapark.de/de/rulantica/grosses-rulantica-gewinnspiel",
       "hinweis": "Formular mit Name, E-Mail, Adresse; Frage zum neuen 4D-Film im Magic Cinema. Newsletter freiwillig, kein Kauf. Tickets gültig bis 31.12.2027.",
       "neu": "2026-12-13"
+    },
+    {
+      "id": "aida-monat-dez26",
+      "art": "reise",
+      "titel": "AIDA-Reisegutschein über 5.000 € (Karibik)",
+      "veranstalter": "AIDA Cruises",
+      "wert": 5000,
+      "bis": "2026-12-31",
+      "url": "https://aida.de/buchung/aktionen/gewinnspiele/monatsgewinnspiel.html",
+      "frage": "Welche karibische Insel möchten Sie gern bereisen?",
+      "hinweis": "Monatsgewinnspiel Dezember. Anrede, Name, E-Mail, Geburtsdatum; Newsletter freiwillig. Freie Antwort, keine feste Lösung.",
+      "neu": "2026-12-14"
     }
   ]
 }
