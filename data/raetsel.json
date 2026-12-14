@@ -210,5 +210,72 @@
     "s": "Und heute? Am zwölften Mai neunzehnhundertzwölf fuhr der erste Zug über die ganze Strecke. Die Wendelsteinbahn ist die älteste aktive Zahnradbahn Bayerns und steht unter Denkmalschutz. Seit einer Modernisierung braucht der Zug nur noch fünfundzwanzig Minuten bergauf. Oben wartet das Gipfelerlebnis mit Blick weit über die Alpen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
+ },
+ {
+  "id": "herrenchiemsee",
+  "date": "2026-12-14",
+  "titel": "Ein König baut sich sein Versailles",
+  "teaser": "Warum steht mitten im Chiemsee ein Schloss nach französischem Vorbild?",
+  "ort": "Herreninsel, Chiemsee, Oberbayern",
+  "quelle": {
+   "titel": "Wikipedia: Neues Schloss Herrenchiemsee",
+   "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Herrenchiemsee"
+  },
+  "segmente": [
+   {
+    "k": "t",
+    "t": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles.",
+    "s": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles."
+   },
+   {
+    "k": "t",
+    "t": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig II. 1878 wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist.",
+    "s": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig der Zweite. Achtzehnhundertachtundsiebzig wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist."
+   },
+   {
+    "k": "f",
+    "t": "Erste Frage: Welches berühmte Schloss stand Pate? Was glaubst du, wo steht das Original? Denk kurz nach.",
+    "pause": 8
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: Schloss Versailles bei Paris. Ludwig bewunderte den französischen Sonnenkönig und wollte ihm in Bayern ein Denkmal setzen."
+   },
+   {
+    "k": "t",
+    "t": "Ein Prunkstück ist die Spiegelgalerie. Sie ist 75 Meter lang, mit 17 großen Spiegeln, 33 Deckenlüstern und 44 Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei 5,7 Millionen Mark.",
+    "s": "Ein Prunkstück ist die Spiegelgalerie. Sie ist fünfundsiebzig Meter lang, mit siebzehn großen Spiegeln, dreiunddreißig Deckenlüstern und vierundvierzig Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei fünf Komma sieben Millionen Mark."
+   },
+   {
+    "k": "f",
+    "t": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa 8 Millionen, 16,6 Millionen oder 30 Millionen Mark? Denk kurz nach.",
+    "pause": 8,
+    "s": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa acht Millionen, sechzehn Komma sechs Millionen oder dreißig Millionen Mark? Denk kurz nach."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: 16,6 Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht.",
+    "s": "Die Antwort: sechzehn Komma sechs Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht."
+   },
+   {
+    "k": "t",
+    "t": "Von der geplanten Anlage entstand nur ein Teil. Der nördliche Seitenflügel wurde später sogar abgerissen, vom südlichen gab es nur die Fundamente. Teile des Erdgeschosses blieben im Rohbau. Und der König selbst? Er kam in das fertige Prunkschlafzimmer und ins Schloss, aber nur ganz kurz."
+   },
+   {
+    "k": "f",
+    "t": "Dritte Frage: Wie lange hat Ludwig II. in seinem Schloss gewohnt? Neun Tage, neun Wochen oder neun Monate? Denk kurz nach.",
+    "pause": 8
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: neun Tage, vom 7. bis 16. September 1885. Danach kam er nie wieder.",
+    "s": "Die Antwort: neun Tage, vom siebten bis sechzehnten September achtzehnhundertfünfundachtzig. Danach kam er nie wieder."
+   },
+   {
+    "k": "t",
+    "t": "Heute kannst du das Schloss besichtigen. 2019 kamen rund 357.000 Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
+    "s": "Heute kannst du das Schloss besichtigen. Zweitausendneunzehn kamen rund dreihundertsiebenundfünfzigtausend Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+   }
+  ]
  }
 ]
