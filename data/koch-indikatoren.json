@@ -20,7 +20,7 @@
     "Sektorrotation in Value- und Standardwerte",
     "Tech- und KI-Sektor"
    ],
-   "rolle": "Die anhaltende Schwäche der Finanzwerte gilt als verlässlicher Warnindikator für die Gesamtmarktentwicklung.",
+   "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -296,11 +296,12 @@
      "rolle": "Die fehlende Fluchtmöglichkeit und ein hohes Abwärtsvolumen von 86 % belegen, dass der Ausverkauf die gesamte Marktbreite erfasst hat."
     },
     "2026-12-14": {
-     "p": -1,
+     "p": -2,
      "namen": [
-      "Bankensektor-Schwäche"
+      "Bankensektor-Schwäche",
+      "Bankensektor als Marktindikator"
      ],
-     "rolle": "Die anhaltende Schwäche der Finanzwerte gilt als verlässlicher Warnindikator für die Gesamtmarktentwicklung."
+     "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt."
     }
    }
   },
@@ -583,7 +584,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Negatives Gamma zwingt Market Maker zu prozyklischen Verkäufen und verstärkt Abwärtsbewegungen.",
+   "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -830,12 +831,12 @@
      "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben."
     },
     "2026-12-14": {
-     "p": -2,
+     "p": -3,
      "namen": [
       "Marktpositionierung und Hebel",
       "Marktliquidität & Dealer Gamma"
      ],
-     "rolle": "Negatives Gamma zwingt Market Maker zu prozyklischen Verkäufen und verstärkt Abwärtsbewegungen."
+     "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt."
     }
    }
   },
@@ -1307,6 +1308,214 @@
    }
   },
   {
+   "kategorie": "Gewinnsaison",
+   "status": "bestaetigt",
+   "tage_anzahl": 27,
+   "erstmals": "2026-10-05",
+   "zuletzt": "2026-12-14",
+   "name": "Q3-Gewinnschätzungen",
+   "namen": [
+    "Q3-Gewinnschätzungen",
+    "Reaktion auf Quartalszahlen ('Sell the News')",
+    "Tech-Gewinnerwartungen & Quartalszahlen",
+    "S&P 500 Bewertung & KGV",
+    "Forward-KGV & Gewinnschätzungen",
+    "Gewinnerwartungen S&P 500"
+   ],
+   "rolle": "Zu pessimistische Gewinnerwartungen bieten laut Morgan Stanley Raum für positive Überraschungen beim Testen der Tiefs.",
+   "tage": {
+    "2026-10-05": {
+     "p": 2,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die bevorstehende Berichtssaison stützt die Kurse, da vor allem Tech-Werte kräftiges Ertragswachstum liefern dürften."
+    },
+    "2026-10-06": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Hohe Ertragszuwächse im Technologiesektor rechtfertigen die Kursgewinne der Schwergewichte."
+    },
+    "2026-10-07": {
+     "p": 2,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Starke Unternehmensergebnisse ab nächster Woche könnten den Bullen wieder Rückenwind verleihen."
+    },
+    "2026-10-09": {
+     "p": 0,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die Bankenergebnisse zeigen den Zustand der Konjunktur und die Bonität der Verbraucher auf."
+    },
+    "2026-10-12": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die anstehenden Unternehmensberichte entscheiden darüber, ob der Markt eine Trendwende einleiten kann."
+    },
+    "2026-10-13": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die fehlende Nachhaltigkeit bei Kursgewinnen nach guten Zahlen zeigt die Zurückhaltung der Investoren."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Schwache Marktreaktionen auf Bankbilanzen signalisieren Vorsicht und zunehmende Belastungen im Kreditbereich."
+    },
+    "2026-10-15": {
+     "p": 0,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die solide Kreditqualität stützt zwar, doch Zweifel am Erreichen des Ertragspeaks belasten die Sektorstimmung."
+    },
+    "2026-10-20": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Er sieht in den negativen Kursreaktionen auf solide Berichte ein klares Zeichen für eine generelle Stimmungseintrübung an der Wall Street."
+    },
+    "2026-10-21": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Ergebnisse und Margen wichtiger Konzerne stützen nachbörslich die Marktstimmung spürbar."
+    },
+    "2026-10-22": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die negative Marktreaktion auf eigentlich solide Unternehmenszahlen offenbart eine fragile Marktverfassung."
+    },
+    "2026-10-23": {
+     "p": -1,
+     "namen": [
+      "Reaktion auf Quartalszahlen ('Sell the News')"
+     ],
+     "rolle": "Das Ausbleiben positiver Kursreaktionen auf gute Quartalsberichte verdeutlicht einen tiefgreifenden Stimmungsumschwung bei Anlegern."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die Flut wichtiger Quartalszahlen entscheidet über die Richtung der Gesamtmärkte in dieser Woche."
+    },
+    "2026-10-28": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Bereits kleine Verfehlungen bei Umsatz oder Cashflow führen nachbörslich zu zweistelligen Einbrüchen und verunsichern die Anleger."
+    },
+    "2026-10-29": {
+     "p": -2,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Enttäuschende Quartalszahlen und schwache Prognosen für das Schlussquartal lösen massive Abverkäufe aus."
+    },
+    "2026-11-03": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die fehlende Fehlertoleranz der Wall Street zeigt die fragile Marktpsychologie und hohe Erwartungshaltung."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Robuste Quartalszahlen stützen die Fundamentaldaten und fangen selektive Enttäuschungen auf."
+    },
+    "2026-11-05": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die deutliche Abkühlung der Ertragsdynamik US-amerikanischer Unternehmen stimmt ihn zunehmend skeptisch."
+    },
+    "2026-11-12": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Solide Bilanzen im Tech-Sektor stützen die Kurse nachbörslich und dämpfen die Nervosität."
+    },
+    "2026-11-16": {
+     "p": 0,
+     "namen": [
+      "Tech-Gewinnerwartungen & Quartalszahlen"
+     ],
+     "rolle": "Die anstehenden Zahlen entscheiden darüber, ob eine Kursrallye fortgesetzt werden kann oder erneuter Abgabedruck droht."
+    },
+    "2026-11-18": {
+     "p": 0,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die Zahlen liefern ein gemischtes Konsumbild und geben dem Gesamtmarkt keinen eindeutigen Richtungsimpuls."
+    },
+    "2026-11-19": {
+     "p": 0,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Bevorstehende Zahlen von Tech-Schwergewichten bleiben ein relevanter Prüfstein für die Marktstabilität."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "S&P 500 Bewertung & KGV"
+     ],
+     "rolle": "Ein Bewertungsniveau unter dem 30-Jahres-Schnitt bietet attraktive Einstiegschancen."
+    },
+    "2026-12-01": {
+     "p": 0,
+     "namen": [
+      "Forward-KGV & Gewinnschätzungen"
+     ],
+     "rolle": "Günstigere Bewertungsniveaus stützen den Markt, wenngleich das Gewinnwachstum der Tech-Werte an Schwung verliert."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen."
+    },
+    "2026-12-09": {
+     "p": 1,
+     "namen": [
+      "Q3-Gewinnschätzungen"
+     ],
+     "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab."
+    },
+    "2026-12-14": {
+     "p": 1,
+     "namen": [
+      "Gewinnerwartungen S&P 500"
+     ],
+     "rolle": "Zu pessimistische Gewinnerwartungen bieten laut Morgan Stanley Raum für positive Überraschungen beim Testen der Tiefs."
+    }
+   }
+  },
+  {
    "kategorie": "Geopolitik",
    "status": "bestaetigt",
    "tage_anzahl": 26,
@@ -1504,409 +1713,11 @@
    }
   },
   {
-   "kategorie": "Gewinnsaison",
-   "status": "bestaetigt",
-   "tage_anzahl": 26,
-   "erstmals": "2026-10-05",
-   "zuletzt": "2026-12-09",
-   "name": "Q3-Gewinnschätzungen",
-   "namen": [
-    "Q3-Gewinnschätzungen",
-    "Reaktion auf Quartalszahlen ('Sell the News')",
-    "Tech-Gewinnerwartungen & Quartalszahlen",
-    "S&P 500 Bewertung & KGV",
-    "Forward-KGV & Gewinnschätzungen"
-   ],
-   "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab.",
-   "tage": {
-    "2026-10-05": {
-     "p": 2,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die bevorstehende Berichtssaison stützt die Kurse, da vor allem Tech-Werte kräftiges Ertragswachstum liefern dürften."
-    },
-    "2026-10-06": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Hohe Ertragszuwächse im Technologiesektor rechtfertigen die Kursgewinne der Schwergewichte."
-    },
-    "2026-10-07": {
-     "p": 2,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Starke Unternehmensergebnisse ab nächster Woche könnten den Bullen wieder Rückenwind verleihen."
-    },
-    "2026-10-09": {
-     "p": 0,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die Bankenergebnisse zeigen den Zustand der Konjunktur und die Bonität der Verbraucher auf."
-    },
-    "2026-10-12": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die anstehenden Unternehmensberichte entscheiden darüber, ob der Markt eine Trendwende einleiten kann."
-    },
-    "2026-10-13": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die fehlende Nachhaltigkeit bei Kursgewinnen nach guten Zahlen zeigt die Zurückhaltung der Investoren."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Schwache Marktreaktionen auf Bankbilanzen signalisieren Vorsicht und zunehmende Belastungen im Kreditbereich."
-    },
-    "2026-10-15": {
-     "p": 0,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die solide Kreditqualität stützt zwar, doch Zweifel am Erreichen des Ertragspeaks belasten die Sektorstimmung."
-    },
-    "2026-10-20": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Er sieht in den negativen Kursreaktionen auf solide Berichte ein klares Zeichen für eine generelle Stimmungseintrübung an der Wall Street."
-    },
-    "2026-10-21": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Ergebnisse und Margen wichtiger Konzerne stützen nachbörslich die Marktstimmung spürbar."
-    },
-    "2026-10-22": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die negative Marktreaktion auf eigentlich solide Unternehmenszahlen offenbart eine fragile Marktverfassung."
-    },
-    "2026-10-23": {
-     "p": -1,
-     "namen": [
-      "Reaktion auf Quartalszahlen ('Sell the News')"
-     ],
-     "rolle": "Das Ausbleiben positiver Kursreaktionen auf gute Quartalsberichte verdeutlicht einen tiefgreifenden Stimmungsumschwung bei Anlegern."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die Flut wichtiger Quartalszahlen entscheidet über die Richtung der Gesamtmärkte in dieser Woche."
-    },
-    "2026-10-28": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Bereits kleine Verfehlungen bei Umsatz oder Cashflow führen nachbörslich zu zweistelligen Einbrüchen und verunsichern die Anleger."
-    },
-    "2026-10-29": {
-     "p": -2,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Enttäuschende Quartalszahlen und schwache Prognosen für das Schlussquartal lösen massive Abverkäufe aus."
-    },
-    "2026-11-03": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die fehlende Fehlertoleranz der Wall Street zeigt die fragile Marktpsychologie und hohe Erwartungshaltung."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Robuste Quartalszahlen stützen die Fundamentaldaten und fangen selektive Enttäuschungen auf."
-    },
-    "2026-11-05": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die deutliche Abkühlung der Ertragsdynamik US-amerikanischer Unternehmen stimmt ihn zunehmend skeptisch."
-    },
-    "2026-11-12": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Solide Bilanzen im Tech-Sektor stützen die Kurse nachbörslich und dämpfen die Nervosität."
-    },
-    "2026-11-16": {
-     "p": 0,
-     "namen": [
-      "Tech-Gewinnerwartungen & Quartalszahlen"
-     ],
-     "rolle": "Die anstehenden Zahlen entscheiden darüber, ob eine Kursrallye fortgesetzt werden kann oder erneuter Abgabedruck droht."
-    },
-    "2026-11-18": {
-     "p": 0,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die Zahlen liefern ein gemischtes Konsumbild und geben dem Gesamtmarkt keinen eindeutigen Richtungsimpuls."
-    },
-    "2026-11-19": {
-     "p": 0,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Bevorstehende Zahlen von Tech-Schwergewichten bleiben ein relevanter Prüfstein für die Marktstabilität."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "S&P 500 Bewertung & KGV"
-     ],
-     "rolle": "Ein Bewertungsniveau unter dem 30-Jahres-Schnitt bietet attraktive Einstiegschancen."
-    },
-    "2026-12-01": {
-     "p": 0,
-     "namen": [
-      "Forward-KGV & Gewinnschätzungen"
-     ],
-     "rolle": "Günstigere Bewertungsniveaus stützen den Markt, wenngleich das Gewinnwachstum der Tech-Werte an Schwung verliert."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Die Furcht vor einer Margen-Blase führt nach der vorangegangenen Erholung zu Gewinnmitnahmen."
-    },
-    "2026-12-09": {
-     "p": 1,
-     "namen": [
-      "Q3-Gewinnschätzungen"
-     ],
-     "rolle": "Ein solides Gewinnwachstum auf Indexebene federt die herben Einzelkorrekturen an der Börse ab."
-    }
-   }
-  },
-  {
-   "kategorie": "Zinsen & Notenbank",
+   "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
    "tage_anzahl": 26,
    "erstmals": "2026-10-02",
    "zuletzt": "2026-12-14",
-   "name": "Fed-Zinserwartungen",
-   "namen": [
-    "Fed-Zinserwartungen",
-    "Globale Notenbankpolitik (EZB & BoJ)"
-   ],
-   "rolle": "Entscheidungen über Zinsanhebungen oder deren mögliches Ende beeinflussen die weltweite Liquiditätslage.",
-   "tage": {
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
-    },
-    "2026-10-05": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
-    },
-    "2026-10-06": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
-    },
-    "2026-10-07": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
-    },
-    "2026-10-13": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
-    },
-    "2026-10-15": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
-    },
-    "2026-10-16": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
-    },
-    "2026-10-28": {
-     "p": 3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
-    },
-    "2026-11-12": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
-    },
-    "2026-11-17": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
-    },
-    "2026-11-18": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
-    },
-    "2026-11-19": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
-    },
-    "2026-11-20": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
-    },
-    "2026-11-23": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
-    },
-    "2026-11-24": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
-    },
-    "2026-11-25": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
-    },
-    "2026-11-30": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
-    },
-    "2026-12-04": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
-    },
-    "2026-12-09": {
-     "p": -3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
-    },
-    "2026-12-10": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
-    },
-    "2026-12-11": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
-    },
-    "2026-12-14": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen",
-      "Globale Notenbankpolitik (EZB & BoJ)"
-     ],
-     "rolle": "Entscheidungen über Zinsanhebungen oder deren mögliches Ende beeinflussen die weltweite Liquiditätslage."
-    }
-   }
-  },
-  {
-   "kategorie": "Saisonalität & Chart",
-   "status": "bestaetigt",
-   "tage_anzahl": 25,
-   "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-10",
    "name": "Q4-Saisonalität & Positionierung",
    "namen": [
     "Q4-Saisonalität & Positionierung",
@@ -1916,7 +1727,7 @@
     "Technische Überverkauftheit",
     "200-Tage-Linie im S&P 500"
    ],
-   "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss.",
+   "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -2096,6 +1907,211 @@
       "Q4-Saisonalität & Positionierung"
      ],
      "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
+    },
+    "2026-12-14": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
+    }
+   }
+  },
+  {
+   "kategorie": "Zinsen & Notenbank",
+   "status": "bestaetigt",
+   "tage_anzahl": 26,
+   "erstmals": "2026-10-02",
+   "zuletzt": "2026-12-14",
+   "name": "Fed-Zinserwartungen",
+   "namen": [
+    "Fed-Zinserwartungen",
+    "Globale Notenbankpolitik (EZB & BoJ)"
+   ],
+   "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht.",
+   "tage": {
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
+    },
+    "2026-10-05": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
+    },
+    "2026-10-06": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
+    },
+    "2026-10-07": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
+    },
+    "2026-10-13": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
+    },
+    "2026-10-15": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
+    },
+    "2026-10-16": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
+    },
+    "2026-10-28": {
+     "p": 3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
+    },
+    "2026-11-12": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
+    },
+    "2026-11-17": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
+    },
+    "2026-11-18": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
+    },
+    "2026-11-19": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
+    },
+    "2026-11-20": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
+    },
+    "2026-11-23": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
+    },
+    "2026-11-24": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
+    },
+    "2026-11-25": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
+    },
+    "2026-12-04": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
+    },
+    "2026-12-09": {
+     "p": -3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
+    },
+    "2026-12-14": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen",
+      "Globale Notenbankpolitik (EZB & BoJ)"
+     ],
+     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
     }
    }
   },

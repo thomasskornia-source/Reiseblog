@@ -1,6 +1,62 @@
 {
  "beitraege": [
   {
+   "id": "l2FfwcWtnA0",
+   "titel": "US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend.",
+   "datum": "2026-12-14",
+   "zeit": "2026-12-14T21:31:12+00:00",
+   "art": "closing",
+   "score": -45,
+   "pfeil": "runter",
+   "thema": "Anhaltender Abgabedruck an der Wall Street, ein abrutschender Bankensektor sowie die Belastung durch dünne Liquidität und negatives Gamma vor dem Verfallstag.",
+   "gesamtstimmung": "Die Stimmung an der Wall Street bleibt frustrierend und von kontrolliertem Abgleiten ohne reinigende Panik geprägt. Zwar sieht Morgan Stanley Chancen durch überzogenen Pessimismus und erreichte Zinsgipfel, doch belasten ein schwächelnder Bankensektor und drohende Konjunktursorgen das Umfeld.",
+   "begruendung": "Der Markt leidet unter kontinuierlichem Abgabedruck, dünner Liquidität und einem Bankensektor, der nach elf Verlusttagen in Folge in den Bärenmarkt abgerutscht ist. Zudem drohen Steuerverkäufe zum Jahresende und ein historisch ungewöhnlich schwacher Dezember den Markt weiter zu bremsen.",
+   "indikatoren": [
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Bankensektor als Marktindikator",
+     "lage": "im Bärenmarkt nach elf Verlusttagen in Folge",
+     "pfeil": "runter",
+     "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "negatives Dealer-Gamma und dünne Liquidität vor großem Verfallstag",
+     "pfeil": "runter",
+     "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Furcht vor zu restriktiver Geldpolitik und Wachstumsabkühlung ('Growth Scare')",
+     "pfeil": "runter",
+     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "ausbleibende Dezember-Erholung droht historisches Negativmuster zu schaffen",
+     "pfeil": "runter",
+     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Gewinnerwartungen S&P 500",
+     "lage": "Markt preist Gewinnrückgänge ein, während Morgan Stanley robustes Wachstum sieht",
+     "pfeil": "hoch",
+     "rolle": "Zu pessimistische Gewinnerwartungen bieten laut Morgan Stanley Raum für positive Überraschungen beim Testen der Tiefs."
+    }
+   ],
+   "zitate": [
+    "Wenn die Banken anfangen unter Druck zu geraten, dann ist das... kein gutes Signal.",
+    "Der Markt säuft halt so langsam ab."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 133809
+  },
+  {
    "id": "mCQUn2QHoKA",
    "titel": "Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen.",
    "datum": "2026-12-14",
@@ -5342,9 +5398,10 @@
   "Sl8SF6D6Su4",
   "HVFuEiJ7zus",
   "SvbCVO6rNds",
-  "mCQUn2QHoKA"
+  "mCQUn2QHoKA",
+  "l2FfwcWtnA0"
  ],
- "stand": "2026-12-15T11:49Z",
+ "stand": "2026-12-15T16:33Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
