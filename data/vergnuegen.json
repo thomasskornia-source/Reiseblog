@@ -1170,28 +1170,6 @@
   "stand": "2026-12-12"
  },
  {
-  "id": "events-87c7742505",
-  "rubrik": "events",
-  "titel": "Dokumentarisch erzählen",
-  "ort": "",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Ein Angebot für Jugendliche und junge Erwachsene von 12 bis 26 Jahren über kreative Wege des Dokumentarfilms und wahre Geschichten.",
-  "tags": [
-   "Familie",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-12"
- },
- {
   "id": "events-0b44205af8",
   "lat": 48.1369,
   "lon": 11.56204,
@@ -1216,29 +1194,6 @@
   "stand": "2026-12-12"
  },
  {
-  "id": "events-f354c1cc58",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Echtzeitalter",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Erstaufführung des Romans von Tonio Schachinger in einer Bühnenfassung und Inszenierung von Jan Friedrich.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-12"
- },
- {
   "id": "events-e4bfc2479b",
   "rubrik": "events",
   "titel": "Galapiat Cirque - MAD IN FINLAND",
@@ -1255,54 +1210,6 @@
    "Abends"
   ],
   "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-12"
- },
- {
-  "id": "events-f23b285f00",
-  "rubrik": "events",
-  "titel": "Gemeinsames Singen im Gartensaal",
-  "ort": "Gartensaal",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Kinder von 3 bis 10 Jahren singen mit Musical- und Schauspielstudierenden internationale Winter- und Weihnachtslieder im Gartensaal.",
-  "tags": [
-   "Musik",
-   "Familie",
-   "Kostenlos"
-  ],
-  "thema": "Familie & Kinder",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-12"
- },
- {
-  "id": "events-1466ac0bdb",
-  "lat": 48.111,
-  "lon": 11.57442,
-  "rubrik": "events",
-  "titel": "Giesinger Adventssingen",
-  "ort": "Grünwalder Stadion",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "2026-12-12",
-  "zeit": "17:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gemeinschaftliches weihnachtliches Chorsingen für Groß und Klein im traditionsreichen Münchner Fußballstadion.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Familie",
-   "Draußen",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-12"
@@ -2620,308 +2527,26 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "tv-4760b7fa3a",
-  "rubrik": "tv",
-  "titel": "Die Schweiz - Der Geschmack der Berge II",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:07",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über alpine Esskultur und Spezialitäten aus der Schweiz. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-14",
-  "thema": "3sat"
- },
- {
-  "id": "tv-aec39c3bdb",
-  "rubrik": "tv",
-  "titel": "Die verlorene Ehre der Katharina Blum",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsches Filmdrama aus dem Jahr 1975 basierend auf dem Werk von Heinrich Böll. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-14",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-f1fefe720c",
-  "rubrik": "tv",
-  "titel": "Heinrich Böll: \"Katharina Blum lebt!\"",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:55",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über das Werk des Schriftstellers und dessen gesellschaftliche Relevanz. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-14",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-c9b676b959",
-  "rubrik": "tv",
-  "titel": "Weihnachtszauber mit Marcus Fahn",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Reportagereihe aus dem Jahr 2026 rund um weihnachtliche Themen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "BR"
- },
- {
-  "id": "tv-2d8a3f68b1",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (1/7)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kurze musikalische Sendung zum Mitsingen im Vorabendprogramm. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-8c2ee77ef2",
-  "rubrik": "tv",
-  "titel": "Naturgewalten (2/2)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Natur und Tiere mit einer Laufzeit von 45 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-3caf4f0ac7",
-  "rubrik": "tv",
-  "titel": "Hart aber fair",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Diskussion über die Stabilität der Politik mit Gästen wie Karin Prien und Kevin Kühnert. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-4c215cf4ca",
-  "rubrik": "tv",
-  "titel": "Markt",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verbraucher- und Wirtschaftsmagazin mit aktuellen Tests und Berichten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "NDR"
- },
- {
-  "id": "tv-ed53bcbbd1",
-  "rubrik": "tv",
-  "titel": "Der Haushalts-Check",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Yvonne Willicks beleuchtet im Ratgebermagazin das Thema Weihnachtsbäume. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "NDR"
- },
- {
-  "id": "tv-3658de6add",
-  "rubrik": "tv",
-  "titel": "Lecker aufs Land",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reise- und Kochmagazin über Höfe und Spezialitäten aus ländlichen Regionen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-14",
-  "thema": "SWR"
- },
- {
-  "id": "tv-428ad7aff3",
-  "rubrik": "tv",
-  "titel": "Der Vorkoster",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ernährungsmagazin aus Deutschland über Lebensmittel und Kochen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "WDR"
- },
- {
-  "id": "tv-6c15b8c3a3",
-  "rubrik": "tv",
-  "titel": "SOKO Potsdam: Schatten der Vergangenheit",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Schüsse im Feinkostladen einer Vorzeigefamilie bringen vergrabene Geheimnisse ans Licht. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-14",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-cde0ae3e4c",
-  "rubrik": "tv",
-  "titel": "Ausgerechnet Pizza",
-  "ort": "hr",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verbrauchermagazin über die Hintergründe rund um den beliebten Klassiker Pizza. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.hr-fernsehen.de/",
-  "stand": "2026-12-14",
-  "thema": "hr"
- },
- {
-  "id": "stream-wake-up-dead-man",
+  "id": "stream-bad-monkey-staffel-2",
   "rubrik": "stream",
-  "titel": "Wake Up Dead Man – A Knives Out Mystery",
-  "ort": "Netflix",
+  "titel": "Bad Monkey, Staffel 2",
+  "ort": "Apple TV",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Detektiv Benoit Blanc untersucht den Tod eines Priesters; übernatürliche Erklärungen stehen im Raum.",
+  "kurz": "Zweite Staffel der Serie mit Vince Vaughn. Seit 2. Dezember.",
   "tags": [
-   "Film",
+   "Serie",
    "Krimi",
    "Komödie"
   ],
-  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com/de/",
+  "quelle": "tvline.com: Apple TV December 2026",
+  "url": "https://tv.apple.com/de",
   "stand": "2026-12-15",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-dune-part-two",
-  "rubrik": "stream",
-  "titel": "Dune: Part Two",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Paul Atreides verbündet sich mit den Fremen und kämpft auf Arrakis um Rache und Zukunft. Seit 10. Dezember.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
-   "Abenteuer"
-  ],
-  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
-  "url": "https://www.primevideo.com/",
-  "stand": "2026-12-15",
-  "thema": "Amazon Prime"
+  "thema": "Apple TV"
  },
  {
   "id": "stream-dahlmanns-letzte-bescherung",
@@ -2967,26 +2592,26 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-fraggle-rock-a-holiday-gift",
+  "id": "stream-dune-part-two",
   "rubrik": "stream",
-  "titel": "Fraggle Rock: A Holiday Gift",
-  "ort": "Apple TV",
+  "titel": "Dune: Part Two",
+  "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Weihnachtsspecial: Die Fraggles erleben ein festliches Abenteuer mit neuen Liedern. Seit 4. Dezember.",
+  "kurz": "Paul Atreides verbündet sich mit den Fremen und kämpft auf Arrakis um Rache und Zukunft. Seit 10. Dezember.",
   "tags": [
    "Film",
-   "Familie",
+   "Sci-Fi",
    "Abenteuer"
   ],
-  "quelle": "tvline.com: Apple TV December 2026",
-  "url": "https://tv.apple.com/de",
+  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
+  "url": "https://www.primevideo.com/",
   "stand": "2026-12-15",
-  "thema": "Apple TV"
+  "thema": "Amazon Prime"
  },
  {
   "id": "stream-fallout-staffel-2",
@@ -3011,6 +2636,28 @@
   "thema": "Amazon Prime"
  },
  {
+  "id": "stream-fraggle-rock-a-holiday-gift",
+  "rubrik": "stream",
+  "titel": "Fraggle Rock: A Holiday Gift",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachtsspecial: Die Fraggles erleben ein festliches Abenteuer mit neuen Liedern. Seit 4. Dezember.",
+  "tags": [
+   "Film",
+   "Familie",
+   "Abenteuer"
+  ],
+  "quelle": "tvline.com: Apple TV December 2026",
+  "url": "https://tv.apple.com/de",
+  "stand": "2026-12-15",
+  "thema": "Apple TV"
+ },
+ {
   "id": "stream-the-tower",
   "rubrik": "stream",
   "titel": "The Tower",
@@ -3031,6 +2678,49 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-15",
   "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-trinity",
+  "rubrik": "stream",
+  "titel": "Trinity",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller-Serie, seit 1. Dezember bei Netflix gelistet.",
+  "tags": [
+   "Serie",
+   "Thriller"
+  ],
+  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-15",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-wake-up-dead-man",
+  "rubrik": "stream",
+  "titel": "Wake Up Dead Man – A Knives Out Mystery",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Detektiv Benoit Blanc untersucht den Tod eines Priesters; übernatürliche Erklärungen stehen im Raum.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com/de/",
+  "stand": "2026-12-15",
+  "thema": "Netflix"
  },
  {
   "id": "stream-westend-girl",
@@ -3055,46 +2745,263 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-trinity",
-  "rubrik": "stream",
-  "titel": "Trinity",
-  "ort": "Netflix",
+  "id": "tv-cde0ae3e4c",
+  "rubrik": "tv",
+  "titel": "Ausgerechnet Pizza",
+  "ort": "hr",
   "adresse": "",
-  "datum": "",
+  "datum": "2026-12-14",
   "datum_bis": "",
-  "zeit": "",
+  "zeit": "21:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller-Serie, seit 1. Dezember bei Netflix gelistet.",
+  "kurz": "Verbrauchermagazin über die Hintergründe rund um den beliebten Klassiker Pizza. Programm kann sich ändern.",
   "tags": [
-   "Serie",
-   "Thriller"
+   "Doku"
   ],
-  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com/de/",
-  "stand": "2026-12-15",
-  "thema": "Netflix"
+  "quelle": "hoerzu.de",
+  "url": "https://www.hr-fernsehen.de/",
+  "stand": "2026-12-14",
+  "thema": "hr"
  },
  {
-  "id": "stream-bad-monkey-staffel-2",
-  "rubrik": "stream",
-  "titel": "Bad Monkey, Staffel 2",
-  "ort": "Apple TV",
+  "id": "tv-ed53bcbbd1",
+  "rubrik": "tv",
+  "titel": "Der Haushalts-Check",
+  "ort": "NDR",
   "adresse": "",
-  "datum": "",
+  "datum": "2026-12-14",
   "datum_bis": "",
-  "zeit": "",
+  "zeit": "21:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Zweite Staffel der Serie mit Vince Vaughn. Seit 2. Dezember.",
+  "kurz": "Yvonne Willicks beleuchtet im Ratgebermagazin das Thema Weihnachtsbäume. Programm kann sich ändern.",
   "tags": [
-   "Serie",
-   "Krimi",
-   "Komödie"
+   "Doku"
   ],
-  "quelle": "tvline.com: Apple TV December 2026",
-  "url": "https://tv.apple.com/de",
-  "stand": "2026-12-15",
-  "thema": "Apple TV"
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-14",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-428ad7aff3",
+  "rubrik": "tv",
+  "titel": "Der Vorkoster",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ernährungsmagazin aus Deutschland über Lebensmittel und Kochen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-14",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-4760b7fa3a",
+  "rubrik": "tv",
+  "titel": "Die Schweiz - Der Geschmack der Berge II",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:07",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über alpine Esskultur und Spezialitäten aus der Schweiz. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-14",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-aec39c3bdb",
+  "rubrik": "tv",
+  "titel": "Die verlorene Ehre der Katharina Blum",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsches Filmdrama aus dem Jahr 1975 basierend auf dem Werk von Heinrich Böll. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-14",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-3caf4f0ac7",
+  "rubrik": "tv",
+  "titel": "Hart aber fair",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Diskussion über die Stabilität der Politik mit Gästen wie Karin Prien und Kevin Kühnert. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-14",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-f1fefe720c",
+  "rubrik": "tv",
+  "titel": "Heinrich Böll: \"Katharina Blum lebt!\"",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:55",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über das Werk des Schriftstellers und dessen gesellschaftliche Relevanz. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-14",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-3658de6add",
+  "rubrik": "tv",
+  "titel": "Lecker aufs Land",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reise- und Kochmagazin über Höfe und Spezialitäten aus ländlichen Regionen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-14",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-4c215cf4ca",
+  "rubrik": "tv",
+  "titel": "Markt",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Verbraucher- und Wirtschaftsmagazin mit aktuellen Tests und Berichten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-14",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-8c2ee77ef2",
+  "rubrik": "tv",
+  "titel": "Naturgewalten (2/2)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über Natur und Tiere mit einer Laufzeit von 45 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-14",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-6c15b8c3a3",
+  "rubrik": "tv",
+  "titel": "SOKO Potsdam: Schatten der Vergangenheit",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Schüsse im Feinkostladen einer Vorzeigefamilie bringen vergrabene Geheimnisse ans Licht. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-14",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-c9b676b959",
+  "rubrik": "tv",
+  "titel": "Weihnachtszauber mit Marcus Fahn",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Reportagereihe aus dem Jahr 2026 rund um weihnachtliche Themen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-14",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-2d8a3f68b1",
+  "rubrik": "tv",
+  "titel": "Wir singen! vor acht (1/7)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-14",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurze musikalische Sendung zum Mitsingen im Vorabendprogramm. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-14",
+  "thema": "Das Erste"
  }
 ]
