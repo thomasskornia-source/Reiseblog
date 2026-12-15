@@ -1,42 +1,73 @@
 Feed: 15 Videos
-   mCQUn2QHoKA 2026-12-11 Cybersicherheit rückt zunehmend in den Fokus
+   l2FfwcWtnA0 2026-12-14 US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend.
+   mCQUn2QHoKA 2026-12-14 Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen.
    SvbCVO6rNds 2026-12-11 Cybersicherheit rückt zunehmend in den Fokus
    Sl8SF6D6Su4 2026-12-10 Das Jahr 2026 ist abgeschrieben | Hoffnungslosigkeit | Alles stand zum
    HVFuEiJ7zus 2026-12-10 Erneute Verkaufswelle | Nscale hat Finanzierungsprobleme.
    c3SJSgkuD_s 2026-12-09 Bounce vom FED-Tief |  Broadcom fest nach Zahlen. Adobe mit flauen Aus
    SsNM0PuK12s 2026-12-09 Bounce vom Tagestief | Broadcom fest nach Zahlen. Adobe unter Druck.
    XdEmUdMS33I 2026-12-09 TEIL 2   FED-Pressekonferenz| LIVE mit Clemens Finck.
-   MkRpQu4FJH0 2026-12-09 TEIL 1   FED-ENTSCHEIDUNG | LIVE mit Clemens Finck.
-Werte aus: mCQUn2QHoKA Cybersicherheit rückt zunehmend in den Fokus 2026-12-11 opening
-gemini-3.8-flash: HTTP 403 {
+Werte aus: l2FfwcWtnA0 US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend. 2026-12-14 closing
+gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
   }
 }
 
-gemini-3.7-flash: HTTP 403 {
+gemini-3.8-flash: HTTP 503 {
   "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
   }
 }
 
-gemini-flash-latest: HTTP 403 {
+gemini-3.7-flash: HTTP 503 {
   "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
   }
 }
 
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 403 {
+gemini-3.7-flash: HTTP 503 {
   "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
   }
 }
 
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
+Werte aus: mCQUn2QHoKA Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen. 2026-12-14 opening
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Score -45 Pfeil runter (117371 Tokens)

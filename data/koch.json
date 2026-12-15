@@ -1,6 +1,69 @@
 {
  "beitraege": [
   {
+   "id": "mCQUn2QHoKA",
+   "titel": "Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen.",
+   "datum": "2026-12-14",
+   "zeit": "2026-12-14T14:29:21+00:00",
+   "art": "opening",
+   "score": -45,
+   "pfeil": "runter",
+   "thema": "Der US-Aktienmarkt zeigt zu Wochenbeginn nur verhaltene Erholungsversuche nach dem jüngsten Abgabedruck, während restriktive Notenbanktöne und geringe Marktliquidität belasten.",
+   "gesamtstimmung": "Markus Koch schätzt das Marktumfeld als weiterhin sehr schwierig und fragil ein, da institutionelle Investoren noch keine überzeugende Bodenbildung signalisieren. Zögerliche Kursgewinne und mangelnde Dynamik lassen vor anstehenden Notenbankentscheidungen und Optionsverfällen wenig Aufwärtsfantasie zu.",
+   "begruendung": "Trotz starker Verluste in der Vorwoche bleibt das Handelsvolumen verhalten und quantitative Trendfolger verharren in einer bärischen Haltung. Zudem schüren anhaltend hawkishe Äußerungen aus den Notenbanken sowie Schwäche im Bankensektor Sorgen vor einer Konjunkturabkühlung.",
+   "indikatoren": [
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "CTA-Modelle bleiben stark bärisch, institutionelle Käufe fehlen",
+     "pfeil": "runter",
+     "rolle": "Das Fehlen institutioneller Nachfrage und die bärische Trendfolge sprechen gegen eine tragfähige Bodenbildung."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktliquidität & Dealer Gamma",
+     "lage": "Geringe Liquidität und negatives Dealer-Gamma vor großem Verfallstag",
+     "pfeil": "runter",
+     "rolle": "Negatives Gamma zwingt Market Maker zu prozyklischen Verkäufen und verstärkt Abwärtsbewegungen."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "St. Louis Fed bleibt entschieden hawkish",
+     "pfeil": "runter",
+     "rolle": "Die Beharrlichkeit auf weiteren Zinsanhebungen signalisiert dem Markt das Risiko einer geldpolitischen Überstraffung."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Bankensektor-Schwäche",
+     "lage": "Bankaktien seit zehn Tagen im Abwärtstrend",
+     "pfeil": "runter",
+     "rolle": "Die anhaltende Schwäche der Finanzwerte gilt als verlässlicher Warnindikator für die Gesamtmarktentwicklung."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Globale Notenbankpolitik (EZB & BoJ)",
+     "lage": "Zinsentscheide in Europa und Japan stehen bevor",
+     "pfeil": "seitwaerts",
+     "rolle": "Entscheidungen über Zinsanhebungen oder deren mögliches Ende beeinflussen die weltweite Liquiditätslage."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "G20-Gipfel, Zölle und politische Spannungen um Handelsabkommen",
+     "pfeil": "runter",
+     "rolle": "Politische Manöver um Zölle und Steuern erzeugen anhaltende Unsicherheit für die US-Wirtschaft."
+    }
+   ],
+   "zitate": [
+    "bullish sieht anders aus",
+    "aber überzeugend ist das nicht"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 117371
+  },
+  {
    "id": "SvbCVO6rNds",
    "titel": "Cybersicherheit rückt zunehmend in den Fokus",
    "datum": "2026-12-11",
@@ -5278,9 +5341,10 @@
   "XdEmUdMS33I",
   "Sl8SF6D6Su4",
   "HVFuEiJ7zus",
-  "SvbCVO6rNds"
+  "SvbCVO6rNds",
+  "mCQUn2QHoKA"
  ],
- "stand": "2026-12-12T10:45Z",
+ "stand": "2026-12-15T11:49Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
