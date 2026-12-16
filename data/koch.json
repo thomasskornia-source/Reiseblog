@@ -1,6 +1,146 @@
 {
  "beitraege": [
   {
+   "id": "vlyJtF_Nco0",
+   "titel": "Starker Bounce im Nasdaq | Heute dürfte die Rallye halten.",
+   "datum": "2026-12-16",
+   "zeit": "2026-12-16T14:29:10+00:00",
+   "art": "opening",
+   "score": -15,
+   "pfeil": "runter",
+   "thema": "Zwischen fragilen Erholungsversuchen, historischer Schwäche bei US-Banken und der Debatte über das nahende Ende des weltweiten Zinserhöhungszyklus.",
+   "gesamtstimmung": "Markus Koch blickt vorsichtig und angespannt auf die Märkte, da es den Indizes an nachhaltiger Kaufbereitschaft fehlt und die Banken historische Verlustserien verzeichnen. Zwar setzt er Hoffnung auf eine Bodenbildung nach dem Verfallstag ähnlich wie 1998 sowie auf robuste KI-Investitionen, warnt aber vor zunehmenden Konjunktursorgen und dem Konflikt zwischen Fed und Markterwartungen.",
+   "begruendung": "Der leicht negative Score spiegelt die anhaltenden Intraday-Abverkäufe, den Einbruch der Bankaktien sowie schwache globale Frühindikatoren wider. Abgefedert wird die Skepsis durch starke Einzelergebnisse aus dem Tech-Sektor und die Hoffnung auf ein baldiges Ende des globalen Zinszyklus.",
+   "indikatoren": [
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Chartmuster 1998 & November-Tiefs",
+     "lage": "Test und leichtes Unterschreiten der November-Tiefs bei Dow und S&P",
+     "pfeil": "seitwaerts",
+     "rolle": "Er sieht frappierende Parallelen zum Jahr 1998, wo auf einen Re-Test der Tiefs eine kräftige Rallye folgte."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "US-Bankensektor",
+     "lage": "Historische Rekord-Verluststrecke von 12 Handelstagen in Folge",
+     "pfeil": "runter",
+     "rolle": "Wankende Banken belasten die Wall Street insgesamt und schüren Nervosität bezüglich der Kreditqualität."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpsyche & Käuferstreik",
+     "lage": "Keine Kapitulationspanik, dafür ausgeprägter Käuferstreik vor Jahresende",
+     "pfeil": "runter",
+     "rolle": "Ohne klare Panikverkäufe oder beherzte Käufer bleiben Intraday-Erholungen extrem anfällig für Abverkäufe."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Kluft zwischen Markthoffnung auf Zinsgipfel und hawkishen Notenbanker-Aussagen",
+     "pfeil": "runter",
+     "rolle": "Er hebt den Konflikt hervor, dass Notenbanker wie Bowman und Williams weiterhin an Zinsanhebungen festhalten wollen."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Globale Einkaufsmanagerindizes (PMIs)",
+     "lage": "Einkaufsmanagerdaten in Europa, UK und Australien deutlich eingetrübt",
+     "pfeil": "runter",
+     "rolle": "Die nachlassende Wachstumsdynamik verstärkt die Sorgen vor einer Rezessionsabkühlung."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "S&P 500 Gewinnschätzungen",
+     "lage": "JPMorgan senkt Kursziel und Gewinnerwartungen für 2024",
+     "pfeil": "runter",
+     "rolle": "Kürzungen bei den Unternehmensgewinnen drohen zur fundamentalen Belastungsprobe für den Markt zu werden."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Starke Zahlen bei Oracle und Jabil sowie solide KI-Infrastruktur-Trends",
+     "pfeil": "hoch",
+     "rolle": "Er betrachtet den Halbleiter-Rücksetzer als mittzyklische Korrektur mit Erholungspotenzial ab dem zweiten Quartal."
+    }
+   ],
+   "zitate": [
+    "Wir sehen einen Käuferstreik.",
+    "Das hat es historisch betrachtet noch nie gegeben."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 122021
+  },
+  {
+   "id": "c5rLGw3rCHI",
+   "titel": "Niemand will Held spielen | Rezessionsrisiken steigen",
+   "datum": "2026-12-15",
+   "zeit": "2026-12-15T21:51:32+00:00",
+   "art": "closing",
+   "score": -65,
+   "pfeil": "runter",
+   "thema": "Die Wall Street leidet unter einem anhaltenden Käuferstreik, hawkishen Notenbank-Aussagen und reduzierten Kurszielen der Großbanken.",
+   "gesamtstimmung": "Die Marktstimmung ist extrem trübe und von einem akuten Mangel an Käufern geprägt, während wichtige charttechnische Unterstützungen fallen. Zunehmende Rezessionssorgen, hawkishe Fed-Signale und negatives Händler-Gamma verstärken den Abwärtsdruck.",
+   "begruendung": "Markus Koch beschreibt einen breiten Ausverkauf ohne nennenswerte Gewinner im Dow Jones und ein Durchbrechen der Novembertiefs im S&P 500. Zwar sieht er im extrem pessimistischen Sentiment und dem Fehlen echter Panik ein potenzielles Signal für eine spätere Bodenbildung, doch dominieren kurzfristig klar die Belastungsfaktoren.",
+   "indikatoren": [
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Hawkishe Töne von NY-Fed-Chef Williams zu anhaltend hohen Zinsen",
+     "pfeil": "runter",
+     "rolle": "Die Aussicht auf länger hohe Zinsen oder weitere Straffungen dämpft Hoffnungen auf eine baldige geldpolitische Lockerung spürbar."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Käuferstreik, negatives Dealer-Gamma vor dem Hexensabbat",
+     "pfeil": "runter",
+     "rolle": "Das negative Gamma zwingt Market Maker in Abwärtsbewegungen hinein zu verkaufen und verstärkt das Momentum."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Sentiment im KI-Sektor",
+     "lage": "Auf Rekordtief gefallen laut HSBC-Stimmungsindex",
+     "pfeil": "hoch",
+     "rolle": "Extreme Stimmungstiefs können antizyklisch als Kontraindikator für eine bevorstehende Gegenbewegung fungieren."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "Breiter Druck auf ganzer Linie, auch Equal-Weight und defensive Werte schwach",
+     "pfeil": "runter",
+     "rolle": "Wenn selbst defensive Konsumgüter und Banken einbrechen, gibt es für Anleger keinen sicheren Hafen am Aktienmarkt."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "Zölle erhöhen erneut Inflationssorgen",
+     "pfeil": "runter",
+     "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "US-Rezessionsrisiko",
+     "lage": "Wahrscheinlichkeiten bei Goldman Sachs und an Wettmärkten steigen",
+     "pfeil": "runter",
+     "rolle": "Die wachsende Sorge vor einer Konjunkturabkühlung führt zu spürbarer Zurückhaltung am Markt."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Gewinnschätzungen und Index-Kursziele",
+     "lage": "Großbanken stutzen Jahresendziele für den S&P 500",
+     "pfeil": "runter",
+     "rolle": "Herabgesetzte Gewinnaussichten und Kursziele belasten die Bewertungsmultiplikatoren zusätzlich."
+    }
+   ],
+   "zitate": [
+    "Wir haben insbesondere einen Käuferstreik.",
+    "Die Stimmung ist wirklich grottenschlecht im aktuellen Umfeld."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 122644
+  },
+  {
    "id": "eJS2fYMI53E",
    "titel": "Cyber-Angst treibt Milliarden. Cloudflare profitiert. Oracle fest nach Zahlen.",
    "datum": "2026-12-15",
@@ -5463,9 +5603,11 @@
   "SvbCVO6rNds",
   "mCQUn2QHoKA",
   "l2FfwcWtnA0",
-  "eJS2fYMI53E"
+  "eJS2fYMI53E",
+  "c5rLGw3rCHI",
+  "vlyJtF_Nco0"
  ],
- "stand": "2026-12-16T09:27Z",
+ "stand": "2026-12-16T22:19Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-16",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 40,
+   "tage_anzahl": 41,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-16",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorale Kapitalallokation & CapEx-Konzentration",
     "Sektorrotation in Value- und Standardwerte"
    ],
-   "rolle": "Die andauernde Schwäche der Finanzwerte verdeutlicht den Druck auf den Gesamtmarkt und die Skepsis gegenüber der Konjunktur.",
+   "rolle": "Wankende Banken belasten die Wall Street insgesamt und schüren Nervosität bezüglich der Kreditqualität.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -304,20 +304,28 @@
      "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt."
     },
     "2026-12-15": {
+     "p": -2,
+     "namen": [
+      "Bankensektor",
+      "Marktbreite (S&P 500 vs. Equal Weight)"
+     ],
+     "rolle": "Wenn selbst defensive Konsumgüter und Banken einbrechen, gibt es für Anleger keinen sicheren Hafen am Aktienmarkt."
+    },
+    "2026-12-16": {
      "p": -1,
      "namen": [
-      "Bankensektor"
+      "US-Bankensektor"
      ],
-     "rolle": "Die andauernde Schwäche der Finanzwerte verdeutlicht den Druck auf den Gesamtmarkt und die Skepsis gegenüber der Konjunktur."
+     "rolle": "Wankende Banken belasten die Wall Street insgesamt und schüren Nervosität bezüglich der Kreditqualität."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 35,
+   "tage_anzahl": 36,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-16",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -327,7 +335,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Eine zu bearishe Ausgangslage könnte laut Morgan Stanley Raum für positive Überraschungen bieten.",
+   "rolle": "Ohne klare Panikverkäufe oder beherzte Käufer bleiben Intraday-Erholungen extrem anfällig für Abverkäufe.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -584,9 +592,17 @@
     "2026-12-15": {
      "p": 1,
      "namen": [
-      "Marktpositionierung und Hebel"
+      "Marktpositionierung und Hebel",
+      "Sentiment im KI-Sektor"
      ],
-     "rolle": "Eine zu bearishe Ausgangslage könnte laut Morgan Stanley Raum für positive Überraschungen bieten."
+     "rolle": "Extreme Stimmungstiefs können antizyklisch als Kontraindikator für eine bevorstehende Gegenbewegung fungieren."
+    },
+    "2026-12-16": {
+     "p": -1,
+     "namen": [
+      "Marktpsyche & Käuferstreik"
+     ],
+     "rolle": "Ohne klare Panikverkäufe oder beherzte Käufer bleiben Intraday-Erholungen extrem anfällig für Abverkäufe."
     }
    }
   },
@@ -1109,9 +1125,9 @@
   {
    "kategorie": "Sonstiges",
    "status": "bestaetigt",
-   "tage_anzahl": 29,
+   "tage_anzahl": 30,
    "erstmals": "2026-10-08",
-   "zuletzt": "2026-12-11",
+   "zuletzt": "2026-12-16",
    "name": "Tech-Investitionszyklus (CapEx)",
    "namen": [
     "Tech-Investitionszyklus (CapEx)",
@@ -1119,7 +1135,7 @@
     "Aktienrückkäufe",
     "US-Infrastrukturausfälle (IT Outages)"
    ],
-   "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate.",
+   "rolle": "Er betrachtet den Halbleiter-Rücksetzer als mittzyklische Korrektur mit Erholungspotenzial ab dem zweiten Quartal.",
    "tage": {
     "2026-10-08": {
      "p": 1,
@@ -1325,15 +1341,22 @@
       "Tech-Investitionszyklus (CapEx)"
      ],
      "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate."
+    },
+    "2026-12-16": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Er betrachtet den Halbleiter-Rücksetzer als mittzyklische Korrektur mit Erholungspotenzial ab dem zweiten Quartal."
     }
    }
   },
   {
    "kategorie": "Gewinnsaison",
    "status": "bestaetigt",
-   "tage_anzahl": 27,
+   "tage_anzahl": 29,
    "erstmals": "2026-10-05",
-   "zuletzt": "2026-12-14",
+   "zuletzt": "2026-12-16",
    "name": "Q3-Gewinnschätzungen",
    "namen": [
     "Q3-Gewinnschätzungen",
@@ -1343,7 +1366,7 @@
     "Forward-KGV & Gewinnschätzungen",
     "Gewinnerwartungen S&P 500"
    ],
-   "rolle": "Zu pessimistische Gewinnerwartungen bieten laut Morgan Stanley Raum für positive Überraschungen beim Testen der Tiefs.",
+   "rolle": "Kürzungen bei den Unternehmensgewinnen drohen zur fundamentalen Belastungsprobe für den Markt zu werden.",
    "tage": {
     "2026-10-05": {
      "p": 2,
@@ -1533,21 +1556,35 @@
       "Gewinnerwartungen S&P 500"
      ],
      "rolle": "Zu pessimistische Gewinnerwartungen bieten laut Morgan Stanley Raum für positive Überraschungen beim Testen der Tiefs."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "Gewinnschätzungen und Index-Kursziele"
+     ],
+     "rolle": "Herabgesetzte Gewinnaussichten und Kursziele belasten die Bewertungsmultiplikatoren zusätzlich."
+    },
+    "2026-12-16": {
+     "p": -1,
+     "namen": [
+      "S&P 500 Gewinnschätzungen"
+     ],
+     "rolle": "Kürzungen bei den Unternehmensgewinnen drohen zur fundamentalen Belastungsprobe für den Markt zu werden."
     }
    }
   },
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 27,
+   "tage_anzahl": 28,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-16",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen",
     "Globale Notenbankpolitik (EZB & BoJ)"
    ],
-   "rolle": "Die Furcht vor einem anhaltenden Zinserhöhungszyklus dominiert das Handelsgeschehen und belastet riskante Anlagen.",
+   "rolle": "Er hebt den Konflikt hervor, dass Notenbanker wie Bowman und Williams weiterhin an Zinsanhebungen festhalten wollen.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1733,11 +1770,230 @@
      "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
     },
     "2026-12-15": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht auf länger hohe Zinsen oder weitere Straffungen dämpft Hoffnungen auf eine baldige geldpolitische Lockerung spürbar."
+    },
+    "2026-12-16": {
      "p": -1,
      "namen": [
       "Fed-Zinserwartungen"
      ],
-     "rolle": "Die Furcht vor einem anhaltenden Zinserhöhungszyklus dominiert das Handelsgeschehen und belastet riskante Anlagen."
+     "rolle": "Er hebt den Konflikt hervor, dass Notenbanker wie Bowman und Williams weiterhin an Zinsanhebungen festhalten wollen."
+    }
+   }
+  },
+  {
+   "kategorie": "Saisonalität & Chart",
+   "status": "bestaetigt",
+   "tage_anzahl": 27,
+   "erstmals": "2026-10-02",
+   "zuletzt": "2026-12-16",
+   "name": "Q4-Saisonalität & Positionierung",
+   "namen": [
+    "Q4-Saisonalität & Positionierung",
+    "September-Indexentwicklung",
+    "Halbleiter-Index (SOX) 200-Tage-Linie",
+    "Charttechnik (200-Tage-Linie S&P 500)",
+    "Technische Überverkauftheit",
+    "200-Tage-Linie im S&P 500"
+   ],
+   "rolle": "Er sieht frappierende Parallelen zum Jahr 1998, wo auf einen Re-Test der Tiefs eine kräftige Rallye folgte.",
+   "tage": {
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historisch bietet das vierte Quartal nach bereinigten CTA-Positionen Rückenwind für Aktien."
+    },
+    "2026-10-05": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er sieht in der historischen Q4-Saisonalität ein starkes Argument für eine anstehende Erholungsphase am Aktienmarkt."
+    },
+    "2026-10-06": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "September-Indexentwicklung"
+     ],
+     "rolle": "Dient als oberflächlicher Benchmark, der über die Schwäche vieler Einzelwerte hinwegtäuscht."
+    },
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Muster deuten kurzfristig auf Rückschlagpotenzial von 3 bis 10 Prozent hin."
+    },
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Kombination aus bereinigter Markttechnik und historisch bullischem Schlussquartal begünstigt eine Erholung."
+    },
+    "2026-10-19": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Aus charttechnischer und historischer Sicht folgten auf derart ausgeprägte Abwärtsstrecken meist deutliche Gegenbewegungen."
+    },
+    "2026-10-23": {
+     "p": -1,
+     "namen": [
+      "Halbleiter-Index (SOX) 200-Tage-Linie"
+     ],
+     "rolle": "Ein Bruch dieser Schlüsselmarke würde das technische Bild für den gesamten Technologiesektor weiter eintrüben."
+    },
+    "2026-10-26": {
+     "p": -1,
+     "namen": [
+      "Charttechnik (200-Tage-Linie S&P 500)"
+     ],
+     "rolle": "Analystenhäuser wie BTIG und Morgan Stanley sehen charttechnisch weiteres Abwärtspotenzial auf die Sommertiefs, bevor eine Erholung einsetzen kann."
+    },
+    "2026-10-30": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Kombination aus überverkauften Chartmarken und saisonalem Rückenwind nach den Zwischenwahlen bietet eine Basis für eine Erholung."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Daten zeigen nach einem Machtwechsel im Kongress sechs bis zwölf Monate später durchweg Kursgewinne für den S&P 500."
+    },
+    "2026-11-05": {
+     "p": 1,
+     "namen": [
+      "Technische Überverkauftheit"
+     ],
+     "rolle": "Das extreme Ausmaß des Rückschlags eröffnet zumindest charttechnisch die Chance auf eine kurzfristige Gegenbewegung."
+    },
+    "2026-11-09": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die saisonal typische Stärke zum Jahresende treibt die Erwartung einer fortgesetzten Jahresendrallye an."
+    },
+    "2026-11-11": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Das historisch vorteilhafte saisonale Umfeld begünstigt Kursgewinne bis zum Jahresende."
+    },
+    "2026-11-12": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er geht trotz kurzfristiger Hürden weiterhin von einer Fortsetzung des Aufwärtstrends bis Jahresende aus."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "200-Tage-Linie im S&P 500"
+     ],
+     "rolle": "Das Erreichen technischer Kernunterstützungen nährt die Hoffnung auf eine Stabilisierung des Marktes."
+    },
+    "2026-11-19": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "Optionsverfall (OPEX)"
+     ],
+     "rolle": "Das immense Volumen vor dem Wochenende treibt kurzfristig die Kursschwankungen und Unsicherheit."
+    },
+    "2026-11-20": {
+     "p": -1,
+     "namen": [
+      "Optionsverfall & Negativ-Gamma",
+      "2018-Analogie & Korrekturtiefe"
+     ],
+     "rolle": "Historisch stoppten Korrekturen oft nahe der 20-Prozent-Marke, doch der Vergleich mit dem Spätjahr 2018 zeigt das Risiko einer längeren Schwächephase."
+    },
+    "2026-11-23": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Feiertagswoche zeichnet sich historisch betrachtet typischerweise durch freundliche Kurse aus."
+    },
+    "2026-11-24": {
+     "p": -1,
+     "namen": [
+      "Historische Folgetage nach starken Rally-Tagen"
+     ],
+     "rolle": "Er hebt hervor, dass auf extreme Kursexplosionen wie am Vortag statistisch fast immer Ernüchterung und Kursverluste folgen."
+    },
+    "2026-11-25": {
+     "p": 0,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "Charttechnik: Test der bisherigen Tiefs"
+     ],
+     "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
+    },
+    "2026-12-03": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Dezember-Saisonalität & Risiken"
+     ],
+     "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
+    },
+    "2026-12-14": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
+    },
+    "2026-12-16": {
+     "p": 0,
+     "namen": [
+      "Chartmuster 1998 & November-Tiefs"
+     ],
+     "rolle": "Er sieht frappierende Parallelen zum Jahr 1998, wo auf einen Re-Test der Tiefs eine kräftige Rallye folgte."
     }
    }
   },
@@ -1939,216 +2195,11 @@
    }
   },
   {
-   "kategorie": "Saisonalität & Chart",
-   "status": "bestaetigt",
-   "tage_anzahl": 26,
-   "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-14",
-   "name": "Q4-Saisonalität & Positionierung",
-   "namen": [
-    "Q4-Saisonalität & Positionierung",
-    "September-Indexentwicklung",
-    "Halbleiter-Index (SOX) 200-Tage-Linie",
-    "Charttechnik (200-Tage-Linie S&P 500)",
-    "Technische Überverkauftheit",
-    "200-Tage-Linie im S&P 500"
-   ],
-   "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie.",
-   "tage": {
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historisch bietet das vierte Quartal nach bereinigten CTA-Positionen Rückenwind für Aktien."
-    },
-    "2026-10-05": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er sieht in der historischen Q4-Saisonalität ein starkes Argument für eine anstehende Erholungsphase am Aktienmarkt."
-    },
-    "2026-10-06": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "September-Indexentwicklung"
-     ],
-     "rolle": "Dient als oberflächlicher Benchmark, der über die Schwäche vieler Einzelwerte hinwegtäuscht."
-    },
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Muster deuten kurzfristig auf Rückschlagpotenzial von 3 bis 10 Prozent hin."
-    },
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Kombination aus bereinigter Markttechnik und historisch bullischem Schlussquartal begünstigt eine Erholung."
-    },
-    "2026-10-19": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Aus charttechnischer und historischer Sicht folgten auf derart ausgeprägte Abwärtsstrecken meist deutliche Gegenbewegungen."
-    },
-    "2026-10-23": {
-     "p": -1,
-     "namen": [
-      "Halbleiter-Index (SOX) 200-Tage-Linie"
-     ],
-     "rolle": "Ein Bruch dieser Schlüsselmarke würde das technische Bild für den gesamten Technologiesektor weiter eintrüben."
-    },
-    "2026-10-26": {
-     "p": -1,
-     "namen": [
-      "Charttechnik (200-Tage-Linie S&P 500)"
-     ],
-     "rolle": "Analystenhäuser wie BTIG und Morgan Stanley sehen charttechnisch weiteres Abwärtspotenzial auf die Sommertiefs, bevor eine Erholung einsetzen kann."
-    },
-    "2026-10-30": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Kombination aus überverkauften Chartmarken und saisonalem Rückenwind nach den Zwischenwahlen bietet eine Basis für eine Erholung."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Daten zeigen nach einem Machtwechsel im Kongress sechs bis zwölf Monate später durchweg Kursgewinne für den S&P 500."
-    },
-    "2026-11-05": {
-     "p": 1,
-     "namen": [
-      "Technische Überverkauftheit"
-     ],
-     "rolle": "Das extreme Ausmaß des Rückschlags eröffnet zumindest charttechnisch die Chance auf eine kurzfristige Gegenbewegung."
-    },
-    "2026-11-09": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die saisonal typische Stärke zum Jahresende treibt die Erwartung einer fortgesetzten Jahresendrallye an."
-    },
-    "2026-11-11": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Das historisch vorteilhafte saisonale Umfeld begünstigt Kursgewinne bis zum Jahresende."
-    },
-    "2026-11-12": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er geht trotz kurzfristiger Hürden weiterhin von einer Fortsetzung des Aufwärtstrends bis Jahresende aus."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "200-Tage-Linie im S&P 500"
-     ],
-     "rolle": "Das Erreichen technischer Kernunterstützungen nährt die Hoffnung auf eine Stabilisierung des Marktes."
-    },
-    "2026-11-19": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "Optionsverfall (OPEX)"
-     ],
-     "rolle": "Das immense Volumen vor dem Wochenende treibt kurzfristig die Kursschwankungen und Unsicherheit."
-    },
-    "2026-11-20": {
-     "p": -1,
-     "namen": [
-      "Optionsverfall & Negativ-Gamma",
-      "2018-Analogie & Korrekturtiefe"
-     ],
-     "rolle": "Historisch stoppten Korrekturen oft nahe der 20-Prozent-Marke, doch der Vergleich mit dem Spätjahr 2018 zeigt das Risiko einer längeren Schwächephase."
-    },
-    "2026-11-23": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Feiertagswoche zeichnet sich historisch betrachtet typischerweise durch freundliche Kurse aus."
-    },
-    "2026-11-24": {
-     "p": -1,
-     "namen": [
-      "Historische Folgetage nach starken Rally-Tagen"
-     ],
-     "rolle": "Er hebt hervor, dass auf extreme Kursexplosionen wie am Vortag statistisch fast immer Ernüchterung und Kursverluste folgen."
-    },
-    "2026-11-25": {
-     "p": 0,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "Charttechnik: Test der bisherigen Tiefs"
-     ],
-     "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung."
-    },
-    "2026-11-30": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
-    },
-    "2026-12-03": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
-    },
-    "2026-12-04": {
-     "p": -1,
-     "namen": [
-      "Dezember-Saisonalität & Risiken"
-     ],
-     "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
-    },
-    "2026-12-10": {
-     "p": -2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
-    },
-    "2026-12-14": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
-    }
-   }
-  },
-  {
    "kategorie": "Politik & Zölle",
    "status": "bestaetigt",
-   "tage_anzahl": 21,
+   "tage_anzahl": 22,
    "erstmals": "2026-10-07",
-   "zuletzt": "2026-12-14",
+   "zuletzt": "2026-12-15",
    "name": "US-Zollpolitik & Schuldenpläne",
    "namen": [
     "US-Zollpolitik & Schuldenpläne",
@@ -2158,7 +2209,7 @@
     "US-Wahlen / Midterms",
     "US-Wahlergebnis & Machtverhältnisse"
    ],
-   "rolle": "Politische Manöver um Zölle und Steuern erzeugen anhaltende Unsicherheit für die US-Wirtschaft.",
+   "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen.",
    "tage": {
     "2026-10-07": {
      "p": -1,
@@ -2311,6 +2362,174 @@
       "US-Zollpolitik & Schuldenpläne"
      ],
      "rolle": "Politische Manöver um Zölle und Steuern erzeugen anhaltende Unsicherheit für die US-Wirtschaft."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen."
+    }
+   }
+  },
+  {
+   "kategorie": "Konjunktur",
+   "status": "bestaetigt",
+   "tage_anzahl": 20,
+   "erstmals": "2026-10-01",
+   "zuletzt": "2026-12-16",
+   "name": "Industrie- und Exportdaten (Asien & USA)",
+   "namen": [
+    "Industrie- und Exportdaten (Asien & USA)",
+    "Atlanta-Fed GDPNow-Indikator",
+    "Atlanta-Fed-GDPNow-Schätzung",
+    "Konjunktur & Kapitalverfügbarkeit",
+    "US-Einzelhandelsumsätze",
+    "Atlanta Fed GDPNow"
+   ],
+   "rolle": "Die nachlassende Wachstumsdynamik verstärkt die Sorgen vor einer Rezessionsabkühlung.",
+   "tage": {
+    "2026-10-01": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Eine robuste Wirtschaft stützt zwar die Umsätze, hält aber auch den Zinsdruck hoch."
+    },
+    "2026-10-05": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Die anstehenden Daten entscheiden kurzfristig über die Richtung des Handelstages."
+    },
+    "2026-10-06": {
+     "p": -1,
+     "namen": [
+      "Atlanta-Fed GDPNow-Indikator"
+     ],
+     "rolle": "Der Rückgang illustriert die abkühlende Wirtschaftsdynamik infolge des restriktiven Zinsniveaus."
+    },
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "Atlanta-Fed-GDPNow-Schätzung"
+     ],
+     "rolle": "Der spürbare Rückgang signalisiert eine nachlassende Wachstumsdynamik im laufenden Quartal."
+    },
+    "2026-10-08": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)",
+      "Konjunktur & Kapitalverfügbarkeit"
+     ],
+     "rolle": "Wenn Kapital nur in eine Nische fließt, schwächt dies die breite wirtschaftliche Entwicklung."
+    },
+    "2026-10-13": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Als historischer Frühindikator für das Gewinnwachstum des S&P 500 deutet dieser Anstieg auf eine robuste Tech-Nachfrage hin."
+    },
+    "2026-10-15": {
+     "p": -1,
+     "namen": [
+      "US-Einzelhandelsumsätze"
+     ],
+     "rolle": "Nachlassende Konsumlaune droht die US-Konjunktur im Zusammenspiel mit gestrafften Finanzierungsbedingungen abzuwürgen."
+    },
+    "2026-10-20": {
+     "p": -2,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Er sieht darin ein Warnsignal, dass die hohen Zinsen und Finanzierungskosten die US-Wirtschaft ausbremsen."
+    },
+    "2026-10-22": {
+     "p": -1,
+     "namen": [
+      "Atlanta Fed GDPNow"
+     ],
+     "rolle": "Wachsende Sorgen vor einer wirtschaftlichen Flaute drücken einerseits auf die Zinsen, dämpfen aber die Konjunkturzuversicht."
+    },
+    "2026-10-28": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Der Rückgang der Konjunkturschätzungen signalisiert eine spürbare Abkühlung der US-Wirtschaft infolge der straffen Geldpolitik."
+    },
+    "2026-11-02": {
+     "p": 1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Robuste Daten aus dem Industriesektor stützen traditionelle Substanz- und Qualitätswerte."
+    },
+    "2026-11-03": {
+     "p": -1,
+     "namen": [
+      "US-Kreditnachfrage (Loan Officer Survey)"
+     ],
+     "rolle": "Die nachlassende Bereitschaft zur Kreditaufnahme signalisiert konjunkturelle Abkühlung und bremst das Wirtschaftswachstum."
+    },
+    "2026-11-13": {
+     "p": -1,
+     "namen": [
+      "US-Immobilienmarkt"
+     ],
+     "rolle": "Die mangelnde Erschwinglichkeit und hohe Zinsen bremsen den US-Immobiliensektor spürbar aus."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "US-Einzelhandelsdaten"
+     ],
+     "rolle": "Ein widerstandsfähiger US-Konsument hält die konjunkturelle Basis stabil."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "Einkaufsmanagerindex (Flash PMI)"
+     ],
+     "rolle": "Nachlassende Inflationsdaten und abkühlende Dynamik nähren Hoffnungen auf eine Beruhigung der Zinsfront."
+    },
+    "2026-11-24": {
+     "p": -1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Schwächere Einkaufsmanagerindizes deuten auf einen nachlassenden Schwung der US-Wirtschaft hin."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Konsumausgaben (Black Friday)"
+     ],
+     "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
+    },
+    "2026-12-09": {
+     "p": 0,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)",
+      "US-Konsumausgaben"
+     ],
+     "rolle": "Die anhaltende Konsumfreude bildet das wichtigste Fundament gegen einen abrupten Wirtschaftseinbruch."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "US-Rezessionsrisiko"
+     ],
+     "rolle": "Die wachsende Sorge vor einer Konjunkturabkühlung führt zu spürbarer Zurückhaltung am Markt."
+    },
+    "2026-12-16": {
+     "p": -1,
+     "namen": [
+      "Globale Einkaufsmanagerindizes (PMIs)"
+     ],
+     "rolle": "Die nachlassende Wachstumsdynamik verstärkt die Sorgen vor einer Rezessionsabkühlung."
     }
    }
   },
@@ -2459,153 +2678,6 @@
       "Inflationsdynamik"
      ],
      "rolle": "Die hartnäckige Kernrate schürt Sorgen, dass die Inflation trotz sinkender Energiepreise hoch bleibt und nimmt den Märkten den Schwung."
-    }
-   }
-  },
-  {
-   "kategorie": "Konjunktur",
-   "status": "bestaetigt",
-   "tage_anzahl": 18,
-   "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-09",
-   "name": "Industrie- und Exportdaten (Asien & USA)",
-   "namen": [
-    "Industrie- und Exportdaten (Asien & USA)",
-    "Atlanta-Fed GDPNow-Indikator",
-    "Atlanta-Fed-GDPNow-Schätzung",
-    "Konjunktur & Kapitalverfügbarkeit",
-    "US-Einzelhandelsumsätze",
-    "Atlanta Fed GDPNow"
-   ],
-   "rolle": "Die anhaltende Konsumfreude bildet das wichtigste Fundament gegen einen abrupten Wirtschaftseinbruch.",
-   "tage": {
-    "2026-10-01": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Eine robuste Wirtschaft stützt zwar die Umsätze, hält aber auch den Zinsdruck hoch."
-    },
-    "2026-10-05": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Die anstehenden Daten entscheiden kurzfristig über die Richtung des Handelstages."
-    },
-    "2026-10-06": {
-     "p": -1,
-     "namen": [
-      "Atlanta-Fed GDPNow-Indikator"
-     ],
-     "rolle": "Der Rückgang illustriert die abkühlende Wirtschaftsdynamik infolge des restriktiven Zinsniveaus."
-    },
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "Atlanta-Fed-GDPNow-Schätzung"
-     ],
-     "rolle": "Der spürbare Rückgang signalisiert eine nachlassende Wachstumsdynamik im laufenden Quartal."
-    },
-    "2026-10-08": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)",
-      "Konjunktur & Kapitalverfügbarkeit"
-     ],
-     "rolle": "Wenn Kapital nur in eine Nische fließt, schwächt dies die breite wirtschaftliche Entwicklung."
-    },
-    "2026-10-13": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Als historischer Frühindikator für das Gewinnwachstum des S&P 500 deutet dieser Anstieg auf eine robuste Tech-Nachfrage hin."
-    },
-    "2026-10-15": {
-     "p": -1,
-     "namen": [
-      "US-Einzelhandelsumsätze"
-     ],
-     "rolle": "Nachlassende Konsumlaune droht die US-Konjunktur im Zusammenspiel mit gestrafften Finanzierungsbedingungen abzuwürgen."
-    },
-    "2026-10-20": {
-     "p": -2,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Er sieht darin ein Warnsignal, dass die hohen Zinsen und Finanzierungskosten die US-Wirtschaft ausbremsen."
-    },
-    "2026-10-22": {
-     "p": -1,
-     "namen": [
-      "Atlanta Fed GDPNow"
-     ],
-     "rolle": "Wachsende Sorgen vor einer wirtschaftlichen Flaute drücken einerseits auf die Zinsen, dämpfen aber die Konjunkturzuversicht."
-    },
-    "2026-10-28": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Der Rückgang der Konjunkturschätzungen signalisiert eine spürbare Abkühlung der US-Wirtschaft infolge der straffen Geldpolitik."
-    },
-    "2026-11-02": {
-     "p": 1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Robuste Daten aus dem Industriesektor stützen traditionelle Substanz- und Qualitätswerte."
-    },
-    "2026-11-03": {
-     "p": -1,
-     "namen": [
-      "US-Kreditnachfrage (Loan Officer Survey)"
-     ],
-     "rolle": "Die nachlassende Bereitschaft zur Kreditaufnahme signalisiert konjunkturelle Abkühlung und bremst das Wirtschaftswachstum."
-    },
-    "2026-11-13": {
-     "p": -1,
-     "namen": [
-      "US-Immobilienmarkt"
-     ],
-     "rolle": "Die mangelnde Erschwinglichkeit und hohe Zinsen bremsen den US-Immobiliensektor spürbar aus."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "US-Einzelhandelsdaten"
-     ],
-     "rolle": "Ein widerstandsfähiger US-Konsument hält die konjunkturelle Basis stabil."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "Einkaufsmanagerindex (Flash PMI)"
-     ],
-     "rolle": "Nachlassende Inflationsdaten und abkühlende Dynamik nähren Hoffnungen auf eine Beruhigung der Zinsfront."
-    },
-    "2026-11-24": {
-     "p": -1,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)"
-     ],
-     "rolle": "Schwächere Einkaufsmanagerindizes deuten auf einen nachlassenden Schwung der US-Wirtschaft hin."
-    },
-    "2026-11-30": {
-     "p": 1,
-     "namen": [
-      "Konsumausgaben (Black Friday)"
-     ],
-     "rolle": "Die robusten Konsumdaten belegen, dass die Verbraucher trotz hoher Lebenshaltungskosten kaufkräftig bleiben."
-    },
-    "2026-12-09": {
-     "p": 0,
-     "namen": [
-      "Industrie- und Exportdaten (Asien & USA)",
-      "US-Konsumausgaben"
-     ],
-     "rolle": "Die anhaltende Konsumfreude bildet das wichtigste Fundament gegen einen abrupten Wirtschaftseinbruch."
     }
    }
   },
