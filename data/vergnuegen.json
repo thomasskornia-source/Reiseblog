@@ -844,30 +844,6 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-0bc6a9c4c3",
-  "lat": 48.1369,
-  "lon": 11.56204,
-  "rubrik": "events",
-  "titel": "Drei Haselnüsse für Aschenbrödel",
-  "ort": "Deutsches Theater",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "2026-12-13",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bühnenadaption des beliebten Märchenklassikers zur Weihnachtszeit im Deutschen Theater.",
-  "tags": [
-   "Kultur",
-   "Abends",
-   "Familie"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
   "id": "events-3f02c20d9a",
   "lat": 48.16479,
   "lon": 11.54715,
@@ -980,30 +956,6 @@
    "Märkte"
   ],
   "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-c23de6cf3f",
-  "lat": 48.1369,
-  "lon": 11.56204,
-  "rubrik": "events",
-  "titel": "Drei Haselnüsse für Aschenbrödel",
-  "ort": "Deutsches Theater",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "2026-12-13",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Die märchenhafte Bühnenfassung der berühmten Wintergeschichte zur Adventszeit im Deutschen Theater.",
-  "tags": [
-   "Kultur",
-   "Familie",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-11"
@@ -1170,30 +1122,6 @@
   "stand": "2026-12-12"
  },
  {
-  "id": "events-0b44205af8",
-  "lat": 48.1369,
-  "lon": 11.56204,
-  "rubrik": "events",
-  "titel": "Drei Haselnüsse für Aschenbrödel",
-  "ort": "Deutsches Theater",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "2026-12-13",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bühnenfassung des beliebten Märchenklassikers rund um Liebe, Gerechtigkeit und winterliche Zauberkraft.",
-  "tags": [
-   "Familie",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-12"
- },
- {
   "id": "events-e4bfc2479b",
   "rubrik": "events",
   "titel": "Galapiat Cirque - MAD IN FINLAND",
@@ -1213,50 +1141,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-12"
- },
- {
-  "id": "events-6375aabe52",
-  "rubrik": "events",
-  "titel": "Biedermann und die Brandstifter",
-  "ort": "Cuvilliéstheater",
-  "adresse": "",
-  "datum": "2026-12-13",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "21 bis 64 €",
-  "dauer": "90 Min.",
-  "kurz": "Max Frischs bitterböse Parabel über Verdrängung und Opportunismus: Ein Unternehmer beherbergt Brandstifter und liefert ihnen selbst Streichhölzer aus.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-f3ba91f3db",
-  "lat": 48.14498,
-  "lon": 11.52197,
-  "rubrik": "events",
-  "titel": "Self Deception & Ankor",
-  "ort": "Backstage",
-  "adresse": "Reitknechtstr. 6, 80639 München",
-  "datum": "2026-12-13",
-  "datum_bis": "2026-12-13",
-  "zeit": "19:00",
-  "preis": "",
-  "dauer": "4 Std.",
-  "kurz": "Die beiden Rock- und Metal-Bands Self Deception und Ankor treten live im Backstage auf.",
-  "tags": [
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Backstage München (Konzerte)",
-  "url": "https://www.muenchen.de/veranstaltungen/veranstaltungsorte/backstage",
-  "stand": "2026-12-13"
  },
  {
   "id": "events-522fa3bc74",
@@ -2745,19 +2629,99 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-1acee99fd6",
+  "id": "tv-fe388d1ba7",
   "rubrik": "tv",
-  "titel": "Wir singen! vor acht (3/7)",
-  "ort": "Das Erste",
+  "titel": "Bares für Rares XXL",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große Abendausgabe der beliebten Trödel- und Antiquitätenshow (Ratgeber, 90 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-16",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-b5a9dcc986",
+  "rubrik": "tv",
+  "titel": "Die besten Sommersport-Momente 2026",
+  "ort": "ZDF",
   "adresse": "",
   "datum": "2026-12-16",
   "datum_bis": "",
   "zeit": "19:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Kurze Gesangsshow im Vorabendprogramm des Ersten vor der Tagesschau. Programm kann sich ändern.",
+  "kurz": "Rückblick auf die herausragenden sportlichen Höhepunkte und Ereignisse des Sommers 2026. Programm kann sich ändern.",
   "tags": [
    "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-16",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-d06602e808",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Das grüne Labyrinth",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdoku über die artenreiche Tierwelt in den dichten Wäldern und Landschaften der Philippinen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-c326dc345f",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Zwischen Riff und Regenwald",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über die faszinierende Tier- und Pflanzenwelt der Philippinen vom Korallenriff bis zum Regenwald. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-3f0815522e",
+  "rubrik": "tv",
+  "titel": "Plusminus",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Wirtschaftsmagazin im Ersten mit Recherchen zu aktuellen Verbraucher- und Finanzthemen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
   ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
@@ -2785,103 +2749,23 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-3f0815522e",
+  "id": "tv-1acee99fd6",
   "rubrik": "tv",
-  "titel": "Plusminus",
+  "titel": "Wir singen! vor acht (3/7)",
   "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Wirtschaftsmagazin im Ersten mit Recherchen zu aktuellen Verbraucher- und Finanzthemen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-16",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-c326dc345f",
-  "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Zwischen Riff und Regenwald",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über die faszinierende Tier- und Pflanzenwelt der Philippinen vom Korallenriff bis zum Regenwald. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-16",
-  "thema": "NDR"
- },
- {
-  "id": "tv-d06602e808",
-  "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Das grüne Labyrinth",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdoku über die artenreiche Tierwelt in den dichten Wäldern und Landschaften der Philippinen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-16",
-  "thema": "NDR"
- },
- {
-  "id": "tv-b5a9dcc986",
-  "rubrik": "tv",
-  "titel": "Die besten Sommersport-Momente 2026",
-  "ort": "ZDF",
   "adresse": "",
   "datum": "2026-12-16",
   "datum_bis": "",
   "zeit": "19:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Rückblick auf die herausragenden sportlichen Höhepunkte und Ereignisse des Sommers 2026. Programm kann sich ändern.",
+  "kurz": "Kurze Gesangsshow im Vorabendprogramm des Ersten vor der Tagesschau. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "url": "https://www.daserste.de/",
   "stand": "2026-12-16",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-fe388d1ba7",
-  "rubrik": "tv",
-  "titel": "Bares für Rares XXL",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Große Abendausgabe der beliebten Trödel- und Antiquitätenshow (Ratgeber, 90 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-16",
-  "thema": "ZDF"
+  "thema": "Das Erste"
  }
 ]
