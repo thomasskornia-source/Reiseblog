@@ -61,21 +61,3 @@ gemini-flash-latest: HTTP 503 {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
-Werte aus: eJS2fYMI53E Cyber-Angst treibt Milliarden. Cloudflare profitiert. Oracle fest nach Zahlen. 2026-12-15 opening
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Score -25 Pfeil runter (125317 Tokens)
