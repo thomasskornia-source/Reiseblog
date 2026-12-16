@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-15",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,19 +8,19 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 39,
+   "tage_anzahl": 40,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-14",
+   "zuletzt": "2026-12-15",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
+    "Bankensektor",
     "Marktbreite",
     "Tech-Sektor & KI",
     "Sektorale Kapitalallokation & CapEx-Konzentration",
-    "Sektorrotation in Value- und Standardwerte",
-    "Tech- und KI-Sektor"
+    "Sektorrotation in Value- und Standardwerte"
    ],
-   "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt.",
+   "rolle": "Die andauernde Schwäche der Finanzwerte verdeutlicht den Druck auf den Gesamtmarkt und die Skepsis gegenüber der Konjunktur.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -302,6 +302,291 @@
       "Bankensektor als Marktindikator"
      ],
      "rolle": "Ein unter Druck geratener Bankensektor gilt historisch als schlechtes Vorzeichen für den breiten Gesamtmarkt."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "Bankensektor"
+     ],
+     "rolle": "Die andauernde Schwäche der Finanzwerte verdeutlicht den Druck auf den Gesamtmarkt und die Skepsis gegenüber der Konjunktur."
+    }
+   }
+  },
+  {
+   "kategorie": "Stimmung & Volatilität",
+   "status": "bestaetigt",
+   "tage_anzahl": 35,
+   "erstmals": "2026-10-01",
+   "zuletzt": "2026-12-15",
+   "name": "Marktpositionierung und Hebel",
+   "namen": [
+    "Marktpositionierung und Hebel",
+    "VIX (Volatilitätsindex)",
+    "Volatilitätsindex (VIX)",
+    "Anleihevolatilität (MOVE-Index)",
+    "Anlegerstimmung & Depotrealität",
+    "MOVE-Index"
+   ],
+   "rolle": "Eine zu bearishe Ausgangslage könnte laut Morgan Stanley Raum für positive Überraschungen bieten.",
+   "tage": {
+    "2026-10-01": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Ein bereinigter Markt und niedrigere Bewertungen bieten eine bessere Ausgangsbasis für das vierte Quartal."
+    },
+    "2026-10-05": {
+     "p": -1,
+     "namen": [
+      "Anleihevolatilität (MOVE-Index)"
+     ],
+     "rolle": "Eine hohe Schwankungsbreite am Rentenmarkt signalisiert anhaltende Nervosität und muss sich für eine tragfähige Rally erst beruhigen."
+    },
+    "2026-10-06": {
+     "p": -1,
+     "namen": [
+      "Anlegerstimmung & Depotrealität"
+     ],
+     "rolle": "Beschreibt die Frustration der Anleger, die an der Indexrallye nicht in der Breite teilhaben."
+    },
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Eine nachlassende Schwankungsbreite am Rentenmarkt ist für ihn die Grundvoraussetzung für stabilere Aktienmärkte."
+    },
+    "2026-10-09": {
+     "p": 1,
+     "namen": [
+      "MOVE-Index"
+     ],
+     "rolle": "Eine abnehmende Anleihe-Volatilität erhöht die Stabilität an den Finanzmärkten insgesamt."
+    },
+    "2026-10-16": {
+     "p": 1,
+     "namen": [
+      "MOVE-Index (Anleihevolatilität)"
+     ],
+     "rolle": "Eine nachlassende Nervosität am Zinsmarkt sorgt für ein stabileres Gesamtumfeld an den Finanzmärkten."
+    },
+    "2026-10-19": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Hohe Fremdkapitalhebel und Derivatepositionen haben die Abwärtsdynamik im Tech-Sektor abrupt verstärkt."
+    },
+    "2026-10-20": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Der Rückzug aus Tech-Aktien in US-Staatsanleihen zeigt die anhaltende Verunsicherung der Investoren."
+    },
+    "2026-10-22": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Das gleichzeitige Auflösen der Long-Positionen in KI und Short-Positionen in US-Staatsanleihen löst heftige Verwerfungen aus."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Liquidität & Financial Conditions"
+     ],
+     "rolle": "Eine Straffung der Finanzierungsbedingungen limitiert die kurzfristige Erholungsfähigkeit der Aktienindizes."
+    },
+    "2026-10-28": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die erratische Nachrichtenlage sorgt für Verunsicherung und kurzfristige Positionsanpassungen."
+    },
+    "2026-10-29": {
+     "p": -2,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die hohe Verwundbarkeit der Anleger führt dazu, dass selbst kleinere Verfehlungen mit zweistelligen Kursverlusten abgestraft werden."
+    },
+    "2026-10-30": {
+     "p": 1,
+     "namen": [
+      "Marktpsychologie und Angst",
+      "Marktpositionierung und Hebel",
+      "VIX (Volatilitätsindex)"
+     ],
+     "rolle": "Das Nachlassen der Volatilität im Tagesverlauf deutet darauf hin, dass die akute Panik im Markt wieder nachlässt."
+    },
+    "2026-11-02": {
+     "p": 0,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Für ein nachhaltiges Tief fehlt laut Morgan Stanley noch ein finales Stimmungstief oder das Erreichen technischer Zielmarken."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Systematische Trendfolger geraten durch den Kurssprung unter Zugzwang und treiben die Kurse weiter nach oben."
+    },
+    "2026-11-05": {
+     "p": -2,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Cboe Volatility Index (VIX)"
+     ],
+     "rolle": "Der historische Anstieg des Angstbarometers signalisiert akute Panik im Markt."
+    },
+    "2026-11-06": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Nach dem massiven VIX-Sprung am Vortag bietet das überverkaufte Marktniveau Raum für eine technische Gegenbewegung."
+    },
+    "2026-11-09": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Der dramatische Rückgang der Volatilität bestätigt das Ende der Panikverkäufe und öffnet Raum für eine Erholungsrallye."
+    },
+    "2026-11-11": {
+     "p": 2,
+     "namen": [
+      "Volatilitätsindex (VIX)",
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Hedgefonds haben Risiken reduziert und müssen nun bei Kursanstiegen dem Markt hinterherlaufen."
+    },
+    "2026-11-13": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die extrem hohe Short-Positionierung fungiert als klassischer Kontraindikator, der bei positiven Impulsen Eindeckungsrallys auslösen kann."
+    },
+    "2026-11-16": {
+     "p": 0,
+     "namen": [
+      "Marktvolatilität & Tagesschwankungen",
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Ein extrem negatives Sentiment und bereinigte Positionierungen signalisieren für ihn oft das nahende Ende einer Korrekturphase."
+    },
+    "2026-11-17": {
+     "p": 0,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Anlegerstimmung im Tech-Sektor"
+     ],
+     "rolle": "Die verhaltene Reaktion zeigt, dass politische Risiken die fundamentale Stärke derzeit überschatten."
+    },
+    "2026-11-18": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Volatilitätsindex (VIX)"
+     ],
+     "rolle": "Der Rückgang der Volatilität trotz nervöser Indizes ist für ihn ein erstes positives Entspannungssignal."
+    },
+    "2026-11-19": {
+     "p": -2,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "VIX (Volatilitätsindex)"
+     ],
+     "rolle": "Der sprunghafte Anstieg der Volatilität signalisiert zunehmende Nervosität und zwingt systematische Strategien zum Risikoabbau."
+    },
+    "2026-11-20": {
+     "p": -2,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Sentiment (Fear & Greed)",
+      "Volatilitätsindex (VIX)",
+      "CNN Fear & Greed Index"
+     ],
+     "rolle": "Eine derart ausgeprägte Hoffnungslosigkeit und Panik dient antizyklisch oft als Signal für eine nahende Gegenbewegung."
+    },
+    "2026-11-23": {
+     "p": 2,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Der Einbruch der Volatilität und die extrem pessimistische Vorab-Positionierung lösen panikartige Zukäufe aus."
+    },
+    "2026-11-24": {
+     "p": -2,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Er betont, dass die Stimmung im Technologiesektor am Boden liegt und Kursgewinne sofort für Notverkäufe genutzt werden."
+    },
+    "2026-11-25": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "VIX (Volatilitätsindex)"
+     ],
+     "rolle": "Die Rückkehr institutioneller Investoren auf die Käuferseite nimmt den extremen Verkaufsdruck aus dem Markt."
+    },
+    "2026-12-01": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Marktpsychologie und Nervosität"
+     ],
+     "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben."
+    },
+    "2026-12-14": {
+     "p": -3,
+     "namen": [
+      "Marktpositionierung und Hebel",
+      "Marktliquidität & Dealer Gamma"
+     ],
+     "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt."
+    },
+    "2026-12-15": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Eine zu bearishe Ausgangslage könnte laut Morgan Stanley Raum für positive Überraschungen bieten."
     }
    }
   },
@@ -570,287 +855,16 @@
    }
   },
   {
-   "kategorie": "Stimmung & Volatilität",
+   "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
    "tage_anzahl": 34,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-14",
-   "name": "Marktpositionierung und Hebel",
-   "namen": [
-    "Marktpositionierung und Hebel",
-    "VIX (Volatilitätsindex)",
-    "Volatilitätsindex (VIX)",
-    "Anleihevolatilität (MOVE-Index)",
-    "Anlegerstimmung & Depotrealität",
-    "MOVE-Index"
-   ],
-   "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt.",
-   "tage": {
-    "2026-10-01": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Ein bereinigter Markt und niedrigere Bewertungen bieten eine bessere Ausgangsbasis für das vierte Quartal."
-    },
-    "2026-10-05": {
-     "p": -1,
-     "namen": [
-      "Anleihevolatilität (MOVE-Index)"
-     ],
-     "rolle": "Eine hohe Schwankungsbreite am Rentenmarkt signalisiert anhaltende Nervosität und muss sich für eine tragfähige Rally erst beruhigen."
-    },
-    "2026-10-06": {
-     "p": -1,
-     "namen": [
-      "Anlegerstimmung & Depotrealität"
-     ],
-     "rolle": "Beschreibt die Frustration der Anleger, die an der Indexrallye nicht in der Breite teilhaben."
-    },
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Eine nachlassende Schwankungsbreite am Rentenmarkt ist für ihn die Grundvoraussetzung für stabilere Aktienmärkte."
-    },
-    "2026-10-09": {
-     "p": 1,
-     "namen": [
-      "MOVE-Index"
-     ],
-     "rolle": "Eine abnehmende Anleihe-Volatilität erhöht die Stabilität an den Finanzmärkten insgesamt."
-    },
-    "2026-10-16": {
-     "p": 1,
-     "namen": [
-      "MOVE-Index (Anleihevolatilität)"
-     ],
-     "rolle": "Eine nachlassende Nervosität am Zinsmarkt sorgt für ein stabileres Gesamtumfeld an den Finanzmärkten."
-    },
-    "2026-10-19": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Hohe Fremdkapitalhebel und Derivatepositionen haben die Abwärtsdynamik im Tech-Sektor abrupt verstärkt."
-    },
-    "2026-10-20": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Der Rückzug aus Tech-Aktien in US-Staatsanleihen zeigt die anhaltende Verunsicherung der Investoren."
-    },
-    "2026-10-22": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Das gleichzeitige Auflösen der Long-Positionen in KI und Short-Positionen in US-Staatsanleihen löst heftige Verwerfungen aus."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Liquidität & Financial Conditions"
-     ],
-     "rolle": "Eine Straffung der Finanzierungsbedingungen limitiert die kurzfristige Erholungsfähigkeit der Aktienindizes."
-    },
-    "2026-10-28": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die erratische Nachrichtenlage sorgt für Verunsicherung und kurzfristige Positionsanpassungen."
-    },
-    "2026-10-29": {
-     "p": -2,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die hohe Verwundbarkeit der Anleger führt dazu, dass selbst kleinere Verfehlungen mit zweistelligen Kursverlusten abgestraft werden."
-    },
-    "2026-10-30": {
-     "p": 1,
-     "namen": [
-      "Marktpsychologie und Angst",
-      "Marktpositionierung und Hebel",
-      "VIX (Volatilitätsindex)"
-     ],
-     "rolle": "Das Nachlassen der Volatilität im Tagesverlauf deutet darauf hin, dass die akute Panik im Markt wieder nachlässt."
-    },
-    "2026-11-02": {
-     "p": 0,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Für ein nachhaltiges Tief fehlt laut Morgan Stanley noch ein finales Stimmungstief oder das Erreichen technischer Zielmarken."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Systematische Trendfolger geraten durch den Kurssprung unter Zugzwang und treiben die Kurse weiter nach oben."
-    },
-    "2026-11-05": {
-     "p": -2,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Cboe Volatility Index (VIX)"
-     ],
-     "rolle": "Der historische Anstieg des Angstbarometers signalisiert akute Panik im Markt."
-    },
-    "2026-11-06": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Nach dem massiven VIX-Sprung am Vortag bietet das überverkaufte Marktniveau Raum für eine technische Gegenbewegung."
-    },
-    "2026-11-09": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Der dramatische Rückgang der Volatilität bestätigt das Ende der Panikverkäufe und öffnet Raum für eine Erholungsrallye."
-    },
-    "2026-11-11": {
-     "p": 2,
-     "namen": [
-      "Volatilitätsindex (VIX)",
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Hedgefonds haben Risiken reduziert und müssen nun bei Kursanstiegen dem Markt hinterherlaufen."
-    },
-    "2026-11-13": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die extrem hohe Short-Positionierung fungiert als klassischer Kontraindikator, der bei positiven Impulsen Eindeckungsrallys auslösen kann."
-    },
-    "2026-11-16": {
-     "p": 0,
-     "namen": [
-      "Marktvolatilität & Tagesschwankungen",
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Ein extrem negatives Sentiment und bereinigte Positionierungen signalisieren für ihn oft das nahende Ende einer Korrekturphase."
-    },
-    "2026-11-17": {
-     "p": 0,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Anlegerstimmung im Tech-Sektor"
-     ],
-     "rolle": "Die verhaltene Reaktion zeigt, dass politische Risiken die fundamentale Stärke derzeit überschatten."
-    },
-    "2026-11-18": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Volatilitätsindex (VIX)"
-     ],
-     "rolle": "Der Rückgang der Volatilität trotz nervöser Indizes ist für ihn ein erstes positives Entspannungssignal."
-    },
-    "2026-11-19": {
-     "p": -2,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "VIX (Volatilitätsindex)"
-     ],
-     "rolle": "Der sprunghafte Anstieg der Volatilität signalisiert zunehmende Nervosität und zwingt systematische Strategien zum Risikoabbau."
-    },
-    "2026-11-20": {
-     "p": -2,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Sentiment (Fear & Greed)",
-      "Volatilitätsindex (VIX)",
-      "CNN Fear & Greed Index"
-     ],
-     "rolle": "Eine derart ausgeprägte Hoffnungslosigkeit und Panik dient antizyklisch oft als Signal für eine nahende Gegenbewegung."
-    },
-    "2026-11-23": {
-     "p": 2,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Der Einbruch der Volatilität und die extrem pessimistische Vorab-Positionierung lösen panikartige Zukäufe aus."
-    },
-    "2026-11-24": {
-     "p": -2,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Er betont, dass die Stimmung im Technologiesektor am Boden liegt und Kursgewinne sofort für Notverkäufe genutzt werden."
-    },
-    "2026-11-25": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "VIX (Volatilitätsindex)"
-     ],
-     "rolle": "Die Rückkehr institutioneller Investoren auf die Käuferseite nimmt den extremen Verkaufsdruck aus dem Markt."
-    },
-    "2026-12-01": {
-     "p": 1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die stark bereinigte institutionelle Positionierung nimmt Abwärtsdruck aus dem Markt und schafft Raum für konträre Kursgewinne."
-    },
-    "2026-12-04": {
-     "p": -1,
-     "namen": [
-      "Marktpsychologie und Nervosität"
-     ],
-     "rolle": "Die ständigen negativen Schlagzeilen verhindern eine nachhaltige Erholung und treiben Anleger in eine defensive Haltung."
-    },
-    "2026-12-09": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Zu hohe Risikobereitschaft und Hebel führen bei Gegenwind zu schmerzhaften Bereinigungen."
-    },
-    "2026-12-10": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die sprunghaft steigende Volatilität zeigt die zunehmende Verunsicherung und Panik unter den Marktteilnehmern."
-    },
-    "2026-12-11": {
-     "p": -1,
-     "namen": [
-      "Marktpositionierung und Hebel"
-     ],
-     "rolle": "Die Anleger zeigen vor dem Wochenende keinerlei Risikobereitschaft und haben das Börsenjahr weitgehend abgeschrieben."
-    },
-    "2026-12-14": {
-     "p": -3,
-     "namen": [
-      "Marktpositionierung und Hebel",
-      "Marktliquidität & Dealer Gamma"
-     ],
-     "rolle": "Market Maker müssen trendverstärkend in die Kursschwäche hinein verkaufen, was die Volatilität schürt."
-    }
-   }
-  },
-  {
-   "kategorie": "Anleihen & Renditen",
-   "status": "bestaetigt",
-   "tage_anzahl": 33,
-   "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-11",
+   "zuletzt": "2026-12-15",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Trotz sinkender Staatsanleiherenditen sorgt der zunehmende Stress an den privaten Kreditmärkten für ernste Warnsignale.",
+   "rolle": "Die Abflachung der Renditestruktur signalisiert, dass die Anleihemärkte eine drohende geldpolitische Fehlsteuerung fürchten.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -1082,6 +1096,13 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Trotz sinkender Staatsanleiherenditen sorgt der zunehmende Stress an den privaten Kreditmärkten für ernste Warnsignale."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Die Abflachung der Renditestruktur signalisiert, dass die Anleihemärkte eine drohende geldpolitische Fehlsteuerung fürchten."
     }
    }
   },
@@ -1516,6 +1537,211 @@
    }
   },
   {
+   "kategorie": "Zinsen & Notenbank",
+   "status": "bestaetigt",
+   "tage_anzahl": 27,
+   "erstmals": "2026-10-02",
+   "zuletzt": "2026-12-15",
+   "name": "Fed-Zinserwartungen",
+   "namen": [
+    "Fed-Zinserwartungen",
+    "Globale Notenbankpolitik (EZB & BoJ)"
+   ],
+   "rolle": "Die Furcht vor einem anhaltenden Zinserhöhungszyklus dominiert das Handelsgeschehen und belastet riskante Anlagen.",
+   "tage": {
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
+    },
+    "2026-10-05": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
+    },
+    "2026-10-06": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
+    },
+    "2026-10-07": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
+    },
+    "2026-10-13": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
+    },
+    "2026-10-15": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
+    },
+    "2026-10-16": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
+    },
+    "2026-10-28": {
+     "p": 3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
+    },
+    "2026-11-12": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
+    },
+    "2026-11-17": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
+    },
+    "2026-11-18": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
+    },
+    "2026-11-19": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
+    },
+    "2026-11-20": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
+    },
+    "2026-11-23": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
+    },
+    "2026-11-24": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
+    },
+    "2026-11-25": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
+    },
+    "2026-12-04": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
+    },
+    "2026-12-09": {
+     "p": -3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
+    },
+    "2026-12-14": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen",
+      "Globale Notenbankpolitik (EZB & BoJ)"
+     ],
+     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einem anhaltenden Zinserhöhungszyklus dominiert das Handelsgeschehen und belastet riskante Anlagen."
+    }
+   }
+  },
+  {
    "kategorie": "Geopolitik",
    "status": "bestaetigt",
    "tage_anzahl": 26,
@@ -1918,204 +2144,6 @@
    }
   },
   {
-   "kategorie": "Zinsen & Notenbank",
-   "status": "bestaetigt",
-   "tage_anzahl": 26,
-   "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-14",
-   "name": "Fed-Zinserwartungen",
-   "namen": [
-    "Fed-Zinserwartungen",
-    "Globale Notenbankpolitik (EZB & BoJ)"
-   ],
-   "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht.",
-   "tage": {
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
-    },
-    "2026-10-05": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
-    },
-    "2026-10-06": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
-    },
-    "2026-10-07": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
-    },
-    "2026-10-13": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
-    },
-    "2026-10-15": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
-    },
-    "2026-10-16": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
-    },
-    "2026-10-28": {
-     "p": 3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
-    },
-    "2026-11-12": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
-    },
-    "2026-11-17": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
-    },
-    "2026-11-18": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
-    },
-    "2026-11-19": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
-    },
-    "2026-11-20": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
-    },
-    "2026-11-23": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
-    },
-    "2026-11-24": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
-    },
-    "2026-11-25": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
-    },
-    "2026-11-30": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
-    },
-    "2026-12-04": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
-    },
-    "2026-12-09": {
-     "p": -3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
-    },
-    "2026-12-10": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
-    },
-    "2026-12-11": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
-    },
-    "2026-12-14": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen",
-      "Globale Notenbankpolitik (EZB & BoJ)"
-     ],
-     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
-    }
-   }
-  },
-  {
    "kategorie": "Politik & Zölle",
    "status": "bestaetigt",
    "tage_anzahl": 21,
@@ -2289,15 +2317,15 @@
   {
    "kategorie": "Inflation",
    "status": "bestaetigt",
-   "tage_anzahl": 18,
+   "tage_anzahl": 19,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-10",
+   "zuletzt": "2026-12-15",
    "name": "Inflationsdynamik",
    "namen": [
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Die Verbraucherpreise deuten auf ein Überschreiten des Höhepunkts hin, was den Zinsdruck perspektivisch lindern sollte.",
+   "rolle": "Die hartnäckige Kernrate schürt Sorgen, dass die Inflation trotz sinkender Energiepreise hoch bleibt und nimmt den Märkten den Schwung.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2424,6 +2452,13 @@
       "Inflationsdynamik"
      ],
      "rolle": "Die Verbraucherpreise deuten auf ein Überschreiten des Höhepunkts hin, was den Zinsdruck perspektivisch lindern sollte."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die hartnäckige Kernrate schürt Sorgen, dass die Inflation trotz sinkender Energiepreise hoch bleibt und nimmt den Märkten den Schwung."
     }
    }
   },
@@ -2654,14 +2689,14 @@
   {
    "kategorie": "Dollar & Währungen",
    "status": "bestaetigt",
-   "tage_anzahl": 3,
+   "tage_anzahl": 4,
    "erstmals": "2026-10-16",
-   "zuletzt": "2026-12-09",
+   "zuletzt": "2026-12-15",
    "name": "US-Dollar",
    "namen": [
     "US-Dollar"
    ],
-   "rolle": "Ein nachgebender Dollar entspannt die internationalen Finanzierungsbedingungen und stützt Exportwerte.",
+   "rolle": "Ein erstarkender Dollar signalisiert steigende Risikoaversion und belastet US-Multinationals.",
    "tage": {
     "2026-10-16": {
      "p": 1,
@@ -2683,6 +2718,13 @@
       "US-Dollar"
      ],
      "rolle": "Ein nachgebender Dollar entspannt die internationalen Finanzierungsbedingungen und stützt Exportwerte."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "US-Dollar"
+     ],
+     "rolle": "Ein erstarkender Dollar signalisiert steigende Risikoaversion und belastet US-Multinationals."
     }
    }
   }

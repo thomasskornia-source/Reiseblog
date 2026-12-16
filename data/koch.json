@@ -1,6 +1,69 @@
 {
  "beitraege": [
   {
+   "id": "eJS2fYMI53E",
+   "titel": "Cyber-Angst treibt Milliarden. Cloudflare profitiert. Oracle fest nach Zahlen.",
+   "datum": "2026-12-15",
+   "zeit": "2026-12-15T14:29:54+00:00",
+   "art": "opening",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Die Wall Street leidet unter einer überraschend heißen Kernrate der Erzeugerpreise, anhaltenden Zinsängsten sowie einer anhaltenden Schwäche im Bankensektor.",
+   "gesamtstimmung": "Die Grundstimmung ist von anhaltender Skepsis und Zinsunruhe geprägt, da hartnäckige Inflationsdaten und hawkische Notenbanker den Markt belasten. Gleichzeitig mehren sich Stimmen, wonach die Gewinnerwartungen für das kommende Jahr bereits übertrieben pessimistisch eingepreist sein könnten.",
+   "begruendung": "Vor allem die über den Erwartungen liegende Kerninflation bei den Erzeugerpreisen und die Furcht vor einer geldpolitischen Fehlentscheidung der Fed drücken auf die Kurse. Dennoch verweist Koch auf erste überverkaufte Sektoren und Analystenstimmen, die die Abwärtsrisiken als übertrieben negativ erachten.",
+   "indikatoren": [
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "Kern-Erzeugerpreise steigen mit +0,4 % stärker als erwartet",
+     "pfeil": "runter",
+     "rolle": "Die hartnäckige Kernrate schürt Sorgen, dass die Inflation trotz sinkender Energiepreise hoch bleibt und nimmt den Märkten den Schwung."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Furcht vor weiteren Zinsschritten und Notenbank-Fehlentscheidungen",
+     "pfeil": "runter",
+     "rolle": "Die Furcht vor einem anhaltenden Zinserhöhungszyklus dominiert das Handelsgeschehen und belastet riskante Anlagen."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Bankensektor",
+     "lage": "Im Bärenmarkt nach elf Verlusttagen in Folge",
+     "pfeil": "runter",
+     "rolle": "Die andauernde Schwäche der Finanzwerte verdeutlicht den Druck auf den Gesamtmarkt und die Skepsis gegenüber der Konjunktur."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Sehr flache Zinskurve",
+     "pfeil": "runter",
+     "rolle": "Die Abflachung der Renditestruktur signalisiert, dass die Anleihemärkte eine drohende geldpolitische Fehlsteuerung fürchten."
+    },
+    {
+     "kategorie": "Dollar & Währungen",
+     "name": "US-Dollar",
+     "lage": "Zieht wieder an",
+     "pfeil": "runter",
+     "rolle": "Ein erstarkender Dollar signalisiert steigende Risikoaversion und belastet US-Multinationals."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Übermäßig pessimistische Gewinnschätzungen für das Gesamtjahr eingepreist",
+     "pfeil": "hoch",
+     "rolle": "Eine zu bearishe Ausgangslage könnte laut Morgan Stanley Raum für positive Überraschungen bieten."
+    }
+   ],
+   "zitate": [
+    "Der Kapitalmarkt glaubt, die Notenbank ist im Begriff, einen Fehler zu machen.",
+    "Das ist too much auf der negativen Seite eingepreist."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 125317
+  },
+  {
    "id": "l2FfwcWtnA0",
    "titel": "US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend.",
    "datum": "2026-12-14",
@@ -5399,9 +5462,10 @@
   "HVFuEiJ7zus",
   "SvbCVO6rNds",
   "mCQUn2QHoKA",
-  "l2FfwcWtnA0"
+  "l2FfwcWtnA0",
+  "eJS2fYMI53E"
  ],
- "stand": "2026-12-15T16:33Z",
+ "stand": "2026-12-16T09:27Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
