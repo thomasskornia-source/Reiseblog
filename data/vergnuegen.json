@@ -2839,104 +2839,24 @@
   "thema": "Amazon Prime"
  },
  {
-  "id": "tv-c146a3544f",
+  "id": "tv-fe388d1ba7",
   "rubrik": "tv",
-  "titel": "Klein gegen Groß",
-  "ort": "BR",
+  "titel": "Bares für Rares XXL",
+  "ort": "ZDF",
   "adresse": "",
   "datum": "2026-12-16",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Spielshow, in der Kinder in verschiedenen Disziplinen gegen prominente Gäste antreten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-16",
-  "thema": "BR"
- },
- {
-  "id": "tv-1acee99fd6",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (3/7)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kurze musikalische Sendung im Vorabendprogramm. Programm kann sich ändern.",
+  "kurz": "XXL-Ausgabe der Trödelshow mit Raritäten und Schätzungen über 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
+  "url": "https://www.zdf.de/",
   "stand": "2026-12-16",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-5b7e57cf77",
-  "rubrik": "tv",
-  "titel": "Prange 2 - Man ist ja jetzt Paar",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Komödie über Ralf Prange, der im Beziehungsalltag mit Dörte und durch seinen neuen Vermieter gefordert wird. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-16",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-c326dc345f",
-  "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Zwischen Riff und Regenwald",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über die vielfältige Tierwelt der Philippinen an Korallenriffen und Küsten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-16",
-  "thema": "NDR"
- },
- {
-  "id": "tv-d06602e808",
-  "rubrik": "tv",
-  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Das grüne Labyrinth",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Tiere und Lebensräume im dichten Regenwald der Philippinen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-16",
-  "thema": "NDR"
+  "thema": "ZDF"
  },
  {
   "id": "tv-1b042004a6",
@@ -2979,23 +2899,103 @@
   "thema": "ZDF"
  },
  {
-  "id": "tv-fe388d1ba7",
+  "id": "tv-d06602e808",
   "rubrik": "tv",
-  "titel": "Bares für Rares XXL",
-  "ort": "ZDF",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Das grüne Labyrinth",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über Tiere und Lebensräume im dichten Regenwald der Philippinen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-c326dc345f",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Zwischen Riff und Regenwald",
+  "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-16",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "XXL-Ausgabe der Trödelshow mit Raritäten und Schätzungen über 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Naturdokumentation über die vielfältige Tierwelt der Philippinen an Korallenriffen und Küsten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-c146a3544f",
+  "rubrik": "tv",
+  "titel": "Klein gegen Groß",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielshow, in der Kinder in verschiedenen Disziplinen gegen prominente Gäste antreten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-5b7e57cf77",
+  "rubrik": "tv",
+  "titel": "Prange 2 - Man ist ja jetzt Paar",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Komödie über Ralf Prange, der im Beziehungsalltag mit Dörte und durch seinen neuen Vermieter gefordert wird. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-16",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-1acee99fd6",
+  "rubrik": "tv",
+  "titel": "Wir singen! vor acht (3/7)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurze musikalische Sendung im Vorabendprogramm. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "url": "https://www.daserste.de/",
   "stand": "2026-12-16",
-  "thema": "ZDF"
+  "thema": "Das Erste"
  }
 ]
