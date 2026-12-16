@@ -1,6 +1,39 @@
 {
  "beitraege": [
   {
+   "id": "UAP9NEB_3Sw",
+   "titel": "Montag +17,6 % – ist der Black Monday Geschichte?",
+   "datum": "2026-12-15",
+   "zeit": "2026-12-15T12:30:33+00:00",
+   "thema": "Risikomanagement vor dem Wochenende und Umgang mit potenziellen Black Mondays bei schweren Markteinbrüchen.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Absicherung & Spreads",
+     "regel": "Absicherungs-Trades nach starken Freitagsverlusten im Gewinn schließen und über das Wochenende neutral positionieren",
+     "zahl": "",
+     "begruendung": "Dies stellt einen ausgewogenen Mittelweg dar, um Gewinne aus Hedges mitzunehmen und Risiken durch Wochenend-Nachrichten zu minimieren.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "In schweren Krisenphasen an extrem schwachen Freitagen vorsichtig mit neuen Long-Positionen sein",
+     "zahl": "",
+     "begruendung": "Am Wochenende können negative Krisennachrichten lanciert werden, die am Montag zu weiteren massiven Kursverlusten führen.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "einfach die Absicherungs-Trades vielleicht schon am Freitag im Gewinn zumachen",
+    "diesen Black Monday nicht ja komplett beerdigen"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 6642
+  },
+  {
    "id": "LvpBBtsB_-A",
    "titel": "#158: Black Monday ist Geschichte – Montag +17,6%, alle anderen Tage im Minus",
    "datum": "2026-12-14",
@@ -2190,7 +2223,8 @@
   "MKgxQH9UYao",
   "q7ecSNpQQXw",
   "lZo-XT3rynI",
-  "LvpBBtsB_-A"
+  "LvpBBtsB_-A",
+  "UAP9NEB_3Sw"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2207,5 +2241,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-14T22:57Z"
+ "stand": "2026-12-16T01:26Z"
 }
