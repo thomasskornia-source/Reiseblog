@@ -2745,263 +2745,143 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-cde0ae3e4c",
+  "id": "tv-1acee99fd6",
   "rubrik": "tv",
-  "titel": "Ausgerechnet Pizza",
-  "ort": "hr",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verbrauchermagazin über die Hintergründe rund um den beliebten Klassiker Pizza. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.hr-fernsehen.de/",
-  "stand": "2026-12-14",
-  "thema": "hr"
- },
- {
-  "id": "tv-ed53bcbbd1",
-  "rubrik": "tv",
-  "titel": "Der Haushalts-Check",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Yvonne Willicks beleuchtet im Ratgebermagazin das Thema Weihnachtsbäume. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "NDR"
- },
- {
-  "id": "tv-428ad7aff3",
-  "rubrik": "tv",
-  "titel": "Der Vorkoster",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ernährungsmagazin aus Deutschland über Lebensmittel und Kochen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "WDR"
- },
- {
-  "id": "tv-4760b7fa3a",
-  "rubrik": "tv",
-  "titel": "Die Schweiz - Der Geschmack der Berge II",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:07",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über alpine Esskultur und Spezialitäten aus der Schweiz. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-14",
-  "thema": "3sat"
- },
- {
-  "id": "tv-aec39c3bdb",
-  "rubrik": "tv",
-  "titel": "Die verlorene Ehre der Katharina Blum",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsches Filmdrama aus dem Jahr 1975 basierend auf dem Werk von Heinrich Böll. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-14",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-3caf4f0ac7",
-  "rubrik": "tv",
-  "titel": "Hart aber fair",
+  "titel": "Wir singen! vor acht (3/7)",
   "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Diskussion über die Stabilität der Politik mit Gästen wie Karin Prien und Kevin Kühnert. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-f1fefe720c",
-  "rubrik": "tv",
-  "titel": "Heinrich Böll: \"Katharina Blum lebt!\"",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:55",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über das Werk des Schriftstellers und dessen gesellschaftliche Relevanz. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-14",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-3658de6add",
-  "rubrik": "tv",
-  "titel": "Lecker aufs Land",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reise- und Kochmagazin über Höfe und Spezialitäten aus ländlichen Regionen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-14",
-  "thema": "SWR"
- },
- {
-  "id": "tv-4c215cf4ca",
-  "rubrik": "tv",
-  "titel": "Markt",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verbraucher- und Wirtschaftsmagazin mit aktuellen Tests und Berichten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "NDR"
- },
- {
-  "id": "tv-8c2ee77ef2",
-  "rubrik": "tv",
-  "titel": "Naturgewalten (2/2)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Natur und Tiere mit einer Laufzeit von 45 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-6c15b8c3a3",
-  "rubrik": "tv",
-  "titel": "SOKO Potsdam: Schatten der Vergangenheit",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Schüsse im Feinkostladen einer Vorzeigefamilie bringen vergrabene Geheimnisse ans Licht. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-14",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-c9b676b959",
-  "rubrik": "tv",
-  "titel": "Weihnachtszauber mit Marcus Fahn",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Reportagereihe aus dem Jahr 2026 rund um weihnachtliche Themen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-14",
-  "thema": "BR"
- },
- {
-  "id": "tv-2d8a3f68b1",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (1/7)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-14",
+  "datum": "2026-12-16",
   "datum_bis": "",
   "zeit": "19:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Kurze musikalische Sendung zum Mitsingen im Vorabendprogramm. Programm kann sich ändern.",
+  "kurz": "Kurze Gesangsshow im Vorabendprogramm des Ersten vor der Tagesschau. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
-  "stand": "2026-12-14",
+  "stand": "2026-12-16",
   "thema": "Das Erste"
+ },
+ {
+  "id": "tv-5b7e57cf77",
+  "rubrik": "tv",
+  "titel": "Prange 2 - Man ist ja jetzt Paar",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Filmkomödie über die Herausforderungen des Paarlebens (Dauer: 90 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-16",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-3f0815522e",
+  "rubrik": "tv",
+  "titel": "Plusminus",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Wirtschaftsmagazin im Ersten mit Recherchen zu aktuellen Verbraucher- und Finanzthemen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-16",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-c326dc345f",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Zwischen Riff und Regenwald",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über die faszinierende Tier- und Pflanzenwelt der Philippinen vom Korallenriff bis zum Regenwald. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-d06602e808",
+  "rubrik": "tv",
+  "titel": "Expeditionen ins Tierreich: Die wilden Philippinen - Das grüne Labyrinth",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdoku über die artenreiche Tierwelt in den dichten Wäldern und Landschaften der Philippinen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-16",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-b5a9dcc986",
+  "rubrik": "tv",
+  "titel": "Die besten Sommersport-Momente 2026",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Rückblick auf die herausragenden sportlichen Höhepunkte und Ereignisse des Sommers 2026. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-16",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-fe388d1ba7",
+  "rubrik": "tv",
+  "titel": "Bares für Rares XXL",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-16",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große Abendausgabe der beliebten Trödel- und Antiquitätenshow (Ratgeber, 90 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-16",
+  "thema": "ZDF"
  }
 ]
