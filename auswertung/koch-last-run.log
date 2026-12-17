@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   wxfOajbzYyo 2026-12-16 Rally wurde im Tagesverlauf getestet - hat aber gehalten!
    GqPr8nRSuYg 2026-12-16 Rally wurde im Tagesverlauf getestet - hat aber gehalten!
    vlyJtF_Nco0 2026-12-16 Starker Bounce im Nasdaq | Heute dürfte die Rallye halten.
    c5rLGw3rCHI 2026-12-15 Niemand will Held spielen | Rezessionsrisiken steigen
@@ -6,9 +7,35 @@ Feed: 15 Videos
    l2FfwcWtnA0 2026-12-14 US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend.
    mCQUn2QHoKA 2026-12-14 Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen.
    SvbCVO6rNds 2026-12-11 Cybersicherheit rückt zunehmend in den Fokus
-   Sl8SF6D6Su4 2026-12-10 Das Jahr 2026 ist abgeschrieben | Hoffnungslosigkeit | Alles stand zum
-Werte aus: c5rLGw3rCHI Niemand will Held spielen | Rezessionsrisiken steigen 2026-12-15 closing
-  Score -65 Pfeil runter (122644 Tokens)
+Werte aus: wxfOajbzYyo Rally wurde im Tagesverlauf getestet - hat aber gehalten! 2026-12-16 opening
+gemini-3.8-flash: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
 Werte aus: GqPr8nRSuYg Rally wurde im Tagesverlauf getestet - hat aber gehalten! 2026-12-16 closing
 gemini-3.8-flash: HTTP 429 {
   "error": {
@@ -22,25 +49,8 @@ gemini-3.7-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-flash-latest: HTTP 429 {
+gemini-3.7-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
-gemini-flash-latest: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
-Werte aus: vlyJtF_Nco0 Starker Bounce im Nasdaq | Heute dürfte die Rallye halten. 2026-12-16 opening
-  Score -15 Pfeil runter (122021 Tokens)
+  Score 25 Pfeil hoch (137695 Tokens)
