@@ -1169,164 +1169,6 @@
   "stand": "2026-12-13"
  },
  {
-  "id": "events-b7f8448462",
-  "lat": 48.14011,
-  "lon": 11.57943,
-  "rubrik": "events",
-  "titel": "Abschied",
-  "ort": "Residenztheater",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "13 bis 48 €",
-  "dauer": "1 Std. 30 Min.",
-  "kurz": "Matthias Rippert bringt Sebastian Haffners autobiografischen Roman über den Abschied zweier Liebender im Paris der 1930er-Jahre als Uraufführung auf die Bühne.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-ab2afcf70f",
-  "rubrik": "events",
-  "titel": "Clara Haberkamp",
-  "ort": "Halle 4 des Einstein",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "ab 15 €",
-  "dauer": "",
-  "kurz": "Pianistin und Sängerin Clara Haberkamp präsentiert nuancierten Jazz und feine Melodien in der Reihe Einsteins Piano.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-f309d89d2a",
-  "rubrik": "events",
-  "titel": "Der Untertan",
-  "ort": "Cuvilliéstheater",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "18/12 €",
-  "dauer": "2 Std.",
-  "kurz": "Heinrich Manns scharfe Satire über Untertanengeist und Nationalismus im Wilhelminischen Kaiserreich in einer Bühnenfassung von Alexander Eisenach.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-71efe9e3f2",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Die Räuber – Erstes internationales Schlachthoftheater",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Öffentliche Probe mit Filmaufnahmen zur Uraufführung frei nach Friedrich Schiller in der Regie von Lorenz Nolting.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-bb6327cbd9",
-  "lat": 48.13845,
-  "lon": 11.58272,
-  "rubrik": "events",
-  "titel": "Junge Nacht: The Truest True Crime",
-  "ort": "Münchner Kammerspiele (Habibi Kiosk)",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Gesprächsrunde und Artist-Talk mit Schauspielerinnen der Produktion und dem Publikum im Habibi Kiosk.",
-  "tags": [
-   "Kultur",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-346a0bd8d2",
-  "lat": 48.14007,
-  "lon": 11.58154,
-  "rubrik": "events",
-  "titel": "Meine Königin",
-  "ort": "Marstall",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:00",
-  "preis": "33 €",
-  "dauer": "1 Std. 50 Min.",
-  "kurz": "Caren Jeß verhandelt in ihrem neuen Stück das Ringen mit dem eigenen Erbe und die Macht erfundener Geschichten über Empathie und Entfremdung.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Residenztheater (Spielplan)",
-  "url": "https://www.residenztheater.de/spielplan",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-9b195b2709",
-  "rubrik": "events",
-  "titel": "Präsentation Grundlagen der Schauspielkunst",
-  "ort": "",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Laien präsentieren die im Schauspielkurs unter Spielleitung von Doro Engel erarbeiteten Rollen und Charaktere.",
-  "tags": [
-   "Kultur",
-   "Kostenlos",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-14"
- },
- {
   "id": "events-7013be1d41",
   "lat": 48.11998,
   "lon": 11.55626,
@@ -1348,120 +1190,6 @@
   "thema": "Feste & Märkte",
   "quelle": "Alte Utting (Musik und Kultur)",
   "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-1c53dfb2aa",
-  "lat": 48.12305,
-  "lon": 11.55323,
-  "rubrik": "events",
-  "titel": "Strick-Cornern",
-  "ort": "Kulturzentrum LUISE",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Gemeinsames Stricken und kreativer Austausch bei Tee und Keksen mit Unterstützung von Profis im Kulturzentrum LUISE.",
-  "tags": [
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-f4b1f801ba",
-  "lat": 48.1354,
-  "lon": 11.60088,
-  "rubrik": "events",
-  "titel": "The Munich Lab Band",
-  "ort": "Jazzclub Unterfahrt",
-  "adresse": "Einsteinstraße 42, 81675 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "ab 15 €",
-  "dauer": "",
-  "kurz": "Das Ensemble verbindet kraftvollen Bigband-Sound mit klassischer Musik und modernem Jazz voller musikalischer Freiheit.",
-  "tags": [
-   "Musik",
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Konzert & Musik",
-  "quelle": "Jazzclub Unterfahrt",
-  "url": "https://www.unterfahrt.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-9a766971d0",
-  "lat": 48.13819,
-  "lon": 11.5824,
-  "rubrik": "events",
-  "titel": "The Truest True Crime",
-  "ort": "Münchner Kammerspiele (Schauspielhaus)",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Theaterstück von Anne Jelena Schulte über das Überleben, mit vorausgehender Werk-Einführung ab 19 Uhr.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "Münchner Kammerspiele",
-  "url": "https://www.muenchner-kammerspiele.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-1b126e66a8",
-  "rubrik": "events",
-  "titel": "Verleihung des Thomas-Mann-Stipendiums",
-  "ort": "",
-  "adresse": "",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Verleihung des Stipendiums an die belarussische Autorin Volha Hapeyeva mit Ministeransprache und Live-Klaviermusik von Carlos Cipa.",
-  "tags": [
-   "Kultur",
-   "Musik",
-   "Kostenlos"
-  ],
-  "thema": "Sonstiges",
-  "quelle": "Eintritt frei München",
-  "url": "https://www.eintrittfrei-muenchen.de/",
-  "stand": "2026-12-14"
- },
- {
-  "id": "events-bd9dc2632a",
-  "lat": 48.12366,
-  "lon": 11.5559,
-  "rubrik": "events",
-  "titel": "Volkstour Führung",
-  "ort": "Münchner Volkstheater",
-  "adresse": "Tumblingerstraße 29, 80337 München",
-  "datum": "2026-12-14",
-  "datum_bis": "",
-  "zeit": "16:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein geführter Rundgang mit spannenden Einblicken hinter die Kulissen des Volkstheaters.",
-  "tags": [
-   "Kultur"
-  ],
-  "thema": "Führung & Vortrag",
-  "quelle": "Münchner Volkstheater (Spielplan)",
-  "url": "https://www.muenchner-volkstheater.de/spielplan",
   "stand": "2026-12-14"
  },
  {
@@ -2619,73 +2347,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-im-namen-der-anderen",
-  "rubrik": "stream",
-  "titel": "Im Namen der Anderen",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimi, seit 11. Dezember bei Netflix.",
-  "tags": [
-   "Film",
-   "Krimi"
-  ],
-  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-17",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-dune-part-two",
-  "rubrik": "stream",
-  "titel": "Dune: Part Two",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zweiter Teil des Wüstenepos, seit 10. Dezember bei Prime.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
-   "Abenteuer",
-   "Action"
-  ],
-  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-17",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-men-in-black",
-  "rubrik": "stream",
-  "titel": "Men in Black",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Agenten-Komödie um Außerirdische, seit 1. Dezember bei Apple TV.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
-   "Komödie",
-   "Action"
-  ],
-  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
-  "url": "https://tv.apple.com",
-  "stand": "2026-12-17",
-  "thema": "Apple TV"
- },
- {
   "id": "stream-aufputzt-is-ein-weihnachtsdebakel",
   "rubrik": "stream",
   "titel": "Aufputzt is' – Ein Weihnachtsdebakel",
@@ -2730,9 +2391,9 @@
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-westend-girl",
+  "id": "stream-charit-1831",
   "rubrik": "stream",
-  "titel": "Westend Girl",
+  "titel": "Charité 1831",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2740,10 +2401,10 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller-Drama-Serie, 6 Folgen, seit 4. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
+  "kurz": "Historische Serie, 4 Folgen, ab 18. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
-   "Thriller",
+   "Historie",
    "Drama"
   ],
   "quelle": "ARD Mediathek Highlights Dezember 2026 (presseportal.de)",
@@ -2752,26 +2413,92 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-smillas-gespuer-fuer-schnee",
+  "id": "stream-dune-part-two",
   "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
+  "titel": "Dune: Part Two",
+  "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Mini-Serie in 6 Folgen, seit 11. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
+  "kurz": "Zweiter Teil des Wüstenepos, seit 10. Dezember bei Prime.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Abenteuer",
+   "Action"
+  ],
+  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-17",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-im-namen-der-anderen",
+  "rubrik": "stream",
+  "titel": "Im Namen der Anderen",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi, seit 11. Dezember bei Netflix.",
+  "tags": [
+   "Film",
+   "Krimi"
+  ],
+  "quelle": "kino.de: Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-17",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-maxton-hall-die-welt-zwischen-uns-staffel-3",
+  "rubrik": "stream",
+  "titel": "Maxton Hall – Die Welt zwischen uns, Staffel 3",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dritte Staffel der Liebesdrama-Serie, seit 9. Dezember bei Prime.",
   "tags": [
    "Serie",
-   "Krimi",
-   "Thriller"
+   "Drama"
   ],
-  "quelle": "ARD Mediathek Highlights Dezember 2026 (presseportal.de)",
-  "url": "https://www.ardmediathek.de",
+  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
+  "url": "https://www.primevideo.com",
   "stand": "2026-12-17",
-  "thema": "ARD Mediathek"
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-men-in-black",
+  "rubrik": "stream",
+  "titel": "Men in Black",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Agenten-Komödie um Außerirdische, seit 1. Dezember bei Apple TV.",
+  "tags": [
+   "Film",
+   "Sci-Fi",
+   "Komödie",
+   "Action"
+  ],
+  "quelle": "netzwelt.de: Neu auf Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-17",
+  "thema": "Apple TV"
  },
  {
   "id": "stream-nocturne",
@@ -2796,30 +2523,9 @@
   "thema": "Apple TV"
  },
  {
-  "id": "stream-maxton-hall-die-welt-zwischen-uns-staffel-3",
+  "id": "stream-smillas-gespuer-fuer-schnee",
   "rubrik": "stream",
-  "titel": "Maxton Hall – Die Welt zwischen uns, Staffel 3",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dritte Staffel der Liebesdrama-Serie, seit 9. Dezember bei Prime.",
-  "tags": [
-   "Serie",
-   "Drama"
-  ],
-  "quelle": "kino.de: Neu auf Amazon Prime im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-17",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-charit-1831",
-  "rubrik": "stream",
-  "titel": "Charité 1831",
+  "titel": "Smillas Gespür für Schnee",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2827,11 +2533,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Historische Serie, 4 Folgen, ab 18. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
+  "kurz": "Mini-Serie in 6 Folgen, seit 11. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Serie",
-   "Historie",
-   "Drama"
+   "Krimi",
+   "Thriller"
   ],
   "quelle": "ARD Mediathek Highlights Dezember 2026 (presseportal.de)",
   "url": "https://www.ardmediathek.de",
@@ -2839,24 +2545,26 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-dbe2dac4d5",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (4/7)",
-  "ort": "Das Erste",
+  "id": "stream-westend-girl",
+  "rubrik": "stream",
+  "titel": "Westend Girl",
+  "ort": "ARD Mediathek",
   "adresse": "",
-  "datum": "2026-12-17",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "19:45",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Kurze Gesangssendung vor der Tagesschau (Folge 4 von 7, Dauer: 5 Minuten). Programm kann sich ändern.",
+  "kurz": "Thriller-Drama-Serie, 6 Folgen, seit 4. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Show"
+   "Serie",
+   "Thriller",
+   "Drama"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
+  "quelle": "ARD Mediathek Highlights Dezember 2026 (presseportal.de)",
+  "url": "https://www.ardmediathek.de",
   "stand": "2026-12-17",
-  "thema": "Das Erste"
+  "thema": "ARD Mediathek"
  },
  {
   "id": "tv-63a0a69ef0",
@@ -2872,6 +2580,46 @@
   "kurz": "Krimi-Reihe mit Anwalt Borchert (Dauer: 1 Stunde 30 Minuten). Programm kann sich ändern.",
   "tags": [
    "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-17",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-3ac68a0aee",
+  "rubrik": "tv",
+  "titel": "Die Bergretter",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dramaserie über Rettungseinsätze in den Bergen mit 90 Minuten Laufzeit. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-17",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-dbe2dac4d5",
+  "rubrik": "tv",
+  "titel": "Wir singen! vor acht (4/7)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurze Gesangssendung vor der Tagesschau (Folge 4 von 7, Dauer: 5 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Show"
   ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
@@ -2917,25 +2665,5 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-17",
   "thema": "NDR"
- },
- {
-  "id": "tv-3ac68a0aee",
-  "rubrik": "tv",
-  "titel": "Die Bergretter",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-17",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dramaserie über Rettungseinsätze in den Bergen mit 90 Minuten Laufzeit. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-17",
-  "thema": "ZDF"
  }
 ]
