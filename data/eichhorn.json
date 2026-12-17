@@ -1,6 +1,170 @@
 {
  "beitraege": [
   {
+   "id": "V3yN0Q-cWTw",
+   "titel": "Warum ich zum Jahresende alle Optionen schließe",
+   "datum": "2026-12-17",
+   "zeit": "2026-12-17T11:00:05+00:00",
+   "thema": "Hinweise zum Schließen und Offenlassen von Positionen in Aktien, Futures, Optionen und ETFs vor dem Jahresende zur Vermeidung steuerlicher und bürokratischer Probleme.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Den Sparer-Pauschbetrag vor dem Jahresende prüfen und gegebenenfalls durch gezielte Gewinnmitnahmen voll ausschöpfen.",
+     "zahl": "",
+     "begruendung": "Ungenutzter Sparer-Pauschbetrag verfällt am Jahresende und mindert im neuen Jahr keine Steuern mehr.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Aktienkursgewinne bei Buy-and-Hold-Positionen über den Jahreswechsel nicht realisieren und offen lassen.",
+     "zahl": "",
+     "begruendung": "Das Verschieben der Gewinnmitnahme ins Folgejahr schiebt die Steuerlast um ein volles Jahr auf.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Aktien-Short-Positionen vor dem Jahreswechsel unbedingt schließen.",
+     "zahl": "",
+     "begruendung": "Durch steuerliche Regelungen zur Ersatzbemessungsgrundlage können selbst bei Verlustpositionen unerwartete Steuerbelastungen entstehen.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Trading-Positionen in Futures vor dem Jahreswechsel schließen, sofern sie nicht extrem hohe Buchgewinne aufweisen.",
+     "zahl": "",
+     "begruendung": "Das Schließen von Futures-Positionen erleichtert die steuerliche Abwicklung und verhindert Unklarheiten mit dem Finanzamt.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Sämtliche Short-Optionen sowie kleinteilige Optionspositionen vor dem Jahreswechsel konsequent schließen.",
+     "zahl": "",
+     "begruendung": "Offene Optionen führen zu extrem komplexen steuerlichen Nachweisen und Streitigkeiten mit dem Finanzamt bezüglich Verlustverrechnungsbeschränkungen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Keine ETFs über ausländische Broker halten bzw. diese vor dem Jahresende glattstellen.",
+     "zahl": "",
+     "begruendung": "Bei ausländischen Brokern müssen Vorabpauschale und Teilfreistellung mühsam und fehleranfällig selbst berechnet werden.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "In der vermögensverwaltenden GmbH keine Aktienkursverluste mit Absicht realisieren.",
+     "zahl": "",
+     "begruendung": "Aktienverluste können in einer GmbH nicht mit sonstigen Gewinnen steuerlich verrechnet werden.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "Ich mache noch mal alle Optionen zu."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 61790
+  },
+  {
+   "id": "H1nu_em0ShI",
+   "titel": "#24: Wheel im Ausverkauf: Wenn aus Halten riesige Buchverluste werden",
+   "datum": "2026-12-16",
+   "zeit": "2026-12-16T18:00:28+00:00",
+   "thema": "Diskussion über die Marktlage, Schwächen im Software- und Bankensektor, Kritik an intransparenten Brokern und Fallstricke der Wheel-Strategie bei Markteinbrüchen.",
+   "marktlage": "Die Indizes testen Doppeltiefs bei rückläufiger Volatilität. Trotz saisonaler Chancen auf eine Erholungsrallye zum Jahresende belasten Bewertungs- und Zinsängste vor allem Softwareaktien, Regionalbanken und zyklische Werte.",
+   "regeln": [
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "Die Wheel-Strategie nicht blind ohne vordefiniertes Ausstiegs- oder Absicherungskonzept handeln.",
+     "zahl": "",
+     "begruendung": "In starken Abwärtsphasen können seltene Kurseinbrüche die Prämieneinnahmen mehrerer Jahre ausradieren und zu massiven Buchverlusten durch Aktieneinbuchungen führen.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Kurzlaufende Put-Optionen mit hohem Buchverlust können zum Jahresende in weit entfernte LEAPs gerollt werden.",
+     "zahl": "",
+     "begruendung": "Durch die längere Laufzeit lässt sich Zeit gewinnen und die Position bei überschaubaren Prämienanforderungen flexibler managen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Keine engen Stop-Orders im außerbörslichen 24-Stunden-Handel bzw. Übernacht-Handel platzieren.",
+     "zahl": "",
+     "begruendung": "Wegen extrem dünner Liquidität und breiter Spreads in der Nacht droht ein unnötiges und ungünstiges Ausstoppen.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Verluste aus Aktien und sonstigen Termingeschäften trotz Verfassungsgerichtsurteil vorerst weiter getrennt verbuchen.",
+     "zahl": "2027",
+     "begruendung": "Der Gesetzgeber hat für eine verfassungskonforme Neuregelung der Verlustverrechnungstöpfe eine Übergangsfrist bis Ende 2027 erhalten.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Preferred Shares von Großbanken zur Erzielung solider Ausschüttungen prüfen.",
+     "zahl": "7 bis 8 %",
+     "begruendung": "Vorzugsaktien von Instituten mit hoher Bonität bieten in schwachen Marktphasen attraktive Renditen bei vergleichsweise solider Bonität.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Beurteilung des US-Gesamtmarktes und Identifikation von Unterstützungs- sowie Doppeltief-Niveaus.",
+     "lage": "Testet Doppeltief-Niveau"
+    },
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Messung der Marktvolatilität und Einschätzung von Panikphasen.",
+     "lage": "Volatilität ist deutlich zurückgegangen"
+    },
+    {
+     "name": "VVIX",
+     "art": "Index",
+     "wozu": "Beobachtung der Volatilität des VIX zur Erkennung extremer Stress- und Panikspitzen.",
+     "lage": "Lag in der Spitze bei 146"
+    },
+    {
+     "name": "Saisonalität",
+     "art": "Kennzahl",
+     "wozu": "Einschätzung statistischer Tendenzen für Aufwärtsbewegungen zum Jahresende.",
+     "lage": "Saisonal stärkere Phase ab Mitte Dezember"
+    },
+    {
+     "name": "Delta",
+     "art": "Kennzahl",
+     "wozu": "Auswahl der Basispreise für Put-Verkäufe im Rahmen von Stillhalter- und Wheel-Strategien.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "CapTrader",
+     "wozu": "Genannter Sponsor und Broker für den Handel von Optionen und US-Titeln."
+    },
+    {
+     "name": "Trader Workstation (TWS)",
+     "wozu": "Handelsplattform von Interactive Brokers / CapTrader für das Routing und Order-Management."
+    },
+    {
+     "name": "SEC",
+     "wozu": "US-Börsenaufsichtsbehörde, deren Klagen und Berichte zu Freedom Holding zitiert werden."
+    }
+   ],
+   "zitate": [
+    "ein Bankencrash ist nie ein gutes Zeichen"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 316096
+  },
+  {
    "id": "UAP9NEB_3Sw",
    "titel": "Montag +17,6 % – ist der Black Monday Geschichte?",
    "datum": "2026-12-15",
@@ -2224,7 +2388,9 @@
   "q7ecSNpQQXw",
   "lZo-XT3rynI",
   "LvpBBtsB_-A",
-  "UAP9NEB_3Sw"
+  "UAP9NEB_3Sw",
+  "H1nu_em0ShI",
+  "V3yN0Q-cWTw"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2241,5 +2407,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-16T01:26Z"
+ "stand": "2026-12-17T11:50Z"
 }
