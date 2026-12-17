@@ -2567,6 +2567,206 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "tv-5205ae6024",
+  "rubrik": "tv",
+  "titel": "Der Kommissar und das Meer",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi aus Deutschland und Schweden (2018). Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-17",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-022400274a",
+  "rubrik": "tv",
+  "titel": "Auf Entdeckungsreise mit Karl Ploberger",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturreportage aus Österreich (2020). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-17",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-d1e826d8f4",
+  "rubrik": "tv",
+  "titel": "Paris - Die Hauptstadt der Heiratsanträge",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reportagemagazin aus Deutschland (2026). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-17",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-25c6367425",
+  "rubrik": "tv",
+  "titel": "Comer See",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation aus Österreich und Deutschland (2026). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-17",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-2c90aaa3e2",
+  "rubrik": "tv",
+  "titel": "Mythos Marbella - Der Traum vom ewigen Sommer",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation aus Spanien (2025). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-17",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-e6478d1609",
+  "rubrik": "tv",
+  "titel": "Mix Tape",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dramaserie (2024) aus Australien, Kanada und Irland. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-17",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-1f6732ab1a",
+  "rubrik": "tv",
+  "titel": "Dahoam is Dahoam",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Heimatserie aus Deutschland (2026). Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-17",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-a3e9eb853c",
+  "rubrik": "tv",
+  "titel": "quer",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Satiremagazin aus Deutschland (2026). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-17",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-f81a0c6c5a",
+  "rubrik": "tv",
+  "titel": "schlachthof",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kabarett- und Satireshow. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-17",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-184f2e89b8",
+  "rubrik": "tv",
+  "titel": "Wir singen! vor acht",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Eckart von Hirschhausen präsentiert bekannte Weihnachtslieder und die Geschichten dahinter. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-17",
+  "thema": "Das Erste"
+ },
+ {
   "id": "tv-63a0a69ef0",
   "rubrik": "tv",
   "titel": "Der Zürich-Krimi: Borchert und der Tod auf dem Gleis",
@@ -2577,51 +2777,31 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimi-Reihe mit Anwalt Borchert (Dauer: 1 Stunde 30 Minuten). Programm kann sich ändern.",
+  "kurz": "Ein 18-Jähriger wird von einer S-Bahn erfasst. Borchert ermittelt, da der Vater des Opfers nicht an einen Unfall glaubt. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
-  "quelle": "tv-programmheute.de",
+  "quelle": "tvinfo.de",
   "url": "https://www.daserste.de/",
   "stand": "2026-12-17",
   "thema": "Das Erste"
  },
  {
-  "id": "tv-3ac68a0aee",
+  "id": "tv-b9a109ad3a",
   "rubrik": "tv",
-  "titel": "Die Bergretter",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-17",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dramaserie über Rettungseinsätze in den Bergen mit 90 Minuten Laufzeit. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-17",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-dbe2dac4d5",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (4/7)",
+  "titel": "Monitor: Geheime Verbindungen - Hells Angels, AfD & Neonazis",
   "ort": "Das Erste",
   "adresse": "",
   "datum": "2026-12-17",
   "datum_bis": "",
-  "zeit": "19:45",
+  "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Kurze Gesangssendung vor der Tagesschau (Folge 4 von 7, Dauer: 5 Minuten). Programm kann sich ändern.",
+  "kurz": "Politikmagazin aus Deutschland (2026). Programm kann sich ändern.",
   "tags": [
-   "Show"
+   "Doku"
   ],
-  "quelle": "tv-programmheute.de",
+  "quelle": "hoerzu.de",
   "url": "https://www.daserste.de/",
   "stand": "2026-12-17",
   "thema": "Das Erste"
@@ -2637,7 +2817,7 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentation über das raue Leben auf den schottischen Orkney-Inseln. Programm kann sich ändern.",
+  "kurz": "Reisereportage über das Leben auf den schottischen Orkney-Inseln. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
@@ -2657,7 +2837,7 @@
   "zeit": "21:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentation über die englische Hafenstadt Liverpool und den Mersey Beat. Programm kann sich ändern.",
+  "kurz": "Reisereportage über die englische Hafenstadt Liverpool und ihre musikalische Tradition. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
@@ -2665,5 +2845,65 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-17",
   "thema": "NDR"
+ },
+ {
+  "id": "tv-75dc3cec96",
+  "rubrik": "tv",
+  "titel": "Teures Tanken",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reportage aus Deutschland (2026) zum Thema Kraftstoffpreise. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-17",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-228e043147",
+  "rubrik": "tv",
+  "titel": "Weihnachten mit Sträter und Schubert",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachtliche Talkshow aus Deutschland (2024). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-17",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-382e58e5c9",
+  "rubrik": "tv",
+  "titel": "Die Bergretter: Die letzte Rettung",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-17",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Katharinas rettende Stammzellenspenderin taucht nicht zur Therapie auf, sondern stört eine Autorenlesung. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-17",
+  "thema": "ZDF"
  }
 ]
