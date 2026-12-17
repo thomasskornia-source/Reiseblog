@@ -1,6 +1,62 @@
 {
  "beitraege": [
   {
+   "id": "K9GAA06meNc",
+   "titel": "Explosive Rally | Micron nach robusten Zahlen unter Druck. Nike verfehlt Ziele.",
+   "datum": "2026-12-17",
+   "zeit": "2026-12-17T21:53:12+00:00",
+   "art": "closing",
+   "score": 25,
+   "pfeil": "hoch",
+   "thema": "Eine kräftige Erholungsrallye bei Halbleiter- und Tech-Werten treibt die Wall Street an, während schwache Konjunkturdaten und steigende Anleiherenditen zur Vorsicht mahnen.",
+   "gesamtstimmung": "Markus Koch registriert eine beeindruckende Erleichterungsrallye vor allem im Tech- und Halbleitersektor nach den vorangegangenen Abverkäufen. Gleichzeitig dämpfen schwache Konjunkturdaten aus dem Wohnbau- und Konsumbereich sowie steigende Renditen die Euphorie.",
+   "begruendung": "Der massive Rebound bei Halbleiter- und KI-Aktien sorgt kurzfristig für spürbare Entlastung und Kursgewinne an den US-Börsen. Dagegen mahnen die Belastungsfaktoren durch anziehende Anleiherenditen auf fast 5 %, steigende Ölpreise und enttäuschende Makrodaten zur Zurückhaltung.",
+   "indikatoren": [
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Halbleiter- und Tech-Sektor (SOX)",
+     "lage": "extrem starker Rebound mit über 5 % Plus an zwei Tagen in Folge",
+     "pfeil": "hoch",
+     "rolle": "Der Halbleitersektor fungiert als zentraler Taktgeber für die aktuelle Erholungsbewegung an der Wall Street."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "ziehen deutlich an, 10-jährige Renditen kratzen an der Marke von 5 %",
+     "pfeil": "runter",
+     "rolle": "Steigende Renditen setzen Bewertungsniveaus unter Druck und begrenzen den Spielraum der Rallye."
+    },
+    {
+     "kategorie": "Öl & Rohstoffe",
+     "name": "Öl- und Dieselpreise",
+     "lage": "Brent-Öl setzt Aufwärtstrend fort und gewinnt deutlich",
+     "pfeil": "runter",
+     "rolle": "Höhere Energiepreise nähren Inflationssorgen und belasten Konjunktur sowie Verbraucher."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "US-Konjunktur- und Wohnbaudaten",
+     "lage": "PMI-Daten und Wohnbausektor enttäuschen massiv, GDPNow rückläufig",
+     "pfeil": "runter",
+     "rolle": "Schwache Daten bei Hausbauern und zyklischem Konsum verdeutlichen eine spürbare Abkühlung der Wirtschaft."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "internationale Notenbanken drosseln Zinsanhebungstempo, BoJ steht vor Zinsschrit",
+     "pfeil": "seitwaerts",
+     "rolle": "Die Signale der globalen Notenbanken liefern ein gemischtes Bild für die Liquiditätsaussichten."
+    }
+   ],
+   "zitate": [
+    "Das sieht wirklich beeindruckend aus, das sieht stark aus.",
+    "Die Wirtschaft kühlt ab, das ist ja nicht einfach wieder weggewischt."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 123187
+  },
+  {
    "id": "wxfOajbzYyo",
    "titel": "Tech-Rallye setzt sich fort | Häusermarkt kühlt merklich ab",
    "datum": "2026-12-17",
@@ -5733,9 +5789,10 @@
   "c5rLGw3rCHI",
   "vlyJtF_Nco0",
   "GqPr8nRSuYg",
-  "wxfOajbzYyo"
+  "wxfOajbzYyo",
+  "K9GAA06meNc"
  ],
- "stand": "2026-12-17T19:14Z",
+ "stand": "2026-12-17T23:56Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

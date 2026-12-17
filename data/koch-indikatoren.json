@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 41,
+   "tage_anzahl": 42,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-17",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorale Kapitalallokation & CapEx-Konzentration",
     "Sektorrotation in Value- und Standardwerte"
    ],
-   "rolle": "Die technisch überverkauften Finanzwerte sorgen für eine dringend benötigte Entlastungsrallye im Markt.",
+   "rolle": "Der Halbleitersektor fungiert als zentraler Taktgeber für die aktuelle Erholungsbewegung an der Wall Street.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -317,6 +317,13 @@
       "US-Bankensektor"
      ],
      "rolle": "Die technisch überverkauften Finanzwerte sorgen für eine dringend benötigte Entlastungsrallye im Markt."
+    },
+    "2026-12-17": {
+     "p": 1,
+     "namen": [
+      "Halbleiter- und Tech-Sektor (SOX)"
+     ],
+     "rolle": "Der Halbleitersektor fungiert als zentraler Taktgeber für die aktuelle Erholungsbewegung an der Wall Street."
     }
    }
   },
@@ -627,7 +634,7 @@
     "Kupferpreise",
     "Rohstoff- und Kupferpreise"
    ],
-   "rolle": "Niedrigere Energiepreise wirken inflationsdämpfend und verschaffen den Zentralbanken Handlungsspielraum.",
+   "rolle": "Höhere Energiepreise nähren Inflationssorgen und belasten Konjunktur sowie Verbraucher.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -876,25 +883,25 @@
      "rolle": "Der Preisverfall bei Rohöl wird als Symptom einer globalen Nachfragedestruktion und abkühlenden Konjunktur gewertet."
     },
     "2026-12-17": {
-     "p": 1,
+     "p": 0,
      "namen": [
       "Öl- und Dieselpreise"
      ],
-     "rolle": "Niedrigere Energiepreise wirken inflationsdämpfend und verschaffen den Zentralbanken Handlungsspielraum."
+     "rolle": "Höhere Energiepreise nähren Inflationssorgen und belasten Konjunktur sowie Verbraucher."
     }
    }
   },
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 34,
+   "tage_anzahl": 35,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-15",
+   "zuletzt": "2026-12-17",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Die Abflachung der Renditestruktur signalisiert, dass die Anleihemärkte eine drohende geldpolitische Fehlsteuerung fürchten.",
+   "rolle": "Steigende Renditen setzen Bewertungsniveaus unter Druck und begrenzen den Spielraum der Rallye.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -1133,6 +1140,13 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Die Abflachung der Renditestruktur signalisiert, dass die Anleihemärkte eine drohende geldpolitische Fehlsteuerung fürchten."
+    },
+    "2026-12-17": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Steigende Renditen setzen Bewertungsniveaus unter Druck und begrenzen den Spielraum der Rallye."
     }
    }
   },
@@ -1599,7 +1613,7 @@
     "Globale Notenbankpolitik (EZB & BoJ)",
     "Financial Conditions Index"
    ],
-   "rolle": "Die Aussicht auf ein baldiges Ende der globalen Zinsanhebungszyklen stützt die Aktienmärkte.",
+   "rolle": "Die Signale der globalen Notenbanken liefern ein gemischtes Bild für die Liquiditätsaussichten.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1804,7 +1818,7 @@
      "namen": [
       "Fed-Zinserwartungen"
      ],
-     "rolle": "Die Aussicht auf ein baldiges Ende der globalen Zinsanhebungszyklen stützt die Aktienmärkte."
+     "rolle": "Die Signale der globalen Notenbanken liefern ein gemischtes Bild für die Liquiditätsaussichten."
     }
    }
   },
@@ -2417,7 +2431,7 @@
     "Atlanta-Fed-GDPNow-Schätzung",
     "Konjunktur & Kapitalverfügbarkeit"
    ],
-   "rolle": "Der Häusermarkt dient traditionell als verlässlicher Frühindikator für eine bevorstehende Abkühlung der Gesamtkonjunktur.",
+   "rolle": "Schwache Daten bei Hausbauern und zyklischem Konsum verdeutlichen eine spürbare Abkühlung der Wirtschaft.",
    "tage": {
     "2026-10-01": {
      "p": 0,
@@ -2564,12 +2578,13 @@
      "rolle": "Der Indikator belegt, dass die Notenbanken mit ihrer Straffung die Wirtschaft massiv abkühlen."
     },
     "2026-12-17": {
-     "p": -2,
+     "p": -3,
      "namen": [
       "US-Konjunkturdaten (PMI & GDPNow)",
-      "US-Immobilienmarkt"
+      "US-Immobilienmarkt",
+      "US-Konjunktur- und Wohnbaudaten"
      ],
-     "rolle": "Der Häusermarkt dient traditionell als verlässlicher Frühindikator für eine bevorstehende Abkühlung der Gesamtkonjunktur."
+     "rolle": "Schwache Daten bei Hausbauern und zyklischem Konsum verdeutlichen eine spürbare Abkühlung der Wirtschaft."
     }
    }
   },
