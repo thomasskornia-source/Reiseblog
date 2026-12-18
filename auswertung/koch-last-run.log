@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   uC1q7kSbDUA 2026-12-18 Micron boomt und genau das wird zum Problem!
    K9GAA06meNc 2026-12-17 Explosive Rally | Micron nach robusten Zahlen unter Druck. Nike verfeh
    wxfOajbzYyo 2026-12-17 Tech-Rallye setzt sich fort | Häusermarkt kühlt merklich ab
    GqPr8nRSuYg 2026-12-16 Rally wurde im Tagesverlauf getestet - hat aber gehalten!
@@ -6,5 +7,29 @@ Feed: 15 Videos
    c5rLGw3rCHI 2026-12-15 Niemand will Held spielen | Rezessionsrisiken steigen
    eJS2fYMI53E 2026-12-15 Cyber-Angst treibt Milliarden. Cloudflare profitiert. Oracle fest nach
    l2FfwcWtnA0 2026-12-14 US-Banken schlittern in Bärenmarkt | Oracle meldet heute Abend.
-   mCQUn2QHoKA 2026-12-14 Jetzt muss Oracle liefern! Wall Street bleibt angeschlagen.
-Nichts Neues.
+Werte aus: uC1q7kSbDUA Micron boomt und genau das wird zum Problem! 2026-12-18 opening
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Score -10 Pfeil seitwaerts (111650 Tokens)
