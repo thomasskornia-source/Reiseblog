@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "gesamt": {
   "score": 0,
   "pfeil": "seitwaerts",
@@ -10,7 +10,7 @@
   {
    "id": "vix",
    "name": "VIX (Angstbarometer)",
-   "wert": 23.77,
+   "wert": 20.38,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "normal bis nervös",
@@ -18,7 +18,6 @@
    "quelle": "Cboe über Yahoo (^VIX)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "reihe": [
-    15.67,
     14.87,
     16.07,
     16.04,
@@ -77,15 +76,16 @@
     23.25,
     24.61,
     25.4,
-    23.77
+    23.77,
+    20.38
    ],
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "alter_tage": 1
   },
   {
    "id": "kurve",
    "name": "VIX-Kurve (VIX / VIX3M)",
-   "wert": 0.97,
+   "wert": 0.926,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "neutral",
@@ -93,7 +93,6 @@
    "quelle": "Cboe über Yahoo (^VIX, ^VIX3M)",
    "url": "https://finance.yahoo.com/quote/%5EVIX3M",
    "reihe": [
-    0.838,
     0.85,
     0.829,
     0.882,
@@ -152,9 +151,10 @@
     0.96,
     0.982,
     0.983,
-    0.97
+    0.97,
+    0.926
    ],
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "alter_tage": 1
   },
   {
@@ -230,7 +230,7 @@
     0.3
    ],
    "datum": "2026-12-16",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "pc",
@@ -305,13 +305,13 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2631,
+   "alter_tage": 2632,
    "veraltet": true
   },
   {
    "id": "fg",
    "name": "Fear & Greed (CNN)",
-   "wert": 23,
+   "wert": 32,
    "einheit": "",
    "pfeil": "runter",
    "text": "Angst",
@@ -319,7 +319,6 @@
    "quelle": "CNN Business",
    "url": "https://edition.cnn.com/markets/fear-and-greed",
    "reihe": [
-    36.914,
     32.4,
     31.057,
     30.314,
@@ -377,10 +376,11 @@
     27.8,
     25.771,
     24.029,
-    22.571,
-    22.571
+    28.2,
+    32.029,
+    32.029
    ],
-   "datum": "2026-12-16",
+   "datum": "2026-12-17",
    "alter_tage": 1
   }
  ],
@@ -388,10 +388,10 @@
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 79.65,
+   "wert": 80.67,
    "einheit": " $",
    "pfeil": "seitwaerts",
-   "text": "20 Tage: -4,3 %",
+   "text": "20 Tage: -3,1 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
@@ -455,9 +455,9 @@
     77.52,
     76.08,
     78.34,
-    79.65
+    80.67
    ],
-   "datum": "2026-12-17",
+   "datum": "2026-12-18",
    "max_alter": 7,
    "alter_tage": 0
   }
@@ -637,6 +637,10 @@
   },
   {
    "d": "2026-12-17",
+   "score": 0
+  },
+  {
+   "d": "2026-12-18",
    "score": 0
   }
  ],
