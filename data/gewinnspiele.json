@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17",
+ "stand": "2026-12-18",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -599,6 +599,31 @@
    "url": "https://www.meinschiff.com/de/gewinnspiel-galeria",
    "hinweis": "Reise 05.–12.09.2027 ab/bis Hamburg, An- und Abreise nicht inklusive. Name und E-Mail, Newsletter freiwillig. Kein Kauf nötig. Wert grob geschätzt.",
    "neu": "2026-12-17"
+  },
+  {
+   "id": "bikex-faaker-see",
+   "art": "hotel",
+   "titel": "2 Nächte im Naturel Dorf Schönleitn am Faaker See (lake.bike)",
+   "veranstalter": "BikeX",
+   "wert": 800,
+   "bis": "2026-12-31",
+   "url": "https://www.bike-x.de/blog/bikex-weihnachts-gewinnspiel-2026-mountainbike-urlaub-in-der-lake-bike-region/",
+   "frage": "Wie viele Fahrrad-Werkzeugkoffer haben wir in unserem 2026er Praxistest verglichen?",
+   "hinweis": "Formular am Seitenende mit Antwort, danach Bestätigungsmail anklicken. Für 2 Personen mit Halbpension, Spa und Trail-Tickets. Tipp zur Antwort: BikeX-Test der Werkzeugkoffer (Unior Pro, Topeak). Teilnahme bis 31.12., 23:59 Uhr.",
+   "neu": "2026-12-18"
+  },
+  {
+   "id": "advent-oberoesterreich",
+   "art": "advent",
+   "preisart": "hotel",
+   "titel": "Oberösterreich-Adventkalender: täglich ein Urlaub",
+   "veranstalter": "Oberösterreich Tourismus",
+   "wert": 600,
+   "start": "2026-12-01",
+   "bis": "2026-12-24",
+   "url": "https://www.oberoesterreich.at/adventkalender.html",
+   "hinweis": "Täglich ein Türchen mit eigener Gewinnspielseite, meist Hotel- und Wellnessaufenthalte. Am 18.12.: Romantikurlaub im BERGERGUT (2 Nächte für 2). Teilnahmebedingungen je Türchen lesen (Österreich). Wert geschätzt.",
+   "neu": "2026-12-18"
   }
  ]
 }
