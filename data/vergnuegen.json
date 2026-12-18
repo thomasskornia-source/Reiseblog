@@ -2450,26 +2450,6 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-3aec36462e",
-  "rubrik": "tv",
-  "titel": "Die Glasbläserin",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:16",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historienfilm aus dem Jahr 2016 über das Handwerk in einer thüringischen Glasbläserei. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-18",
-  "thema": "3sat"
- },
- {
   "id": "tv-f39545b096",
   "rubrik": "tv",
   "titel": "Albanien - Geheimtipp und Abenteuer",
@@ -2490,6 +2470,106 @@
   "thema": "3sat"
  },
  {
+  "id": "tv-7bb8e2566f",
+  "rubrik": "tv",
+  "titel": "Der kleine Lord",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der New Yorker Junge Ceddie erfährt unverhofft, dass sein adliger Großvater in England nach ihm sucht. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-18",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-76f93ab260",
+  "rubrik": "tv",
+  "titel": "Die Chefin - Schwarzmond",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Vera Lanz untersucht den bizarren Mord an einer Parapsychologin auf einem Feld bei München. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-18",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-3aec36462e",
+  "rubrik": "tv",
+  "titel": "Die Glasbläserin",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "20:16",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Historienfilm aus dem Jahr 2016 über das Handwerk in einer thüringischen Glasbläserei. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-18",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-7d8ebda2a6",
+  "rubrik": "tv",
+  "titel": "Die besten Wintersport-Momente 2026",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Rückblick auf die Höhepunkte des Wintersports im Jahr 2026. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-18",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-1482f3d4c9",
+  "rubrik": "tv",
+  "titel": "Expedition in die Heimat",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reisereportage auf regionaler Erkundungstour. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-18",
+  "thema": "SWR"
+ },
+ {
   "id": "tv-ba20276881",
   "rubrik": "tv",
   "titel": "Insel-Hausmeister vor der Küste Irlands",
@@ -2508,6 +2588,106 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-18",
   "thema": "ARTE"
+ },
+ {
+  "id": "tv-9ac622ab02",
+  "rubrik": "tv",
+  "titel": "Landgasthäuser",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kulinarikmagazin aus Deutschland über regionale Gasthäuser und Gerichte. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-18",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-9616c89dcb",
+  "rubrik": "tv",
+  "titel": "Mitternachtsspitzen",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kabarettsendung aus Köln mit satirischen Beiträgen. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-18",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-4146480508",
+  "rubrik": "tv",
+  "titel": "SOKO Leipzig",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "21:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Krimiserie aus dem Jahr 2026. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-18",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-42f1f5ccf9",
+  "rubrik": "tv",
+  "titel": "Sportschau vor acht",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kompakter Ausblick auf den anstehenden Bundesliga-Spieltag und die sportlichen Höhepunkte am Wochenende. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-18",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-c071f7ef80",
+  "rubrik": "tv",
+  "titel": "Sternstunden-Adventskalender",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-18",
+  "datum_bis": "",
+  "zeit": "19:58",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Gesellschaftsmagazin zur alljährlichen Benefizaktion. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-18",
+  "thema": "BR"
  },
  {
   "id": "tv-d3533aa90a",
@@ -2550,46 +2730,6 @@
   "thema": "ARTE"
  },
  {
-  "id": "tv-9ac622ab02",
-  "rubrik": "tv",
-  "titel": "Landgasthäuser",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kulinarikmagazin aus Deutschland über regionale Gasthäuser und Gerichte. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "BR"
- },
- {
-  "id": "tv-c071f7ef80",
-  "rubrik": "tv",
-  "titel": "Sternstunden-Adventskalender",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:58",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gesellschaftsmagazin zur alljährlichen Benefizaktion. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "BR"
- },
- {
   "id": "tv-b57f89cc78",
   "rubrik": "tv",
   "titel": "Watzmann ermittelt",
@@ -2630,64 +2770,24 @@
   "thema": "BR"
  },
  {
-  "id": "tv-42f1f5ccf9",
+  "id": "tv-95db3d8669",
   "rubrik": "tv",
-  "titel": "Sportschau vor acht",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kompakter Ausblick auf den anstehenden Bundesliga-Spieltag und die sportlichen Höhepunkte am Wochenende. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-18",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-7bb8e2566f",
-  "rubrik": "tv",
-  "titel": "Der kleine Lord",
-  "ort": "Das Erste",
+  "titel": "Weihnachten in Rothenburg ob der Tauber",
+  "ort": "SWR",
   "adresse": "",
   "datum": "2026-12-18",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Der New Yorker Junge Ceddie erfährt unverhofft, dass sein adliger Großvater in England nach ihm sucht. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-18",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-f87c1ae620",
-  "rubrik": "tv",
-  "titel": "die nordstory - Weihnachten im Watt",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Porträt der winterlichen Festtage auf den Inseln Amrum, Föhr und der Hallig Oland. Programm kann sich ändern.",
+  "kurz": "Reisereportage über die festliche Adventsstimmung im mittelfränkischen Rothenburg. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
   "stand": "2026-12-18",
-  "thema": "NDR"
+  "thema": "SWR"
  },
  {
   "id": "tv-dee1cd57bd",
@@ -2710,123 +2810,23 @@
   "thema": "NDR"
  },
  {
-  "id": "tv-95db3d8669",
+  "id": "tv-f87c1ae620",
   "rubrik": "tv",
-  "titel": "Weihnachten in Rothenburg ob der Tauber",
-  "ort": "SWR",
+  "titel": "die nordstory - Weihnachten im Watt",
+  "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-18",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Reisereportage über die festliche Adventsstimmung im mittelfränkischen Rothenburg. Programm kann sich ändern.",
+  "kurz": "Porträt der winterlichen Festtage auf den Inseln Amrum, Föhr und der Hallig Oland. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-18",
-  "thema": "SWR"
- },
- {
-  "id": "tv-1482f3d4c9",
-  "rubrik": "tv",
-  "titel": "Expedition in die Heimat",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reisereportage auf regionaler Erkundungstour. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-18",
-  "thema": "SWR"
- },
- {
-  "id": "tv-9616c89dcb",
-  "rubrik": "tv",
-  "titel": "Mitternachtsspitzen",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kabarettsendung aus Köln mit satirischen Beiträgen. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "WDR"
- },
- {
-  "id": "tv-7d8ebda2a6",
-  "rubrik": "tv",
-  "titel": "Die besten Wintersport-Momente 2026",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Rückblick auf die Höhepunkte des Wintersports im Jahr 2026. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-76f93ab260",
-  "rubrik": "tv",
-  "titel": "Die Chefin - Schwarzmond",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Vera Lanz untersucht den bizarren Mord an einer Parapsychologin auf einem Feld bei München. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-4146480508",
-  "rubrik": "tv",
-  "titel": "SOKO Leipzig",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Krimiserie aus dem Jahr 2026. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
+  "thema": "NDR"
  }
 ]
