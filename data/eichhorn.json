@@ -1,6 +1,32 @@
 {
  "beitraege": [
   {
+   "id": "MMDxr7wM-rg",
+   "titel": "MicroStrategy: Wer zahlt für die Vorzugsaktie?",
+   "datum": "2026-12-18",
+   "zeit": "2026-12-18T13:30:28+00:00",
+   "thema": "Kritik an der fortlaufenden Aktienverwässerung von MicroStrategy zur Finanzierung von Bitcoin-Käufen und Vorzugsaktien.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Vorsicht bei Aktien von Unternehmen, die fortlaufend neue Stammaktien zur Kapitalbeschaffung emittieren und Altaktionäre verwässern.",
+     "zahl": "",
+     "begruendung": "Durch die ständige Verwässerung finanzieren Stammaktionäre im Wesentlichen Vorzugsaktionäre und tragen das Verlustrisiko.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [],
+   "quellen": [],
+   "zitate": [
+    "Aktien ausgeben ist erst mal per se eine Verwässerung.",
+    "Ihr seid als Stammaktionäre die Deppen und die Financiers"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 8214
+  },
+  {
    "id": "V3yN0Q-cWTw",
    "titel": "Warum ich zum Jahresende alle Optionen schließe",
    "datum": "2026-12-17",
@@ -2390,7 +2416,8 @@
   "LvpBBtsB_-A",
   "UAP9NEB_3Sw",
   "H1nu_em0ShI",
-  "V3yN0Q-cWTw"
+  "V3yN0Q-cWTw",
+  "MMDxr7wM-rg"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2407,5 +2434,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-17T11:50Z"
+ "stand": "2026-12-19T10:58Z"
 }
