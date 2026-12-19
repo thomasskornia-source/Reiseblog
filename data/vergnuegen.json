@@ -2359,383 +2359,343 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-f39545b096",
+  "id": "tv-4ba522780d",
   "rubrik": "tv",
-  "titel": "Albanien - Geheimtipp und Abenteuer",
+  "titel": "Die Zauberflöte - Winterklang Salzburg",
   "ort": "3sat",
   "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentarische Reise durch die Landschaften und Kultur Albaniens. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-18",
-  "thema": "3sat"
- },
- {
-  "id": "tv-7bb8e2566f",
-  "rubrik": "tv",
-  "titel": "Der kleine Lord",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Der New Yorker Junge Ceddie erfährt unverhofft, dass sein adliger Großvater in England nach ihm sucht. Programm kann sich ändern.",
+  "kurz": "Aufführung von Mozarts Oper Die Zauberflöte im Rahmen des Winterklangs Salzburg. Programm kann sich ändern.",
   "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-18",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-76f93ab260",
-  "rubrik": "tv",
-  "titel": "Die Chefin - Schwarzmond",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Vera Lanz untersucht den bizarren Mord an einer Parapsychologin auf einem Feld bei München. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-3aec36462e",
-  "rubrik": "tv",
-  "titel": "Die Glasbläserin",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:16",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historienfilm aus dem Jahr 2016 über das Handwerk in einer thüringischen Glasbläserei. Programm kann sich ändern.",
-  "tags": [
-   "Film"
+   "Show"
   ],
   "quelle": "hoerzu.de",
   "url": "https://www.3sat.de/",
-  "stand": "2026-12-18",
+  "stand": "2026-12-19",
   "thema": "3sat"
  },
  {
-  "id": "tv-7d8ebda2a6",
+  "id": "tv-5dacdd0820",
   "rubrik": "tv",
-  "titel": "Die besten Wintersport-Momente 2026",
-  "ort": "ZDF",
+  "titel": "Hazel Brugger - Mein Mixtape",
+  "ort": "3sat",
   "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
-  "zeit": "19:45",
+  "zeit": "21:46",
   "preis": "",
   "dauer": "",
-  "kurz": "Rückblick auf die Höhepunkte des Wintersports im Jahr 2026. Programm kann sich ändern.",
+  "kurz": "Bühnen- und Comedyprogramm mit Komikerin Hazel Brugger. Dauer: ca. 89 Minuten. Programm kann sich ändern.",
   "tags": [
-   "Doku"
+   "Show"
   ],
   "quelle": "hoerzu.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-19",
+  "thema": "3sat"
  },
  {
-  "id": "tv-1482f3d4c9",
+  "id": "tv-db95942b4f",
   "rubrik": "tv",
-  "titel": "Expedition in die Heimat",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reisereportage auf regionaler Erkundungstour. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-18",
-  "thema": "SWR"
- },
- {
-  "id": "tv-ba20276881",
-  "rubrik": "tv",
-  "titel": "Insel-Hausmeister vor der Küste Irlands",
+  "titel": "Tracks East",
   "ort": "ARTE",
   "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "19:40",
   "preis": "",
   "dauer": "",
-  "kurz": "Reportage über das Leben und Arbeiten eines Hausmeisters auf einer irischen Insel. Programm kann sich ändern.",
+  "kurz": "Deutsch-französisches Jugendmagazin mit aktuellen Kultur- und Gesellschaftsbeiträgen. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
   "quelle": "hoerzu.de",
   "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-18",
+  "stand": "2026-12-19",
   "thema": "ARTE"
  },
  {
-  "id": "tv-9ac622ab02",
+  "id": "tv-7c923bef10",
   "rubrik": "tv",
-  "titel": "Landgasthäuser",
+  "titel": "Ozeane mit David Attenborough",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über die Weltmeere, moderiert von David Attenborough. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-19",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-33e75a0aaa",
+  "rubrik": "tv",
+  "titel": "Ebbe - Ein tierisches Kammerspiel",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "21:35",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Naturdokumentation über die faszinierende Tierwelt im Rhythmus der Gezeiten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-19",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-2a00c1ebef",
+  "rubrik": "tv",
+  "titel": "Kunst + Krempel",
   "ort": "BR",
   "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "19:30",
   "preis": "",
   "dauer": "",
-  "kurz": "Kulinarikmagazin aus Deutschland über regionale Gasthäuser und Gerichte. Programm kann sich ändern.",
+  "kurz": "Bayerisches Kunst- und Antiquitätenmagazin mit Expertisen und Beratungen. Dauer: ca. 28 Minuten. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
   "quelle": "hoerzu.de",
   "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
+  "stand": "2026-12-19",
   "thema": "BR"
  },
  {
-  "id": "tv-9616c89dcb",
+  "id": "tv-849b547d98",
   "rubrik": "tv",
-  "titel": "Mitternachtsspitzen",
-  "ort": "WDR",
+  "titel": "Sternstunden-Adventskalender",
+  "ort": "BR",
   "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "19:58",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurzes Gesellschaftsmagazin im Rahmen der ARD-Sternstunden-Aktion mit einer Dauer von 2 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-1215184859",
+  "rubrik": "tv",
+  "titel": "Hubert und Staller",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Kabarettsendung aus Köln mit satirischen Beiträgen. Programm kann sich ändern.",
+  "kurz": "Krimiserie mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-d1c72c977d",
+  "rubrik": "tv",
+  "titel": "Weihnachten für Einsteiger",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Fernsehfilm mit weihnachtlicher Handlung und einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-0d8770cdcf",
+  "rubrik": "tv",
+  "titel": "Die große Maus-Show",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Unterhaltungsshow zur Einstimmung auf Weihnachten mit Christoph Maria Herbst, Wincent Weiss sowie Siegfried & Joy. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-19",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-653cbd6fd5",
+  "rubrik": "tv",
+  "titel": "Morden im Norden - Weil du böse bist",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Norddeutscher Kriminalfilm aus dem Jahr 2025 mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-fd622f25bb",
+  "rubrik": "tv",
+  "titel": "Nord bei Nordwest - Ho-Ho-Ho!",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kriminalfilm von der Küste zur Weihnachtszeit mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-bc0c248ddf",
+  "rubrik": "tv",
+  "titel": "Unsere Pauker gehen in die Luft",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Filmkomödie mit einer Sendedauer von rund 95 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-19",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-b4368366b0",
+  "rubrik": "tv",
+  "titel": "Das Jahr 1976 - So war's im Südwesten",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "21:55",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarischer Rückblick auf die Geschehnisse des Jahres 1976 im Südwesten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-19",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-e38a939eff",
+  "rubrik": "tv",
+  "titel": "NRW feiert Advent 2026 Live",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-19",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Live übertragenes Adventskonzert aus Nordrhein-Westfalen mit einer Dauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "hoerzu.de",
   "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-18",
+  "stand": "2026-12-19",
   "thema": "WDR"
  },
  {
-  "id": "tv-4146480508",
+  "id": "tv-4b5c80a8a3",
   "rubrik": "tv",
-  "titel": "SOKO Leipzig",
-  "ort": "ZDF",
+  "titel": "Das Weihnachtsschnitzel",
+  "ort": "WDR",
   "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Krimiserie aus dem Jahr 2026. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-18",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-42f1f5ccf9",
-  "rubrik": "tv",
-  "titel": "Sportschau vor acht",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kompakter Ausblick auf den anstehenden Bundesliga-Spieltag und die sportlichen Höhepunkte am Wochenende. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-18",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-c071f7ef80",
-  "rubrik": "tv",
-  "titel": "Sternstunden-Adventskalender",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "19:58",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gesellschaftsmagazin zur alljährlichen Benefizaktion. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "BR"
- },
- {
-  "id": "tv-d3533aa90a",
-  "rubrik": "tv",
-  "titel": "Sturm kommt auf",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historienfilm aus Österreich und Deutschland (2025). Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-18",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-0e3681bf92",
-  "rubrik": "tv",
-  "titel": "Sturm kommt auf",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Fortsetzung des deutsch-österreichischen Historienfilms. Programm kann sich ändern.",
+  "kurz": "Komödiantischer Spielfilm zur Weihnachtszeit mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
   "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-18",
-  "thema": "ARTE"
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-19",
+  "thema": "WDR"
  },
  {
-  "id": "tv-b57f89cc78",
+  "id": "tv-117222a3b6",
   "rubrik": "tv",
-  "titel": "Watzmann ermittelt",
-  "ort": "BR",
+  "titel": "München Mord - Das Recht auf Glück",
+  "ort": "ZDF",
   "adresse": "",
-  "datum": "2026-12-18",
+  "datum": "2026-12-19",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Deutsche Krimiserie im oberbayerischen Berchtesgadener Land. Programm kann sich ändern.",
+  "kurz": "Ludwig Schaller und sein Münchner Team ermitteln in ihrem 24. Fall, nachdem eine Person tot aufgefunden wurde. Programm kann sich ändern.",
   "tags": [
-   "Serie"
+   "Film"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "BR"
- },
- {
-  "id": "tv-1c1b873731",
-  "rubrik": "tv",
-  "titel": "Watzmann ermittelt",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Weitere Episode der bayerischen Kriminalserie. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "BR"
- },
- {
-  "id": "tv-95db3d8669",
-  "rubrik": "tv",
-  "titel": "Weihnachten in Rothenburg ob der Tauber",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reisereportage über die festliche Adventsstimmung im mittelfränkischen Rothenburg. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-18",
-  "thema": "SWR"
- },
- {
-  "id": "tv-dee1cd57bd",
-  "rubrik": "tv",
-  "titel": "Yared kommt rum im Advent",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "21:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Yared Dibaba sammelt vorweihnachtliche Geschichten aus dem Ort Bötersen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "NDR"
- },
- {
-  "id": "tv-f87c1ae620",
-  "rubrik": "tv",
-  "titel": "die nordstory - Weihnachten im Watt",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-18",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Porträt der winterlichen Festtage auf den Inseln Amrum, Föhr und der Hallig Oland. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-18",
-  "thema": "NDR"
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-19",
+  "thema": "ZDF"
  }
 ]
