@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19",
+ "stand": "2026-12-20",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -624,6 +624,30 @@
    "url": "https://www.oberoesterreich.at/adventkalender.html",
    "hinweis": "Täglich ein Türchen mit eigener Gewinnspielseite, meist Hotel- und Wellnessaufenthalte. Teilnahmebedingungen je Türchen lesen (Österreich). Wert geschätzt.",
    "neu": "2026-12-18"
+  },
+  {
+   "id": "ams-best-cars-2027",
+   "art": "auto",
+   "titel": "3 Elektroautos (zusammen über 200.000 €) bei der Leserwahl BEST CARS 2027",
+   "veranstalter": "auto motor und sport",
+   "wert": 60000,
+   "bis": "2027-01-14",
+   "url": "https://www.auto-motor-und-sport.de/verkehr/leserwahl-best-cars-2027-waehlen-sie-hier-die-besten-autos-des-jahres/",
+   "hinweis": "Online-Leserwahl ausfüllen (Link im Artikel), ab 18, Übergabe in Deutschland. Gewinner werden mit Name und Ort im Heft genannt. Kein Kauf nötig. Wert je Auto geschätzt.",
+   "neu": "2026-12-20"
+  },
+  {
+   "id": "rewe-reisen-ahlbeck",
+   "art": "reise",
+   "titel": "4 Tage im SEETELHOTEL Ostseehotel Ahlbeck (Usedom), Termin 2027 frei wählbar",
+   "veranstalter": "REWE Reisen",
+   "wert": 800,
+   "bis": "2027-01-31",
+   "url": "https://www.rewe-reisen.de/gewinnspiel/dealstart.html",
+   "frage": "Auf welcher Ostseeinsel liegt das SEETELHOTEL Ostseehotel Ahlbeck?",
+   "loesung": "Usedom",
+   "hinweis": "Frage beantworten, Kontaktdaten angeben. Social-Media-Aktionen nur freiwillig (mehr Chancen). Kein Kauf nötig. Wert geschätzt.",
+   "neu": "2026-12-20"
   }
  ]
 }
