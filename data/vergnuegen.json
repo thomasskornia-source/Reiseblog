@@ -2139,50 +2139,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-mission-impossible-the-final-reckoning",
-  "rubrik": "stream",
-  "titel": "Mission: Impossible – The Final Reckoning",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ethan Hunt jagt eine außer Kontrolle geratene KI; Agentenspektakel, seit 18. Dezember bei Netflix.",
-  "tags": [
-   "Film",
-   "Action",
-   "Thriller"
-  ],
-  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-20",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-ray-gunn",
-  "rubrik": "stream",
-  "titel": "Ray Gunn",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Animierter Sci-Fi-Noir: Ein Detektiv gerät in der Retro-Zukunft in eine Verschwörung. Seit 18. Dezember bei Netflix.",
-  "tags": [
-   "Film",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-20",
-  "thema": "Netflix"
- },
- {
   "id": "stream-die-wannseekonferenz",
   "rubrik": "stream",
   "titel": "Die Wannseekonferenz",
@@ -2203,6 +2159,92 @@
   "url": "https://www.3sat.de/mediathek",
   "stand": "2026-12-20",
   "thema": "3sat Mediathek"
+ },
+ {
+  "id": "stream-die-falsche-tochter",
+  "rubrik": "stream",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dramaserie um eine falsche Identität; seit 4. Dezember im ZDF-Streaming. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama"
+  ],
+  "quelle": "zdfheute Streaming-Highlights im Dezember 2026",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-20",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-die-are-morde",
+  "rubrik": "stream",
+  "titel": "Die Åre-Morde",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Mystery-Krimi aus Schweden, Staffel 2 seit 20. Dezember bei Netflix.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Thriller"
+  ],
+  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-20",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-maria-wern-kripo-gotland",
+  "rubrik": "stream",
+  "titel": "Maria Wern, Kripo Gotland",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Schwedische Krimireihe, zehnte Staffel mit vier Filmen, ab 22. Dezember. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi"
+  ],
+  "quelle": "ARD Mediathek Highlights Dezember 2026 (Presseportal)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-20",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-mission-impossible-the-final-reckoning",
+  "rubrik": "stream",
+  "titel": "Mission: Impossible – The Final Reckoning",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ethan Hunt jagt eine außer Kontrolle geratene KI; Agentenspektakel, seit 18. Dezember bei Netflix.",
+  "tags": [
+   "Film",
+   "Action",
+   "Thriller"
+  ],
+  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-20",
+  "thema": "Netflix"
  },
  {
   "id": "stream-parasite",
@@ -2248,9 +2290,9 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-trinity",
+  "id": "stream-ray-gunn",
   "rubrik": "stream",
-  "titel": "Trinity",
+  "titel": "Ray Gunn",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2258,59 +2300,16 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thrillerserie, seit 1. Dezember bei Netflix.",
+  "kurz": "Animierter Sci-Fi-Noir: Ein Detektiv gerät in der Retro-Zukunft in eine Verschwörung. Seit 18. Dezember bei Netflix.",
   "tags": [
-   "Serie",
-   "Thriller",
-   "Drama"
+   "Film",
+   "Sci-Fi",
+   "Action"
   ],
   "quelle": "kino.de Neu auf Netflix im Dezember 2026",
   "url": "https://www.netflix.com",
   "stand": "2026-12-20",
   "thema": "Netflix"
- },
- {
-  "id": "stream-die-are-morde",
-  "rubrik": "stream",
-  "titel": "Die Åre-Morde",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Mystery-Krimi aus Schweden, Staffel 2 seit 20. Dezember bei Netflix.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Thriller"
-  ],
-  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-20",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-die-falsche-tochter",
-  "rubrik": "stream",
-  "titel": "Die falsche Tochter",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dramaserie um eine falsche Identität; seit 4. Dezember im ZDF-Streaming. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama"
-  ],
-  "quelle": "zdfheute Streaming-Highlights im Dezember 2026",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-20",
-  "thema": "ZDF Mediathek"
  },
  {
   "id": "stream-ritus",
@@ -2335,25 +2334,66 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-maria-wern-kripo-gotland",
+  "id": "stream-trinity",
   "rubrik": "stream",
-  "titel": "Maria Wern, Kripo Gotland",
-  "ort": "ARD Mediathek",
+  "titel": "Trinity",
+  "ort": "Netflix",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Schwedische Krimireihe, zehnte Staffel mit vier Filmen, ab 22. Dezember. Verfügbarkeit bitte prüfen.",
+  "kurz": "Thrillerserie, seit 1. Dezember bei Netflix.",
   "tags": [
    "Serie",
-   "Krimi"
+   "Thriller",
+   "Drama"
   ],
-  "quelle": "ARD Mediathek Highlights Dezember 2026 (Presseportal)",
-  "url": "https://www.ardmediathek.de",
+  "quelle": "kino.de Neu auf Netflix im Dezember 2026",
+  "url": "https://www.netflix.com",
   "stand": "2026-12-20",
-  "thema": "ARD Mediathek"
+  "thema": "Netflix"
+ },
+ {
+  "id": "tv-8a90cbe028",
+  "rubrik": "tv",
+  "titel": "Dr. Nice",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Romantischer Film mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-20",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-a649dd0b18",
+  "rubrik": "tv",
+  "titel": "Sportschau - Bundesliga am Sonntag",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sportberichte und Zusammenfassungen der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "NDR"
  },
  {
   "id": "tv-23023931b7",
@@ -2396,46 +2436,6 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-a2f3e58b9b",
-  "rubrik": "tv",
-  "titel": "Weihnachtslandpartie: Worpswede, Moor und Meer",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentarische Reise durch Worpswede, das Moor und ans Meer. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "NDR"
- },
- {
-  "id": "tv-a649dd0b18",
-  "rubrik": "tv",
-  "titel": "Sportschau - Bundesliga am Sonntag",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sportberichte und Zusammenfassungen der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "NDR"
- },
- {
   "id": "tv-2dbbb0a12e",
   "rubrik": "tv",
   "titel": "Terra X",
@@ -2456,23 +2456,23 @@
   "thema": "ZDF"
  },
  {
-  "id": "tv-8a90cbe028",
+  "id": "tv-a2f3e58b9b",
   "rubrik": "tv",
-  "titel": "Dr. Nice",
-  "ort": "ZDF",
+  "titel": "Weihnachtslandpartie: Worpswede, Moor und Meer",
+  "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-20",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Romantischer Film mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Dokumentarische Reise durch Worpswede, das Moor und ans Meer. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Doku"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-20",
-  "thema": "ZDF"
+  "thema": "NDR"
  }
 ]
