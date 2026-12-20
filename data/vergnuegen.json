@@ -2139,346 +2139,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "tv-b4368366b0",
-  "rubrik": "tv",
-  "titel": "Das Jahr 1976 - So war's im Südwesten",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:55",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentarischer Rückblick auf die Geschehnisse des Jahres 1976 im Südwesten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-19",
-  "thema": "SWR"
- },
- {
-  "id": "tv-4b5c80a8a3",
-  "rubrik": "tv",
-  "titel": "Das Weihnachtsschnitzel",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Komödiantischer Spielfilm zur Weihnachtszeit mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "WDR"
- },
- {
-  "id": "tv-4ba522780d",
-  "rubrik": "tv",
-  "titel": "Die Zauberflöte - Winterklang Salzburg",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Aufführung von Mozarts Oper Die Zauberflöte im Rahmen des Winterklangs Salzburg. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-19",
-  "thema": "3sat"
- },
- {
-  "id": "tv-0d8770cdcf",
-  "rubrik": "tv",
-  "titel": "Die große Maus-Show",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Unterhaltungsshow zur Einstimmung auf Weihnachten mit Christoph Maria Herbst, Wincent Weiss sowie Siegfried & Joy. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-19",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-33e75a0aaa",
-  "rubrik": "tv",
-  "titel": "Ebbe - Ein tierisches Kammerspiel",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:35",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über die faszinierende Tierwelt im Rhythmus der Gezeiten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-19",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-5dacdd0820",
-  "rubrik": "tv",
-  "titel": "Hazel Brugger - Mein Mixtape",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:46",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bühnen- und Comedyprogramm mit Komikerin Hazel Brugger. Dauer: ca. 89 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-19",
-  "thema": "3sat"
- },
- {
-  "id": "tv-1215184859",
-  "rubrik": "tv",
-  "titel": "Hubert und Staller",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimiserie mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "BR"
- },
- {
-  "id": "tv-2a00c1ebef",
-  "rubrik": "tv",
-  "titel": "Kunst + Krempel",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bayerisches Kunst- und Antiquitätenmagazin mit Expertisen und Beratungen. Dauer: ca. 28 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "BR"
- },
- {
-  "id": "tv-653cbd6fd5",
-  "rubrik": "tv",
-  "titel": "Morden im Norden - Weil du böse bist",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Norddeutscher Kriminalfilm aus dem Jahr 2025 mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "NDR"
- },
- {
-  "id": "tv-117222a3b6",
-  "rubrik": "tv",
-  "titel": "München Mord - Das Recht auf Glück",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ludwig Schaller und sein Münchner Team ermitteln in ihrem 24. Fall, nachdem eine Person tot aufgefunden wurde. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-19",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-e38a939eff",
-  "rubrik": "tv",
-  "titel": "NRW feiert Advent 2026 Live",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Live übertragenes Adventskonzert aus Nordrhein-Westfalen mit einer Dauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "WDR"
- },
- {
-  "id": "tv-fd622f25bb",
-  "rubrik": "tv",
-  "titel": "Nord bei Nordwest - Ho-Ho-Ho!",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kriminalfilm von der Küste zur Weihnachtszeit mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "NDR"
- },
- {
-  "id": "tv-7c923bef10",
-  "rubrik": "tv",
-  "titel": "Ozeane mit David Attenborough",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über die Weltmeere, moderiert von David Attenborough. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-19",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-849b547d98",
-  "rubrik": "tv",
-  "titel": "Sternstunden-Adventskalender",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "19:58",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kurzes Gesellschaftsmagazin im Rahmen der ARD-Sternstunden-Aktion mit einer Dauer von 2 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "BR"
- },
- {
-  "id": "tv-db95942b4f",
-  "rubrik": "tv",
-  "titel": "Tracks East",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "19:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsch-französisches Jugendmagazin mit aktuellen Kultur- und Gesellschaftsbeiträgen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-19",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-bc0c248ddf",
-  "rubrik": "tv",
-  "titel": "Unsere Pauker gehen in die Luft",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Filmkomödie mit einer Sendedauer von rund 95 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-19",
-  "thema": "SWR"
- },
- {
-  "id": "tv-d1c72c977d",
-  "rubrik": "tv",
-  "titel": "Weihnachten für Einsteiger",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-19",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Fernsehfilm mit weihnachtlicher Handlung und einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-19",
-  "thema": "BR"
- },
- {
   "id": "stream-mission-impossible-the-final-reckoning",
   "rubrik": "stream",
   "titel": "Mission: Impossible – The Final Reckoning",
@@ -2694,5 +2354,125 @@
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-20",
   "thema": "ARD Mediathek"
+ },
+ {
+  "id": "tv-23023931b7",
+  "rubrik": "tv",
+  "titel": "Tatort: Murot und das Gespenst",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-20",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-91efd9526b",
+  "rubrik": "tv",
+  "titel": "Tatort: Stille Nacht",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kriminalfilm aus der Tatort-Reihe. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-20",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-a2f3e58b9b",
+  "rubrik": "tv",
+  "titel": "Weihnachtslandpartie: Worpswede, Moor und Meer",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarische Reise durch Worpswede, das Moor und ans Meer. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-a649dd0b18",
+  "rubrik": "tv",
+  "titel": "Sportschau - Bundesliga am Sonntag",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sportberichte und Zusammenfassungen der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-2dbbb0a12e",
+  "rubrik": "tv",
+  "titel": "Terra X",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation aus der Terra-X-Reihe. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-20",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-8a90cbe028",
+  "rubrik": "tv",
+  "titel": "Dr. Nice",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Romantischer Film mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-20",
+  "thema": "ZDF"
  }
 ]
