@@ -2356,44 +2356,124 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-8a90cbe028",
+  "id": "tv-67a0bb3725",
   "rubrik": "tv",
-  "titel": "Dr. Nice",
-  "ort": "ZDF",
+  "titel": "Schätze der Welt - Erbe der Menschheit",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Kulturreihe aus dem Jahr 2009 über bedeutende Kultur- und Naturerbestätten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-20",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-bbaa3730c7",
+  "rubrik": "tv",
+  "titel": "Zitronenherzen",
+  "ort": "3sat",
   "adresse": "",
   "datum": "2026-12-20",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Romantischer Film mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Deutsche Romantikkomödie aus dem Jahr 2024. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
   "stand": "2026-12-20",
-  "thema": "ZDF"
+  "thema": "3sat"
  },
  {
-  "id": "tv-a649dd0b18",
+  "id": "tv-049e292945",
   "rubrik": "tv",
-  "titel": "Sportschau - Bundesliga am Sonntag",
-  "ort": "NDR",
+  "titel": "Italien, meine Liebe",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsches Länderporträt aus dem Jahr 2016 über Italien. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-20",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-59f703d2f7",
+  "rubrik": "tv",
+  "titel": "Anna Karenina",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Historisches Drama aus dem Jahr 2012 mit einer internationalen Besetzung. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-20",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-146166a4f3",
+  "rubrik": "tv",
+  "titel": "Weihnachten mit André Rieu",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachtliches Konzert und Unterhaltung mit André Rieu. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-38eb6c4440",
+  "rubrik": "tv",
+  "titel": "Blickpunkt Sport",
+  "ort": "BR",
   "adresse": "",
   "datum": "2026-12-20",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Sportberichte und Zusammenfassungen der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
+  "kurz": "Sportmagazin am Sonntagabend mit aktuellen Berichten und Ergebnissen. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
   "stand": "2026-12-20",
-  "thema": "NDR"
+  "thema": "BR"
  },
  {
   "id": "tv-23023931b7",
@@ -2406,11 +2486,11 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "kurz": "Murot und Wächter ermitteln nach dem gewaltsamen Tod einer Altenpflegerin in deren durchwühlter Wohnung. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Serie"
   ],
-  "quelle": "tv-programmheute.de",
+  "quelle": "tvinfo.de",
   "url": "https://www.daserste.de/",
   "stand": "2026-12-20",
   "thema": "Das Erste"
@@ -2426,7 +2506,7 @@
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Kriminalfilm aus der Tatort-Reihe. Programm kann sich ändern.",
+  "kurz": "Krimireihe aus dem Jahr 2024 mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
@@ -2436,29 +2516,9 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-2dbbb0a12e",
+  "id": "tv-480524d77e",
   "rubrik": "tv",
-  "titel": "Terra X",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation aus der Terra-X-Reihe. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-20",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-a2f3e58b9b",
-  "rubrik": "tv",
-  "titel": "Weihnachtslandpartie: Worpswede, Moor und Meer",
+  "titel": "Weihnachtslandpartie - Worpswede, Moor und Meer",
   "ort": "NDR",
   "adresse": "",
   "datum": "2026-12-20",
@@ -2466,7 +2526,7 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentarische Reise durch Worpswede, das Moor und ans Meer. Programm kann sich ändern.",
+  "kurz": "Reisebericht über vorweihnachtliche Stimmung in Worpswede, im Moor und an der Küste. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
@@ -2474,5 +2534,145 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-20",
   "thema": "NDR"
+ },
+ {
+  "id": "tv-a649dd0b18",
+  "rubrik": "tv",
+  "titel": "Sportschau - Bundesliga am Sonntag",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Aktuelle Berichte über die Sonntagsspiele der Fußball-Bundesliga. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-080623787e",
+  "rubrik": "tv",
+  "titel": "Weihnachten mit André Rieu",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Musikalische Weihnachtssendung mit André Rieu. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-20",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-7835c1f885",
+  "rubrik": "tv",
+  "titel": "SWR Sport",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Sportberichterstattung und Analysen im SWR Fernsehen. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-20",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-f6a63fa3f3",
+  "rubrik": "tv",
+  "titel": "Wunderschön!",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Deutsche Reportagereihe aus dem Jahr 2026 über attraktive Urlaubsregionen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-1cdbe97957",
+  "rubrik": "tv",
+  "titel": "Sportschau Bundesliga am Sonntag",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zusammenfassung der Spiele der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-20",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-0b9e71d9de",
+  "rubrik": "tv",
+  "titel": "Faszination Erde - mit Hannah Emde Sambia - Wächter der Wildnis",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Hannah Emde erkundet Sambias Natur von den Viktoriafällen bis zum Busch und zeigt den Einsatz gegen frühere Wilderei. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-20",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-2b2cb7d8dc",
+  "rubrik": "tv",
+  "titel": "Dr. Nice Das Weihnachtswunder",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-20",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weihnachtsmuffel Dr. Moritz Nice landet durch Assistentin Charlie wider Willen mitten im glitzernden Weihnachtstrubel. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-20",
+  "thema": "ZDF"
  }
 ]
