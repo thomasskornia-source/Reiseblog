@@ -2356,17 +2356,17 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-c95cc30964",
+  "id": "tv-aacded1807",
   "rubrik": "tv",
-  "titel": "Wir singen! vor acht (5/7)",
+  "titel": "ARD Jahresrückblick 2026",
   "ort": "Das Erste",
   "adresse": "",
   "datum": "2026-12-21",
   "datum_bis": "",
-  "zeit": "19:45",
+  "zeit": "21:00",
   "preis": "",
   "dauer": "",
-  "kurz": "Gesangssendung im Vorabendprogramm des Ersten (fünfte von sieben Folgen). Programm kann sich ändern.",
+  "kurz": "Rückblick auf die prägenden Geschehnisse und Höhepunkte des Jahres 2026 (45 Minuten). Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
@@ -2396,26 +2396,6 @@
   "thema": "Das Erste"
  },
  {
-  "id": "tv-aacded1807",
-  "rubrik": "tv",
-  "titel": "ARD Jahresrückblick 2026",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Rückblick auf die prägenden Geschehnisse und Höhepunkte des Jahres 2026 (45 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-21",
-  "thema": "Das Erste"
- },
- {
   "id": "tv-c869823e86",
   "rubrik": "tv",
   "titel": "Markt",
@@ -2427,26 +2407,6 @@
   "preis": "",
   "dauer": "",
   "kurz": "Verbraucher- und Wirtschaftsmagazin des NDR Fernsehens (Dauer: 45 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-21",
-  "thema": "NDR"
- },
- {
-  "id": "tv-27ad6d4812",
-  "rubrik": "tv",
-  "titel": "die nordstory Spezial - Gutshäuser im Weihnachtsfieber",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über norddeutsche Gutshäuser im Advent zwischen Tradition und Tango (45 Min.). Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
@@ -2474,5 +2434,45 @@
   "url": "https://www.zdf.de/",
   "stand": "2026-12-21",
   "thema": "ZDF"
+ },
+ {
+  "id": "tv-c95cc30964",
+  "rubrik": "tv",
+  "titel": "Wir singen! vor acht (5/7)",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Gesangssendung im Vorabendprogramm des Ersten (fünfte von sieben Folgen). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-21",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-27ad6d4812",
+  "rubrik": "tv",
+  "titel": "die nordstory Spezial - Gutshäuser im Weihnachtsfieber",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über norddeutsche Gutshäuser im Advent zwischen Tradition und Tango (45 Min.). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-21",
+  "thema": "NDR"
  }
 ]
