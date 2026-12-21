@@ -2356,323 +2356,123 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-59f703d2f7",
+  "id": "tv-c95cc30964",
   "rubrik": "tv",
-  "titel": "Anna Karenina",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historisches Drama aus dem Jahr 2012 mit einer internationalen Besetzung. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-20",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-38eb6c4440",
-  "rubrik": "tv",
-  "titel": "Blickpunkt Sport",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sportmagazin am Sonntagabend mit aktuellen Berichten und Ergebnissen. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "BR"
- },
- {
-  "id": "tv-2b2cb7d8dc",
-  "rubrik": "tv",
-  "titel": "Dr. Nice Das Weihnachtswunder",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Weihnachtsmuffel Dr. Moritz Nice landet durch Assistentin Charlie wider Willen mitten im glitzernden Weihnachtstrubel. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-20",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-0b9e71d9de",
-  "rubrik": "tv",
-  "titel": "Faszination Erde - mit Hannah Emde Sambia - Wächter der Wildnis",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Hannah Emde erkundet Sambias Natur von den Viktoriafällen bis zum Busch und zeigt den Einsatz gegen frühere Wilderei. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-20",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-049e292945",
-  "rubrik": "tv",
-  "titel": "Italien, meine Liebe",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "19:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsches Länderporträt aus dem Jahr 2016 über Italien. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-20",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-7835c1f885",
-  "rubrik": "tv",
-  "titel": "SWR Sport",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Sportberichterstattung und Analysen im SWR Fernsehen. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-20",
-  "thema": "SWR"
- },
- {
-  "id": "tv-67a0bb3725",
-  "rubrik": "tv",
-  "titel": "Schätze der Welt - Erbe der Menschheit",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "19:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Kulturreihe aus dem Jahr 2009 über bedeutende Kultur- und Naturerbestätten. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-20",
-  "thema": "3sat"
- },
- {
-  "id": "tv-a649dd0b18",
-  "rubrik": "tv",
-  "titel": "Sportschau - Bundesliga am Sonntag",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Aktuelle Berichte über die Sonntagsspiele der Fußball-Bundesliga. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "NDR"
- },
- {
-  "id": "tv-1cdbe97957",
-  "rubrik": "tv",
-  "titel": "Sportschau Bundesliga am Sonntag",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zusammenfassung der Spiele der Fußball-Bundesliga am Sonntag. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "WDR"
- },
- {
-  "id": "tv-23023931b7",
-  "rubrik": "tv",
-  "titel": "Tatort: Murot und das Gespenst",
+  "titel": "Wir singen! vor acht (5/7)",
   "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "19:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Murot und Wächter ermitteln nach dem gewaltsamen Tod einer Altenpflegerin in deren durchwühlter Wohnung. Programm kann sich ändern.",
+  "kurz": "Gesangssendung im Vorabendprogramm des Ersten (fünfte von sieben Folgen). Programm kann sich ändern.",
   "tags": [
-   "Serie"
+   "Show"
   ],
-  "quelle": "tvinfo.de",
+  "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "thema": "Das Erste"
  },
  {
-  "id": "tv-91efd9526b",
+  "id": "tv-b3cb1b3569",
   "rubrik": "tv",
-  "titel": "Tatort: Stille Nacht",
+  "titel": "Die Wahrheit über Feinkost von Aldi und Lidl",
   "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "datum_bis": "",
-  "zeit": "21:45",
+  "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimireihe aus dem Jahr 2024 mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Dokumentation über Feinkost-Angebote bei den Discountern Aldi und Lidl (45 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-21",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-aacded1807",
+  "rubrik": "tv",
+  "titel": "ARD Jahresrückblick 2026",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Rückblick auf die prägenden Geschehnisse und Höhepunkte des Jahres 2026 (45 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-21",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-c869823e86",
+  "rubrik": "tv",
+  "titel": "Markt",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Verbraucher- und Wirtschaftsmagazin des NDR Fernsehens (Dauer: 45 Minuten). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-21",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-27ad6d4812",
+  "rubrik": "tv",
+  "titel": "die nordstory Spezial - Gutshäuser im Weihnachtsfieber",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über norddeutsche Gutshäuser im Advent zwischen Tradition und Tango (45 Min.). Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-21",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-e35f6598a6",
+  "rubrik": "tv",
+  "titel": "Nord Nord Mord - Sievers und die letzte Fähre",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-21",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kriminalfilm von der Nordsee mit Carl Sievers und seinem Ermittlerteam (90 Minuten). Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-20",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-146166a4f3",
-  "rubrik": "tv",
-  "titel": "Weihnachten mit André Rieu",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Weihnachtliches Konzert und Unterhaltung mit André Rieu. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "BR"
- },
- {
-  "id": "tv-080623787e",
-  "rubrik": "tv",
-  "titel": "Weihnachten mit André Rieu",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Musikalische Weihnachtssendung mit André Rieu. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-20",
-  "thema": "SWR"
- },
- {
-  "id": "tv-480524d77e",
-  "rubrik": "tv",
-  "titel": "Weihnachtslandpartie - Worpswede, Moor und Meer",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Reisebericht über vorweihnachtliche Stimmung in Worpswede, im Moor und an der Küste. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "NDR"
- },
- {
-  "id": "tv-f6a63fa3f3",
-  "rubrik": "tv",
-  "titel": "Wunderschön!",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Reportagereihe aus dem Jahr 2026 über attraktive Urlaubsregionen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-20",
-  "thema": "WDR"
- },
- {
-  "id": "tv-bbaa3730c7",
-  "rubrik": "tv",
-  "titel": "Zitronenherzen",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-20",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Deutsche Romantikkomödie aus dem Jahr 2024. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-20",
-  "thema": "3sat"
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-21",
+  "thema": "ZDF"
  }
 ]
