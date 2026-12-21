@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18",
+ "stand": "2026-12-21",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 42,
+   "tage_anzahl": 43,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-17",
+   "zuletzt": "2026-12-21",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorale Kapitalallokation & CapEx-Konzentration",
     "Sektorrotation in Value- und Standardwerte"
    ],
-   "rolle": "Der Halbleitersektor fungiert als zentraler Taktgeber für die aktuelle Erholungsbewegung an der Wall Street.",
+   "rolle": "Die Marktbreite ist zwar passabel, doch die Divergenz zwischen starken Hyperscalern und schwächelnden Retail- sowie Chipwerten mahnt zur Vorsicht.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -324,15 +324,22 @@
       "Halbleiter- und Tech-Sektor (SOX)"
      ],
      "rolle": "Der Halbleitersektor fungiert als zentraler Taktgeber für die aktuelle Erholungsbewegung an der Wall Street."
+    },
+    "2026-12-21": {
+     "p": 0,
+     "namen": [
+      "Marktbreite (S&P 500 vs. Equal Weight)"
+     ],
+     "rolle": "Die Marktbreite ist zwar passabel, doch die Divergenz zwischen starken Hyperscalern und schwächelnden Retail- sowie Chipwerten mahnt zur Vorsicht."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 38,
+   "tage_anzahl": 39,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-18",
+   "zuletzt": "2026-12-21",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -342,7 +349,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Ein positives Gamma dämpft Ausschläge und befreit den Handel von vorherigen Zwangsverkäufen.",
+   "rolle": "Ein abflauender Volatilitätsanstieg und nachlassendes Abwärtsmomentum deuten laut Morgan Stanley auf eine tragfähige Bodenbildung hin.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -624,6 +631,13 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Ein positives Gamma dämpft Ausschläge und befreit den Handel von vorherigen Zwangsverkäufen."
+    },
+    "2026-12-21": {
+     "p": 1,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Ein abflauender Volatilitätsanstieg und nachlassendes Abwärtsmomentum deuten laut Morgan Stanley auf eine tragfähige Bodenbildung hin."
     }
    }
   },
@@ -1158,6 +1172,241 @@
    }
   },
   {
+   "kategorie": "Zinsen & Notenbank",
+   "status": "bestaetigt",
+   "tage_anzahl": 31,
+   "erstmals": "2026-10-02",
+   "zuletzt": "2026-12-21",
+   "name": "Fed-Zinserwartungen",
+   "namen": [
+    "Fed-Zinserwartungen",
+    "Globale Notenbankpolitik (EZB & BoJ)",
+    "Financial Conditions Index"
+   ],
+   "rolle": "Die Markterwartung, dass die Fed ihren geldpolitischen Straffungsgipfel erreicht hat, stützt tendenziell die Bewertungen an der Wall Street.",
+   "tage": {
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
+    },
+    "2026-10-05": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
+    },
+    "2026-10-06": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
+    },
+    "2026-10-07": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
+    },
+    "2026-10-13": {
+     "p": 2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
+    },
+    "2026-10-14": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
+    },
+    "2026-10-15": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
+    },
+    "2026-10-16": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
+    },
+    "2026-10-26": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
+    },
+    "2026-10-28": {
+     "p": 3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
+    },
+    "2026-11-12": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
+    },
+    "2026-11-17": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
+    },
+    "2026-11-18": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
+    },
+    "2026-11-19": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
+    },
+    "2026-11-20": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
+    },
+    "2026-11-23": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
+    },
+    "2026-11-24": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
+    },
+    "2026-11-25": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
+    },
+    "2026-12-04": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
+    },
+    "2026-12-09": {
+     "p": -3,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
+    },
+    "2026-12-14": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen",
+      "Globale Notenbankpolitik (EZB & BoJ)"
+     ],
+     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
+    },
+    "2026-12-15": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Aussicht auf länger hohe Zinsen oder weitere Straffungen dämpft Hoffnungen auf eine baldige geldpolitische Lockerung spürbar."
+    },
+    "2026-12-16": {
+     "p": -2,
+     "namen": [
+      "Fed-Zinserwartungen",
+      "Financial Conditions Index"
+     ],
+     "rolle": "Verschärfte Finanzierungsbedingungen erledigen die Bremsarbeit der Fed, erhöhen aber den Druck auf Unternehmen und Konsumenten."
+    },
+    "2026-12-17": {
+     "p": 1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Signale der globalen Notenbanken liefern ein gemischtes Bild für die Liquiditätsaussichten."
+    },
+    "2026-12-18": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Wachsende Konjunkturrisiken könnten künftigen Zinserhöhungsdruck der Notenbanken dämpfen."
+    },
+    "2026-12-21": {
+     "p": 0,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Die Markterwartung, dass die Fed ihren geldpolitischen Straffungsgipfel erreicht hat, stützt tendenziell die Bewertungen an der Wall Street."
+    }
+   }
+  },
+  {
    "kategorie": "Sonstiges",
    "status": "bestaetigt",
    "tage_anzahl": 30,
@@ -1387,234 +1636,6 @@
    }
   },
   {
-   "kategorie": "Zinsen & Notenbank",
-   "status": "bestaetigt",
-   "tage_anzahl": 30,
-   "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-18",
-   "name": "Fed-Zinserwartungen",
-   "namen": [
-    "Fed-Zinserwartungen",
-    "Globale Notenbankpolitik (EZB & BoJ)",
-    "Financial Conditions Index"
-   ],
-   "rolle": "Wachsende Konjunkturrisiken könnten künftigen Zinserhöhungsdruck der Notenbanken dämpfen.",
-   "tage": {
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
-    },
-    "2026-10-05": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Eine Zinspause der Fed kurz vor den Zwischenwahlen nimmt Druck von den Aktienmärkten."
-    },
-    "2026-10-06": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht auf ein Stillhalten der US-Notenbank nimmt kurzfristig Zinserhöhungsangst aus dem Markt."
-    },
-    "2026-10-07": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Fed kann angebotsseitige Faktoren wie Lieferketten oder Zölle nicht über Zinsschritte reparieren."
-    },
-    "2026-10-13": {
-     "p": 2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht, dass nach einer möglichen letzten Zinserhöhung im laufenden Jahr im Folgejahr keine weiteren Schritte folgen, beruhigt die Zinsdebatte."
-    },
-    "2026-10-14": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zusätzliche Zinserhöhungen erhöhen das Risiko eines wirtschaftlichen Abschwungs."
-    },
-    "2026-10-15": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Zinspfade bis Jahresende bleiben der maßgebliche Treiber für Bewertung und Liquidität an den Märkten."
-    },
-    "2026-10-16": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Das Ausbleiben hawkisher Überraschungen stützt die Zuversicht im Markt."
-    },
-    "2026-10-26": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbanken dürften vor den anstehenden politischen Terminen keine überraschenden Kursschwenks vollziehen."
-    },
-    "2026-10-28": {
-     "p": 3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Dass die Indizes nach dem Zinsentscheid nicht wie historisch üblich um rund ein Prozent einbrachen, wertet er als positives Stabilitätssignal."
-    },
-    "2026-11-12": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Zunehmende Härte unter den Fed-Gouverneuren dämpft die Hoffnung auf eine rasche Lockerung der US-Geldpolitik."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er verweist darauf, dass der Markt wieder zusätzliche Straffungsschritte einpreist und die Zentralbankpolitik Gegenwind erzeugen könnte."
-    },
-    "2026-11-17": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor längerfristig hohen Zinsen nimmt dem Aktienmarkt den Rückenwind."
-    },
-    "2026-11-18": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor restriktiveren Notenbankmaßnahmen verunsichert die Anleger und bremst die Risikobereitschaft."
-    },
-    "2026-11-19": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Falkenhafte Notenbankerkommentare und Zinserhöhungsprognosen führender Banken belasten die Bewertungsmultiplikatoren."
-    },
-    "2026-11-20": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer geldpolitischen Überstraffung zur Inflationsbekämpfung belastet die Bewertungsmultiplikatoren zusätzlich."
-    },
-    "2026-11-23": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Sorge vor einer geldpolitischen Überstraffung durch die Fed schürt Ängste vor einer Wachstumsflaute."
-    },
-    "2026-11-24": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Der Zinsausblick bleibt entscheidend, während Notenbanker wie Williams taubenhaftere Töne anschlagen."
-    },
-    "2026-11-25": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Klarheit über den Zinspfad reduziert Unsicherheit, wenngleich das finale Zinsniveau noch debattiert wird."
-    },
-    "2026-11-30": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Fortgesetzte Zinsanhebungen bergen das Risiko, das Wirtschaftswachstum bei bereits abkühlender Inflation unnötig stark abzuwürgen."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor einer Überreaktion der Notenbank dämpft die Risikobereitschaft der Anleger."
-    },
-    "2026-12-04": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Notenbank steht vor der Herausforderung, auf den schwachen Arbeitsmarkt zu reagieren, während das Finanzumfeld bereits gestrafft ist."
-    },
-    "2026-12-09": {
-     "p": -3,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er warnt davor, dass die Notenbank mit einer zu restriktiven Haltung einen geldpolitischen Fehler begehen könnte."
-    },
-    "2026-12-10": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Er fürchtet, dass eine zu restriktive Haltung der Fed die US-Wirtschaft direkt in eine Rezession treibt."
-    },
-    "2026-12-11": {
-     "p": -1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Furcht vor geldpolitischen Fehlern wächst, falls die Notenbank in eine sich abkühlende Wirtschaft hinein zu restriktiv bleibt."
-    },
-    "2026-12-14": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen",
-      "Globale Notenbankpolitik (EZB & BoJ)"
-     ],
-     "rolle": "Die Sorge, dass die Notenbank die Wirtschaft zu stark abwürgt, verunsichert Investoren, auch wenn Morgan Stanley von 'Peak Hawkishness' ausgeht."
-    },
-    "2026-12-15": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Aussicht auf länger hohe Zinsen oder weitere Straffungen dämpft Hoffnungen auf eine baldige geldpolitische Lockerung spürbar."
-    },
-    "2026-12-16": {
-     "p": -2,
-     "namen": [
-      "Fed-Zinserwartungen",
-      "Financial Conditions Index"
-     ],
-     "rolle": "Verschärfte Finanzierungsbedingungen erledigen die Bremsarbeit der Fed, erhöhen aber den Druck auf Unternehmen und Konsumenten."
-    },
-    "2026-12-17": {
-     "p": 1,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Die Signale der globalen Notenbanken liefern ein gemischtes Bild für die Liquiditätsaussichten."
-    },
-    "2026-12-18": {
-     "p": 0,
-     "namen": [
-      "Fed-Zinserwartungen"
-     ],
-     "rolle": "Wachsende Konjunkturrisiken könnten künftigen Zinserhöhungsdruck der Notenbanken dämpfen."
-    }
-   }
-  },
-  {
    "kategorie": "Gewinnsaison",
    "status": "bestaetigt",
    "tage_anzahl": 29,
@@ -1839,9 +1860,9 @@
   {
    "kategorie": "Saisonalität & Chart",
    "status": "bestaetigt",
-   "tage_anzahl": 28,
+   "tage_anzahl": 29,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-18",
+   "zuletzt": "2026-12-21",
    "name": "Q4-Saisonalität & Positionierung",
    "namen": [
     "Q4-Saisonalität & Positionierung",
@@ -1851,7 +1872,7 @@
     "Technische Überverkauftheit",
     "200-Tage-Linie im S&P 500"
    ],
-   "rolle": "Das Ende des Optionsverfalls und saisonale Stärke könnten dem Markt wieder mehr Aufwärtsspielraum verschaffen.",
+   "rolle": "Die historisch freundliche Saisonalität zum Jahresende stützt die Kurse bei dünnen Umsätzen, auch wenn der Index charttechnisch noch knapp unter der 200-Tage-Linie verharrt.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -2052,6 +2073,13 @@
       "Q4-Saisonalität & Positionierung"
      ],
      "rolle": "Das Ende des Optionsverfalls und saisonale Stärke könnten dem Markt wieder mehr Aufwärtsspielraum verschaffen."
+    },
+    "2026-12-21": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die historisch freundliche Saisonalität zum Jahresende stützt die Kurse bei dünnen Umsätzen, auch wenn der Index charttechnisch noch knapp unter der 200-Tage-Linie verharrt."
     }
    }
   },
@@ -2260,6 +2288,191 @@
    }
   },
   {
+   "kategorie": "Politik & Zölle",
+   "status": "bestaetigt",
+   "tage_anzahl": 23,
+   "erstmals": "2026-10-07",
+   "zuletzt": "2026-12-21",
+   "name": "US-Zollpolitik & Schuldenpläne",
+   "namen": [
+    "US-Zollpolitik & Schuldenpläne",
+    "US-Zwischenwahlen (Midterms)",
+    "US-Exportbeschränkungen & Regulierung",
+    "US-Midterm-Wahlen",
+    "US-Wahlen / Midterms",
+    "US-Wahlergebnis & Machtverhältnisse"
+   ],
+   "rolle": "Neue politische Restriktionen für Halbleiterexporte und Chipherstellungsanlagen sorgen für anhaltenden Gegenwind im gesamten Technologiesektor.",
+   "tage": {
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Zölle belasten Verbraucher und schränken den geldpolitischen Spielraum der Notenbank zusätzlich ein."
+    },
+    "2026-10-09": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Das immense Staatsdefizit bleibt ein strukturelles Risiko für den Anleihe- und Aktienmarkt."
+    },
+    "2026-10-20": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische Unsicherheiten vor den Wahlen sorgen für Nervosität bei Technologiekonzernen und Investoren."
+    },
+    "2026-10-29": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Die politische Unsicherheit vor den Midterms engt die Risikobereitschaft der Marktteilnehmer zusätzlich ein."
+    },
+    "2026-10-30": {
+     "p": -1,
+     "namen": [
+      "US-Midterm-Wahlen",
+      "US-Zwischenwahlen (Midterms)"
+     ],
+     "rolle": "Eine klare Entscheidung bei den Midterms könnte die politische Hängepartie beenden und den Weg für eine Jahresendrallye freimachen."
+    },
+    "2026-11-02": {
+     "p": -1,
+     "namen": [
+      "US-Wahlen / Midterms",
+      "US-Zwischenwahlen (Midterms)"
+     ],
+     "rolle": "Die politische Unsicherheit rund um eine mögliche Mehrheitsverschiebung dämpft die Risikobereitschaft der Anleger."
+    },
+    "2026-11-03": {
+     "p": 0,
+     "namen": [
+      "US-Zwischenwahlen (Midterms)"
+     ],
+     "rolle": "Ein geteilter Kongress (Gridlock) gilt historisch als Idealzustand, während ein Durchmarsch einer Partei Unsicherheit über Regulierung schürt."
+    },
+    "2026-11-04": {
+     "p": 2,
+     "namen": [
+      "US-Wahlergebnis & Machtverhältnisse",
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische Blockaden und Gegenwind für unberechenbare Zölle werden von den Märkten als stabilitätsfördernd gewertet."
+    },
+    "2026-11-05": {
+     "p": -2,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne",
+      "US-Politik & Regulierung"
+     ],
+     "rolle": "Politische Unsicherheiten in Kernstaaten wie Texas schüren Ängste vor regulatorischen Bremsen im Tech-Sektor."
+    },
+    "2026-11-06": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische Revancheakte und regulatorische Unsicherheiten belasten die betroffenen Großkonzerne im Tech-Sektor."
+    },
+    "2026-11-12": {
+     "p": -2,
+     "namen": [
+      "US-Regulierung & Exportbeschränkungen",
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Das anhaltend hohe Haushaltsdefizit wird als untragbar für Wirtschaft und Rentenmarkt eingestuft."
+    },
+    "2026-11-13": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Das explodierende Haushaltsdefizit zwingt die Märkte zur Abstrafung des Staates über höhere Refinanzierungskosten."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "US-Exportbeschränkungen & Regulierung"
+     ],
+     "rolle": "Die zunehmend strengeren Restriktionen belasten wichtige Wachstumsfantasien und schaffen politische Risiken für den Tech-Sektor."
+    },
+    "2026-11-18": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Das administrative Hin und Her rund um Zölle erschwert eine saubere Bewertung der fundamentalen Gewinndynamik."
+    },
+    "2026-11-23": {
+     "p": 1,
+     "namen": [
+      "US-Haushaltsstreit & Shutdown-Risiko"
+     ],
+     "rolle": "Das vorläufige Nachlassen eines politischen Risikofaktors nimmt kurzfristig Druck vom Markt."
+    },
+    "2026-11-24": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Er sieht Zölle als selbstzerstörerische Belastung, die letztlich von den heimischen Verbrauchern bezahlt wird und die Inflation anheizt."
+    },
+    "2026-11-25": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Zolldrohungen treffen auf ein ohnehin fragiles Marktumfeld und schüren Ängste vor Inflations- und Konjunkturdruck."
+    },
+    "2026-12-01": {
+     "p": -1,
+     "namen": [
+      "US-Exportbeschränkungen & Regulierung"
+     ],
+     "rolle": "Einschränkungen des Absatzmarktes in Asien bedrohen Umsatz- und Margenerwartungen der Chiphersteller."
+    },
+    "2026-12-03": {
+     "p": -1,
+     "namen": [
+      "Politische Untersuchungen (Nvidia)"
+     ],
+     "rolle": "Der anhaltende politische Gegenwind für den Branchenprimus Nvidia belastet das gesamte Halbleitersegment."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische und regulatorische Unsicherheiten drohen Expansionspläne im Technologiesektor auszubremsen."
+    },
+    "2026-12-14": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Politische Manöver um Zölle und Steuern erzeugen anhaltende Unsicherheit für die US-Wirtschaft."
+    },
+    "2026-12-15": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen."
+    },
+    "2026-12-21": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Neue politische Restriktionen für Halbleiterexporte und Chipherstellungsanlagen sorgen für anhaltenden Gegenwind im gesamten Technologiesektor."
+    }
+   }
+  },
+  {
    "kategorie": "Konjunktur",
    "status": "bestaetigt",
    "tage_anzahl": 22,
@@ -2435,184 +2648,6 @@
       "Industrie- und Exportdaten (Asien & USA)"
      ],
      "rolle": "Die deutliche Eintrübung der Frühindikatoren schürt Sorgen vor einer härteren Landung."
-    }
-   }
-  },
-  {
-   "kategorie": "Politik & Zölle",
-   "status": "bestaetigt",
-   "tage_anzahl": 22,
-   "erstmals": "2026-10-07",
-   "zuletzt": "2026-12-15",
-   "name": "US-Zollpolitik & Schuldenpläne",
-   "namen": [
-    "US-Zollpolitik & Schuldenpläne",
-    "US-Zwischenwahlen (Midterms)",
-    "US-Exportbeschränkungen & Regulierung",
-    "US-Midterm-Wahlen",
-    "US-Wahlen / Midterms",
-    "US-Wahlergebnis & Machtverhältnisse"
-   ],
-   "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen.",
-   "tage": {
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Zölle belasten Verbraucher und schränken den geldpolitischen Spielraum der Notenbank zusätzlich ein."
-    },
-    "2026-10-09": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Das immense Staatsdefizit bleibt ein strukturelles Risiko für den Anleihe- und Aktienmarkt."
-    },
-    "2026-10-20": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Politische Unsicherheiten vor den Wahlen sorgen für Nervosität bei Technologiekonzernen und Investoren."
-    },
-    "2026-10-29": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Die politische Unsicherheit vor den Midterms engt die Risikobereitschaft der Marktteilnehmer zusätzlich ein."
-    },
-    "2026-10-30": {
-     "p": -1,
-     "namen": [
-      "US-Midterm-Wahlen",
-      "US-Zwischenwahlen (Midterms)"
-     ],
-     "rolle": "Eine klare Entscheidung bei den Midterms könnte die politische Hängepartie beenden und den Weg für eine Jahresendrallye freimachen."
-    },
-    "2026-11-02": {
-     "p": -1,
-     "namen": [
-      "US-Wahlen / Midterms",
-      "US-Zwischenwahlen (Midterms)"
-     ],
-     "rolle": "Die politische Unsicherheit rund um eine mögliche Mehrheitsverschiebung dämpft die Risikobereitschaft der Anleger."
-    },
-    "2026-11-03": {
-     "p": 0,
-     "namen": [
-      "US-Zwischenwahlen (Midterms)"
-     ],
-     "rolle": "Ein geteilter Kongress (Gridlock) gilt historisch als Idealzustand, während ein Durchmarsch einer Partei Unsicherheit über Regulierung schürt."
-    },
-    "2026-11-04": {
-     "p": 2,
-     "namen": [
-      "US-Wahlergebnis & Machtverhältnisse",
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Politische Blockaden und Gegenwind für unberechenbare Zölle werden von den Märkten als stabilitätsfördernd gewertet."
-    },
-    "2026-11-05": {
-     "p": -2,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne",
-      "US-Politik & Regulierung"
-     ],
-     "rolle": "Politische Unsicherheiten in Kernstaaten wie Texas schüren Ängste vor regulatorischen Bremsen im Tech-Sektor."
-    },
-    "2026-11-06": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Politische Revancheakte und regulatorische Unsicherheiten belasten die betroffenen Großkonzerne im Tech-Sektor."
-    },
-    "2026-11-12": {
-     "p": -2,
-     "namen": [
-      "US-Regulierung & Exportbeschränkungen",
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Das anhaltend hohe Haushaltsdefizit wird als untragbar für Wirtschaft und Rentenmarkt eingestuft."
-    },
-    "2026-11-13": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Das explodierende Haushaltsdefizit zwingt die Märkte zur Abstrafung des Staates über höhere Refinanzierungskosten."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "US-Exportbeschränkungen & Regulierung"
-     ],
-     "rolle": "Die zunehmend strengeren Restriktionen belasten wichtige Wachstumsfantasien und schaffen politische Risiken für den Tech-Sektor."
-    },
-    "2026-11-18": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Das administrative Hin und Her rund um Zölle erschwert eine saubere Bewertung der fundamentalen Gewinndynamik."
-    },
-    "2026-11-23": {
-     "p": 1,
-     "namen": [
-      "US-Haushaltsstreit & Shutdown-Risiko"
-     ],
-     "rolle": "Das vorläufige Nachlassen eines politischen Risikofaktors nimmt kurzfristig Druck vom Markt."
-    },
-    "2026-11-24": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Er sieht Zölle als selbstzerstörerische Belastung, die letztlich von den heimischen Verbrauchern bezahlt wird und die Inflation anheizt."
-    },
-    "2026-11-25": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Zolldrohungen treffen auf ein ohnehin fragiles Marktumfeld und schüren Ängste vor Inflations- und Konjunkturdruck."
-    },
-    "2026-12-01": {
-     "p": -1,
-     "namen": [
-      "US-Exportbeschränkungen & Regulierung"
-     ],
-     "rolle": "Einschränkungen des Absatzmarktes in Asien bedrohen Umsatz- und Margenerwartungen der Chiphersteller."
-    },
-    "2026-12-03": {
-     "p": -1,
-     "namen": [
-      "Politische Untersuchungen (Nvidia)"
-     ],
-     "rolle": "Der anhaltende politische Gegenwind für den Branchenprimus Nvidia belastet das gesamte Halbleitersegment."
-    },
-    "2026-12-10": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Politische und regulatorische Unsicherheiten drohen Expansionspläne im Technologiesektor auszubremsen."
-    },
-    "2026-12-14": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Politische Manöver um Zölle und Steuern erzeugen anhaltende Unsicherheit für die US-Wirtschaft."
-    },
-    "2026-12-15": {
-     "p": -1,
-     "namen": [
-      "US-Zollpolitik & Schuldenpläne"
-     ],
-     "rolle": "Mögliche neue Handelszölle könnten den Preisdruck bei Waren weiter anheizen und die Notenbank bremsen."
     }
    }
   },
