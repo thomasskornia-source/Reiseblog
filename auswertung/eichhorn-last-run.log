@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   fKsgE-pFzIM 2026-12-22 None Min S&P 500 oder Nasdaq Sparplan? Fast egal
    3pBIrBDlO2Q 2026-12-21 None Min #159: Alle Jahre wieder: Kann man vom Optionshandel leben?
    zc0Vv5m8JJs 2026-12-20 None Min Calendar Spread: Warum wir hier bewusst keinen Stop setzen
    MMDxr7wM-rg 2026-12-18 None Min MicroStrategy: Wer zahlt für die Vorzugsaktie?
@@ -6,7 +7,6 @@ Feed: 15 Videos
    H1nu_em0ShI 2026-12-16 None Min #24: Wheel im Ausverkauf: Wenn aus Halten riesige Buchverluste werden
    UAP9NEB_3Sw 2026-12-15 None Min Montag +17,6 % – ist der Black Monday Geschichte?
    LvpBBtsB_-A 2026-12-14 None Min #158: Black Monday ist Geschichte – Montag +17,6%, alle anderen Tage i
-   lZo-XT3rynI 2026-12-13 None Min Optionen verkaufen einfach erklärt: Warum Stillhalter wie eine Versich
 Werte aus: zc0Vv5m8JJs Calendar Spread: Warum wir hier bewusst keinen Stop setzen 2026-12-20
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -86,14 +86,7 @@ gemini-3.7-flash: HTTP 503 {
   }
 }
 
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+gemini-3.7-flash: The read operation timed out
 gemini-flash-latest: HTTP 503 {
   "error": {
     "code": 503,
@@ -115,3 +108,5 @@ gemini-flash-latest: HTTP 503 {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
+Werte aus: fKsgE-pFzIM S&P 500 oder Nasdaq Sparplan? Fast egal 2026-12-22
+  kein Optionen-/Marktinhalt, übersprungen
