@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19",
+ "stand": "2026-12-22",
  "gesamt": {
   "score": 50,
   "pfeil": "hoch",
@@ -10,7 +10,7 @@
   {
    "id": "vix",
    "name": "VIX (Angstbarometer)",
-   "wert": 17.39,
+   "wert": 17.0,
    "einheit": "",
    "pfeil": "seitwaerts",
    "text": "normal bis nervös",
@@ -18,7 +18,6 @@
    "quelle": "Cboe über Yahoo (^VIX)",
    "url": "https://finance.yahoo.com/quote/%5EVIX",
    "reihe": [
-    16.07,
     16.04,
     16.34,
     16.39,
@@ -77,15 +76,16 @@
     25.4,
     23.77,
     20.38,
-    17.39
+    17.39,
+    17.0
    ],
-   "datum": "2026-12-18",
+   "datum": "2026-12-21",
    "alter_tage": 1
   },
   {
    "id": "kurve",
    "name": "VIX-Kurve (VIX / VIX3M)",
-   "wert": 0.857,
+   "wert": 0.855,
    "einheit": "",
    "pfeil": "hoch",
    "text": "entspannt",
@@ -93,7 +93,6 @@
    "quelle": "Cboe über Yahoo (^VIX, ^VIX3M)",
    "url": "https://finance.yahoo.com/quote/%5EVIX3M",
    "reihe": [
-    0.829,
     0.882,
     0.887,
     0.889,
@@ -152,15 +151,16 @@
     0.983,
     0.97,
     0.926,
-    0.857
+    0.857,
+    0.855
    ],
-   "datum": "2026-12-18",
+   "datum": "2026-12-21",
    "alter_tage": 1
   },
   {
    "id": "breite",
    "name": "Marktbreite (RSP gegen SPY)",
-   "wert": 1.49,
+   "wert": 0.54,
    "einheit": " %",
    "pfeil": "hoch",
    "text": "breit getragen",
@@ -168,8 +168,6 @@
    "quelle": "Yahoo (RSP, SPY)",
    "url": "https://finance.yahoo.com/quote/RSP",
    "reihe": [
-    0.274,
-    0.274,
     0.274,
     0.274,
     0.273,
@@ -227,10 +225,12 @@
     0.301,
     0.301,
     0.3,
-    0.296
+    0.296,
+    0.296,
+    0.294
    ],
-   "datum": "2026-12-17",
-   "alter_tage": 2
+   "datum": "2026-12-21",
+   "alter_tage": 1
   },
   {
    "id": "pc",
@@ -305,7 +305,7 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2633,
+   "alter_tage": 2636,
    "veraltet": true
   },
   {
@@ -319,7 +319,6 @@
    "quelle": "CNN Business",
    "url": "https://edition.cnn.com/markets/fear-and-greed",
    "reihe": [
-    31.057,
     30.314,
     29.229,
     38.2,
@@ -338,49 +337,50 @@
     30.257,
     19.986,
     16.686,
-    29.829,
-    32.886,
-    34.4,
-    30.767,
-    26.319,
-    19.392,
+    20.986,
+    31.2,
+    34.114,
+    30.339,
+    27.719,
+    19.535,
     23.543,
-    34.171,
+    34.257,
     19.991,
     24.353,
-    31.514,
+    31.6,
+    37.457,
+    36.0,
+    40.457,
     37.371,
-    35.943,
-    40.343,
-    37.371,
-    31.067,
-    25.951,
-    29.886,
-    15.868,
-    18.587,
-    14.881,
-    10.961,
-    20.914,
-    21.343,
-    29.457,
+    31.096,
+    26.036,
     30.029,
-    32.457,
-    43.2,
-    41.943,
-    33.657,
-    31.286,
-    29.286,
+    16.011,
+    18.587,
+    14.938,
+    10.99,
+    20.886,
+    21.343,
+    29.486,
+    30.114,
+    32.4,
+    43.171,
+    42.0,
+    33.714,
+    31.429,
+    29.314,
     27.914,
-    24.486,
-    27.8,
-    25.771,
+    24.571,
+    27.886,
+    25.829,
     24.029,
-    28.2,
-    37.4,
-    40.429,
-    40.429
+    28.257,
+    37.429,
+    44.486,
+    40.143,
+    40.143
    ],
-   "datum": "2026-12-18",
+   "datum": "2026-12-21",
    "alter_tage": 1
   }
  ],
@@ -388,16 +388,14 @@
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 81.05,
+   "wert": 81.46,
    "einheit": " $",
    "pfeil": "seitwaerts",
-   "text": "20 Tage: -2,6 %",
+   "text": "20 Tage: +1,6 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
    "reihe": [
-    92.41,
-    92.6,
     89.38,
     90.42,
     92.87,
@@ -455,11 +453,13 @@
     76.08,
     78.34,
     81.51,
-    81.05
+    81.25,
+    81.94,
+    81.46
    ],
-   "datum": "2026-12-18",
+   "datum": "2026-12-22",
    "max_alter": 7,
-   "alter_tage": 1
+   "alter_tage": 0
   }
  ],
  "verlauf": [
@@ -645,6 +645,10 @@
   },
   {
    "d": "2026-12-19",
+   "score": 50
+  },
+  {
+   "d": "2026-12-22",
    "score": 50
   }
  ],
