@@ -1,6 +1,76 @@
 {
  "beitraege": [
   {
+   "id": "A5mvs1NeTmQ",
+   "titel": "Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck.",
+   "datum": "2026-12-22",
+   "zeit": "2026-12-22T14:41:08+00:00",
+   "art": "opening",
+   "score": -30,
+   "pfeil": "runter",
+   "thema": "US-Börsen vor den Feiertagen unter Druck durch schärfere KI-Exportbeschränkungen gegen China, gestiegene Anleiherenditen und gedämpfte Gewinnerwartungen.",
+   "gesamtstimmung": "Die Marktstimmung ist verhalten bis skeptisch geprägt, da neue politische Restriktionen gegen China den Technologiesektor belasten und die Warnungen vor einer Korrektur zunehmen. Gleichzeitig mahnen hohe Anleiherenditen, schwächere Konjunkturdaten und eine abflachende Zinskurve zur Vorsicht.",
+   "begruendung": "Trotz starker Unternehmensgewinne im Gesamtjahr bleibt die Börse durch geopolitische Handelskonflikte um Halbleiter und KI sowie steigende Rezessionsrisiken gehemmt. Zudem belasten technische Warnsignale und die anhaltende Zinslast die Aussichten für das kommende Börsenjahr.",
+   "indikatoren": [
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "Einstimmiges Votum im US-Repräsentantenhaus für strengere KI- und Chip-Exportver",
+     "pfeil": "runter",
+     "rolle": "Die neuen Exportbeschränkungen schüren Ängste vor Gegenmaßnahmen Chinas und belasten den Technologiesektor spürbar."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Renditen 10-jähriger US-Staatsanleihen verharren auf erhöhtem Niveau über 5 Proz",
+     "pfeil": "runter",
+     "rolle": "Anhaltend hohe Kapitalmarktzinsen bremsen die Bewertungsmultiplikatoren an den Aktienmärkten."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Dünne Feiertagsvolumina bei anhaltendem Test wichtiger technischer Unterstützung",
+     "pfeil": "runter",
+     "rolle": "Charttechniker warnen vor einem Abrutschen unter die 200-Tage-Linie, falls das Aufwärtsmomentum ausbleibt."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Industrie- und Exportdaten (Asien & USA)",
+     "lage": "Einkaufsmanagerindizes und Arbeitsmarktdaten fallen schwächer aus",
+     "pfeil": "runter",
+     "rolle": "Abkühlende Wirtschaftsdaten veranlassen erste Investmentbanken, ihre Rezessionswahrscheinlichkeiten wieder anzuheben."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "Banken und zyklische Werte schwächeln unter flacher Zinskurve",
+     "pfeil": "runter",
+     "rolle": "Die verhaltene Entwicklung der Finanz- und Konsumwerte signalisiert anhaltende Vorsicht im breiten Markt."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Q3-Gewinnschätzungen",
+     "lage": "Analysten und Banken kappen Kursziele und reduzieren Gewinnwachstumserwartungen",
+     "pfeil": "runter",
+     "rolle": "Sinkende Gewinnschätzungen mindern den Spielraum für eine Fortsetzung der Jahresendrallye."
+    },
+    {
+     "kategorie": "Geopolitik",
+     "name": "Handelskonflikt USA-China",
+     "lage": "Gefahr von Exportstopps Chinas bei Seltenen Erden als Vergeltung",
+     "pfeil": "runter",
+     "rolle": "Ein Wiederaufflammen des Handelskonflikts bedroht globale Lieferketten der Technologie- und Autoindustrie."
+    }
+   ],
+   "zitate": [
+    "Es war ein unberechenbares Jahr, ein Jahr der erhöhten Volatilität.",
+    "Die Gefahr, dass Washington hier einen erneuten Handelskonflikt vom Zaun bricht, ist gestiegen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 163845
+  },
+  {
    "id": "9-PHdABzzok",
    "titel": "Weihnachtsrally oder Bullenfalle? | Folgt Anthropic dem SpaceX-Strickmuster? (Stream ab 22:10 Uhr)",
    "datum": "2026-12-21",
@@ -5904,9 +5974,10 @@
   "wxfOajbzYyo",
   "K9GAA06meNc",
   "uC1q7kSbDUA",
-  "9-PHdABzzok"
+  "9-PHdABzzok",
+  "A5mvs1NeTmQ"
  ],
- "stand": "2026-12-21T22:11Z",
+ "stand": "2026-12-22T20:34Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

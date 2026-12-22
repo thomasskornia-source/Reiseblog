@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   A5mvs1NeTmQ 2026-12-22 Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck.
    9-PHdABzzok 2026-12-21 Weihnachtsrally oder Bullenfalle? | Folgt Anthropic dem SpaceX-Strickm
    uC1q7kSbDUA 2026-12-18 Micron boomt und genau das wird zum Problem!
    K9GAA06meNc 2026-12-17 Explosive Rally | Micron nach robusten Zahlen unter Druck. Nike verfeh
@@ -6,5 +7,21 @@ Feed: 15 Videos
    GqPr8nRSuYg 2026-12-16 Rally wurde im Tagesverlauf getestet - hat aber gehalten!
    vlyJtF_Nco0 2026-12-16 Starker Bounce im Nasdaq | Heute dürfte die Rallye halten.
    c5rLGw3rCHI 2026-12-15 Niemand will Held spielen | Rezessionsrisiken steigen
-   eJS2fYMI53E 2026-12-15 Cyber-Angst treibt Milliarden. Cloudflare profitiert. Oracle fest nach
-Nichts Neues.
+Werte aus: A5mvs1NeTmQ Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck. 2026-12-22 opening
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Score -30 Pfeil runter (163845 Tokens)
