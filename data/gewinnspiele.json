@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20",
+ "stand": "2026-12-22",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -648,6 +648,29 @@
    "loesung": "Usedom",
    "hinweis": "Frage beantworten, Kontaktdaten angeben. Social-Media-Aktionen nur freiwillig (mehr Chancen). Kein Kauf nötig. Wert geschätzt.",
    "neu": "2026-12-20"
+  },
+  {
+   "id": "alltours-newsletter-500",
+   "art": "reise",
+   "titel": "alltours-Reisegutschein über 500 €",
+   "veranstalter": "alltours",
+   "wert": 500,
+   "bis": "2027-01-31",
+   "url": "https://www.alltours.de/gewinnspiel/traumurlaub-mit-alltours",
+   "hinweis": "Verlosung unter neuen Newsletter-Abonnenten (E-Mail, Bestätigungslink). Kein Kauf nötig. Gutschein 1 Jahr gültig, keine Barauszahlung.",
+   "neu": "2026-12-22"
+  },
+  {
+   "id": "europapark-epnews-hotel",
+   "art": "hotel",
+   "titel": "Übernachtung für 4 in einem Europa-Park-Erlebnishotel + Tickets Europa-Park und Rulantica",
+   "veranstalter": "Europa-Park",
+   "wert": 800,
+   "bis": "2027-02-28",
+   "url": "https://www.europapark.de/de/freizeitpark/ep-news-gewinnspiel-3",
+   "frage": "In welchem Jahr gab es die erste Wintersaison im Europa-Park?",
+   "hinweis": "Name, Anschrift und E-Mail; Newsletter freiwillig. Gutschein nicht im August und Oktober einlösbar. Wert geschätzt.",
+   "neu": "2026-12-22"
   }
  ]
 }
