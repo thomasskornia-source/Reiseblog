@@ -1,4 +1,4 @@
 FEHLER buehne-staatsoper HTTP Error 403: Forbidden
 FEHLER musik-zenith HTTP Error 403: Forbidden
 Zwei Mal in Folge Tempolimit, Abbruch bis zum nächsten Lauf
-Fertig: 0 Quellen ok, 2 Fehler, 0 neue Tipps, 111 gesamt
+Fertig: 0 Quellen ok, 2 Fehler, 0 neue Tipps, 107 gesamt

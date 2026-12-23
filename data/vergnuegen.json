@@ -410,27 +410,6 @@
   "stand": "2026-12-05"
  },
  {
-  "id": "events-f896bdc75b",
-  "rubrik": "events",
-  "titel": "Lewis Major Productions - TRIPTYCH",
-  "ort": "Tollwood-Winterfestival",
-  "adresse": "",
-  "datum": "2026-12-05",
-  "datum_bis": "2026-12-20",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Spektakuläre zeitgenössische Tanz- und Akrobatik-Performance im Theaterzelt auf dem Winter-Tollwood.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-05"
- },
- {
   "id": "events-0c3289ac2d",
   "rubrik": "events",
   "titel": "Münchner Christkindlmarkt 2026",
@@ -471,29 +450,6 @@
    "Draußen"
   ],
   "thema": "Draußen & Sport",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-b86824c2d6",
-  "lat": 48.14442,
-  "lon": 11.46281,
-  "rubrik": "events",
-  "titel": "Pasinger Christkindlmarkt",
-  "ort": "Maria-Schutz-Kirche Pasing",
-  "adresse": "",
-  "datum": "2026-12-05",
-  "datum_bis": "2026-12-20",
-  "zeit": "13:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Stimmungsvoller Weihnachtsmarkt vor der Kirche Maria Schutz im Münchner Westen mit regionalem Handwerk und Glühweinständen.",
-  "tags": [
-   "Märkte",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-05"
@@ -723,29 +679,6 @@
    "Kultur"
   ],
   "thema": "Familie & Kinder",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
-  "id": "events-18e0815b22",
-  "lat": 48.14442,
-  "lon": 11.46281,
-  "rubrik": "events",
-  "titel": "Pasinger Christkindlmarkt",
-  "ort": "Maria-Schutz-Kirche Pasing",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-20",
-  "zeit": "13:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gemütlicher Adventsmarkt vor der Kirche Maria Schutz im Münchner Westen mit festlichen Ständen und Leckereien.",
-  "tags": [
-   "Märkte",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-06"
@@ -1117,27 +1050,6 @@
    "Abends"
   ],
   "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-12"
- },
- {
-  "id": "events-e4bfc2479b",
-  "rubrik": "events",
-  "titel": "Galapiat Cirque - MAD IN FINLAND",
-  "ort": "Tollwood-Winterfestival",
-  "adresse": "",
-  "datum": "2026-12-12",
-  "datum_bis": "2026-12-20",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Energiegeladene finnische Zirkusshow voller Humor, spektakulärer Akrobatik und mitreißender Live-Musik im Theaterzelt.",
-  "tags": [
-   "Kultur",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-12"
@@ -2139,6 +2051,229 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "stream-ben-hur-2016",
+  "rubrik": "stream",
+  "titel": "Ben-Hur (2016)",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Römisches Reich: Ein verratener Prinz sinnt auf Rache, Höhepunkt ist das Wagenrennen. Seit 1. Dezember im Prime-Angebot.",
+  "tags": [
+   "Film",
+   "Historie",
+   "Action",
+   "Abenteuer"
+  ],
+  "quelle": "mobiflip: Neu bei Amazon Prime Video im Dezember",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-23",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-das-erwachen-der-jaegerin",
+  "rubrik": "stream",
+  "titel": "Das Erwachen der Jägerin",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Psychothriller aus dem ZDF-Jahresendprogramm, online ab 22.12. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-23",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-fallout-staffel-2",
+  "rubrik": "stream",
+  "titel": "Fallout, Staffel 2",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Postapokalyptische Videospiel-Adaption: Bunkerbewohnerin trifft auf die Wüste des Ödlands, schwarzer Humor inklusive.",
+  "tags": [
+   "Serie",
+   "Sci-Fi",
+   "Action",
+   "Abenteuer"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-23",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-inspector-lynley-sergeant-havers",
+  "rubrik": "stream",
+  "titel": "Inspector Lynley & Sergeant Havers",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ermittlerduo mit ungleichen Temperamenten, Krimiserie online ab 22.12. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-23",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-parasite",
+  "rubrik": "stream",
+  "titel": "Parasite",
+  "ort": "3sat Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Eine arme Familie schleicht sich bei einer reichen ein. Bitterböse Gesellschaftssatire, die in Gewalt kippt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Thriller",
+   "Drama",
+   "Komödie"
+  ],
+  "quelle": "JustWatch: Neu bei 3sat, Dezember 2026",
+  "url": "https://www.3sat.de/mediathek",
+  "stand": "2026-12-23",
+  "thema": "3sat Mediathek"
+ },
+ {
+  "id": "stream-schwarzes-gold",
+  "rubrik": "stream",
+  "titel": "Schwarzes Gold",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dramaserie, online ab 22.12. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-23",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-slumdog-millionaer",
+  "rubrik": "stream",
+  "titel": "Slumdog Millionär",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein junger Mann aus den Slums von Mumbai gewinnt bei einer Quizshow; Rückblenden erzählen, woher er die Antworten kennt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Abenteuer"
+  ],
+  "quelle": "JustWatch: Neu bei ARTE (Filme), Dezember 2026",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-23",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-stadt-der-schatten",
+  "rubrik": "stream",
+  "titel": "Stadt der Schatten",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thrillerserie, im Jahresend-Überblick als bereits online gelistet.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-23",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-the-tower",
+  "rubrik": "stream",
+  "titel": "The Tower",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Britische Krimiserie, aktuell im ARTE-Streaming gelistet. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-23",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-wake-up-dead-man",
+  "rubrik": "stream",
+  "titel": "Wake Up Dead Man",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dritter Fall von Detektiv Benoit Blanc: ein verzwickter Mordfall mit großer Besetzung, schwarzem Humor und Whodunit-Rätsel.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-23",
+  "thema": "Netflix"
+ },
+ {
   "id": "tv-aacded1807",
   "rubrik": "tv",
   "titel": "ARD Jahresrückblick 2026",
@@ -2257,228 +2392,5 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-21",
   "thema": "NDR"
- },
- {
-  "id": "stream-wake-up-dead-man",
-  "rubrik": "stream",
-  "titel": "Wake Up Dead Man",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dritter Fall von Detektiv Benoit Blanc: ein verzwickter Mordfall mit großer Besetzung, schwarzem Humor und Whodunit-Rätsel.",
-  "tags": [
-   "Film",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-23",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-parasite",
-  "rubrik": "stream",
-  "titel": "Parasite",
-  "ort": "3sat Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine arme Familie schleicht sich bei einer reichen ein. Bitterböse Gesellschaftssatire, die in Gewalt kippt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Drama",
-   "Komödie"
-  ],
-  "quelle": "JustWatch: Neu bei 3sat, Dezember 2026",
-  "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-23",
-  "thema": "3sat Mediathek"
- },
- {
-  "id": "stream-das-erwachen-der-jaegerin",
-  "rubrik": "stream",
-  "titel": "Das Erwachen der Jägerin",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Psychothriller aus dem ZDF-Jahresendprogramm, online ab 22.12. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-23",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-slumdog-millionaer",
-  "rubrik": "stream",
-  "titel": "Slumdog Millionär",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein junger Mann aus den Slums von Mumbai gewinnt bei einer Quizshow; Rückblenden erzählen, woher er die Antworten kennt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Abenteuer"
-  ],
-  "quelle": "JustWatch: Neu bei ARTE (Filme), Dezember 2026",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-23",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-ben-hur-2016",
-  "rubrik": "stream",
-  "titel": "Ben-Hur (2016)",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Römisches Reich: Ein verratener Prinz sinnt auf Rache, Höhepunkt ist das Wagenrennen. Seit 1. Dezember im Prime-Angebot.",
-  "tags": [
-   "Film",
-   "Historie",
-   "Action",
-   "Abenteuer"
-  ],
-  "quelle": "mobiflip: Neu bei Amazon Prime Video im Dezember",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-23",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-fallout-staffel-2",
-  "rubrik": "stream",
-  "titel": "Fallout, Staffel 2",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Postapokalyptische Videospiel-Adaption: Bunkerbewohnerin trifft auf die Wüste des Ödlands, schwarzer Humor inklusive.",
-  "tags": [
-   "Serie",
-   "Sci-Fi",
-   "Action",
-   "Abenteuer"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-23",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-the-tower",
-  "rubrik": "stream",
-  "titel": "The Tower",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Britische Krimiserie, aktuell im ARTE-Streaming gelistet. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-23",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-inspector-lynley-sergeant-havers",
-  "rubrik": "stream",
-  "titel": "Inspector Lynley & Sergeant Havers",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ermittlerduo mit ungleichen Temperamenten, Krimiserie online ab 22.12. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-23",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-stadt-der-schatten",
-  "rubrik": "stream",
-  "titel": "Stadt der Schatten",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thrillerserie, im Jahresend-Überblick als bereits online gelistet.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-23",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-schwarzes-gold",
-  "rubrik": "stream",
-  "titel": "Schwarzes Gold",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dramaserie, online ab 22.12. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "zdfheute Streaming-Highlights zu Weihnachten 2026",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-23",
-  "thema": "ARD Mediathek"
  }
 ]
