@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -344,9 +344,9 @@
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 39,
+   "tage_anzahl": 40,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-21",
+   "zuletzt": "2026-12-23",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -356,7 +356,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Ein abflauender Volatilitätsanstieg und nachlassendes Abwärtsmomentum deuten laut Morgan Stanley auf eine tragfähige Bodenbildung hin.",
+   "rolle": "Das Ausbleiben von Kaufdruck verdeutlicht die Zurückhaltung vieler Marktteilnehmer vor den Feiertagen.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -645,20 +645,27 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Ein abflauender Volatilitätsanstieg und nachlassendes Abwärtsmomentum deuten laut Morgan Stanley auf eine tragfähige Bodenbildung hin."
+    },
+    "2026-12-23": {
+     "p": 0,
+     "namen": [
+      "Marktpositionierung und Hebel"
+     ],
+     "rolle": "Das Ausbleiben von Kaufdruck verdeutlicht die Zurückhaltung vieler Marktteilnehmer vor den Feiertagen."
     }
    }
   },
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 36,
+   "tage_anzahl": 37,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-23",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Anhaltend hohe Kapitalmarktzinsen bremsen die Bewertungsmultiplikatoren an den Aktienmärkten.",
+   "rolle": "Hohe Langfristrenditen setzen die Aktienbewertungen unter Druck und verhindern einen dynamischeren Jahresendspurt.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -911,6 +918,13 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Anhaltend hohe Kapitalmarktzinsen bremsen die Bewertungsmultiplikatoren an den Aktienmärkten."
+    },
+    "2026-12-23": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Hohe Langfristrenditen setzen die Aktienbewertungen unter Druck und verhindern einen dynamischeren Jahresendspurt."
     }
    }
   },
@@ -2326,9 +2340,9 @@
   {
    "kategorie": "Politik & Zölle",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-07",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-23",
    "name": "US-Zollpolitik & Schuldenpläne",
    "namen": [
     "US-Zollpolitik & Schuldenpläne",
@@ -2338,7 +2352,7 @@
     "US-Wahlen / Midterms",
     "US-Wahlergebnis & Machtverhältnisse"
    ],
-   "rolle": "Die neuen Exportbeschränkungen schüren Ängste vor Gegenmaßnahmen Chinas und belasten den Technologiesektor spürbar.",
+   "rolle": "Die eskalierenden Handelsrestriktionen belasten vor allem den Technologiesektor und internationale Lieferketten.",
    "tage": {
     "2026-10-07": {
      "p": -1,
@@ -2512,15 +2526,22 @@
       "US-Zollpolitik & Schuldenpläne"
      ],
      "rolle": "Die neuen Exportbeschränkungen schüren Ängste vor Gegenmaßnahmen Chinas und belasten den Technologiesektor spürbar."
+    },
+    "2026-12-23": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Die eskalierenden Handelsrestriktionen belasten vor allem den Technologiesektor und internationale Lieferketten."
     }
    }
   },
   {
    "kategorie": "Konjunktur",
    "status": "bestaetigt",
-   "tage_anzahl": 23,
+   "tage_anzahl": 24,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-23",
    "name": "Industrie- und Exportdaten (Asien & USA)",
    "namen": [
     "Industrie- und Exportdaten (Asien & USA)",
@@ -2530,7 +2551,7 @@
     "Atlanta-Fed-GDPNow-Schätzung",
     "Konjunktur & Kapitalverfügbarkeit"
    ],
-   "rolle": "Abkühlende Wirtschaftsdaten veranlassen erste Investmentbanken, ihre Rezessionswahrscheinlichkeiten wieder anzuheben.",
+   "rolle": "Der überraschend starke Einbruch verstärkt die Sorgen vor einer spürbaren Abkühlung der Wirtschaft.",
    "tage": {
     "2026-10-01": {
      "p": 0,
@@ -2698,21 +2719,28 @@
       "Industrie- und Exportdaten (Asien & USA)"
      ],
      "rolle": "Abkühlende Wirtschaftsdaten veranlassen erste Investmentbanken, ihre Rezessionswahrscheinlichkeiten wieder anzuheben."
+    },
+    "2026-12-23": {
+     "p": -1,
+     "namen": [
+      "Industrie- und Exportdaten (Asien & USA)"
+     ],
+     "rolle": "Der überraschend starke Einbruch verstärkt die Sorgen vor einer spürbaren Abkühlung der Wirtschaft."
     }
    }
   },
   {
    "kategorie": "Inflation",
    "status": "bestaetigt",
-   "tage_anzahl": 20,
+   "tage_anzahl": 21,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-16",
+   "zuletzt": "2026-12-23",
    "name": "Inflationsdynamik",
    "namen": [
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Sinkende Inflationsrisiken könnten es der Notenbank erlauben, ihren straffen Zinskurs früher zu beenden.",
+   "rolle": "Die Zähigkeit des Preisdrucks signalisiert, dass die Fed ihren restriktiven Kurs länger beibehalten muss.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2853,6 +2881,13 @@
       "Inflationsdynamik"
      ],
      "rolle": "Sinkende Inflationsrisiken könnten es der Notenbank erlauben, ihren straffen Zinskurs früher zu beenden."
+    },
+    "2026-12-23": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Die Zähigkeit des Preisdrucks signalisiert, dass die Fed ihren restriktiven Kurs länger beibehalten muss."
     }
    }
   },

@@ -1,6 +1,62 @@
 {
  "beitraege": [
   {
+   "id": "iRyn4-TeO6Q",
+   "titel": "SpaceX schreibt Geschichte! Inflation bremst Wall Street.",
+   "datum": "2026-12-23",
+   "zeit": "2026-12-23T14:31:32+00:00",
+   "art": "opening",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Markus Koch analysiert die verhaltene Marktstimmung vor den Weihnachtsfeiertagen vor dem Hintergrund hartnäckiger Inflationsdaten, anhaltend hoher Anleiherenditen und neuer Belastungen im Tech- und Immobiliensektor.",
+   "gesamtstimmung": "Die Wall Street geht mit gedämpfter Stimmung und Ermüdungserscheinungen in die Feiertage, da heißere PCE-Inflationsdaten und klebrige Renditen die Zinssorgen wachhalten. Gleichzeitig trüben schwache Auftragseingänge für langlebige Güter, anhaltender Druck auf den Häusermarkt und neue handelspolitische Spannungen um Chip-Exporte nach China den Ausblick.",
+   "begruendung": "Der Sprecher hebt hervor, dass die Inflation hartnäckiger ausfällt als erhofft und die Notenbank dadurch weiter unter Zugzwang bleibt. Zudem bremsen die auf hohem Niveau verharrenden Renditen der Staatsanleihen sowie Bremsspuren in der Industrie und im Wohnungsbau eine nachhaltige Erholung aus.",
+   "indikatoren": [
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "PCE-Kerninflation mit 0,3 % MoM etwas heißer als erwartet",
+     "pfeil": "runter",
+     "rolle": "Die Zähigkeit des Preisdrucks signalisiert, dass die Fed ihren restriktiven Kurs länger beibehalten muss."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "verharren trotz sinkender Ölpreise auf hohem Niveau (sehr klebrig)",
+     "pfeil": "runter",
+     "rolle": "Hohe Langfristrenditen setzen die Aktienbewertungen unter Druck und verhindern einen dynamischeren Jahresendspurt."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Industrie- und Exportdaten (Asien & USA)",
+     "lage": "Auftragseingänge langlebiger Güter brechen um 1,6 % ein",
+     "pfeil": "runter",
+     "rolle": "Der überraschend starke Einbruch verstärkt die Sorgen vor einer spürbaren Abkühlung der Wirtschaft."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "Verschärfung der Chip-Exportbeschränkungen und chinesische Drohungen bei Seltene",
+     "pfeil": "runter",
+     "rolle": "Die eskalierenden Handelsrestriktionen belasten vor allem den Technologiesektor und internationale Lieferketten."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "wenig Dynamik, Anleger zeigen sich zum Jahresende erschöpft",
+     "pfeil": "seitwaerts",
+     "rolle": "Das Ausbleiben von Kaufdruck verdeutlicht die Zurückhaltung vieler Marktteilnehmer vor den Feiertagen."
+    }
+   ],
+   "zitate": [
+    "Anleger sind einfach auch ein bisschen müde",
+    "sehr hartnäckig die Inflation"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 141511
+  },
+  {
    "id": "A5mvs1NeTmQ",
    "titel": "Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck.",
    "datum": "2026-12-22",
@@ -5975,9 +6031,10 @@
   "K9GAA06meNc",
   "uC1q7kSbDUA",
   "9-PHdABzzok",
-  "A5mvs1NeTmQ"
+  "A5mvs1NeTmQ",
+  "iRyn4-TeO6Q"
  ],
- "stand": "2026-12-22T20:34Z",
+ "stand": "2026-12-23T20:04Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
