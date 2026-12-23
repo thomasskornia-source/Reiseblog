@@ -141,5 +141,22 @@
       "titel": "UNESCO: Petra",
       "url": "https://whc.unesco.org/en/list/326"
     }
+  },
+  {
+    "id": "hallstatt-dachstein",
+    "date": "2026-12-23",
+    "titel": "Kulturlandschaft Hallstatt-Dachstein/Salzkammergut",
+    "ort": "Hallstatt, Oberösterreich",
+    "land": "Österreich",
+    "seit": 1997,
+    "kurz": "Ein Seeort unter dem Dachstein, dessen Salzbergbau einer ganzen Epoche den Namen gab.",
+    "text": "Ein dunkelblauer See, steile Felswände und Häuser, die sich wie Schwalbennester an den Hang drücken: Hallstatt im Salzkammergut sieht aus, als hätte jemand die Postkarte gleich mitgeliefert. Dahinter ragt der Dachstein auf. Zum Welterbe gehört aber nicht nur der berühmte Ort, sondern eine ganze Kulturlandschaft in den Ostalpen, mit Seen, Wäldern, Almen und kleinen Dörfern.\n\nDer Grund für alles liegt im Berg: Salz. Schon im zweiten Jahrtausend vor Christus wurde es hier gewonnen, und Hallstatt hat der ganzen Epoche der älteren Eisenzeit sogar ihren Namen gegeben, der Hallstattzeit, die man grob zwischen 800 und 400 vor Christus ansetzt. Wer Salz hatte, hatte Reichtum, und der hielt in der Region bis weit ins zwanzigste Jahrhundert. Das Salzbergwerk ist übrigens bis heute in Betrieb. Aus dem Berg wird Sole gewonnen und durch Leitungen zu den Salinen in Bad Ischl und Ebensee geschickt.\n\nDas Besondere: Hier greifen Natur und Menschenwerk so ineinander, dass man die Grenze kaum noch sieht. Die Menschen leben seit mehr als drei Jahrtausenden in diesen Tälern, und ihre Wirtschaft hat die Landschaft über rund zweieinhalbtausend Jahre geformt, ohne sie zu zerstören. Im neunzehnten Jahrhundert zog genau dieses Bild Maler und Schriftsteller an.\n\nDie UNESCO nahm die Kulturlandschaft Hallstatt-Dachstein/Salzkammergut 1997 in die Welterbeliste auf, wegen der über Jahrtausende gewachsenen Lebens- und Wirtschaftsweise und wegen einer Landschaft von großer Schönheit, die zugleich ihre Geschichte erzählt. Von München aus ist man in gut zwei Stunden da. Ein Salzkartoffel-Ausflug mit Weltrang, sozusagen.",
+    "sprech": "Die Kulturlandschaft Hallstatt-Dachstein im Salzkammergut. Ein dunkelblauer See, steile Felswände und Häuser, die sich wie Schwalbennester an den Hang drücken: Hallstatt im Salzkammergut sieht aus, als hätte jemand die Postkarte gleich mitgeliefert. Dahinter ragt der Dachstein auf. Zum Welterbe gehört aber nicht nur der berühmte Ort, sondern eine ganze Kulturlandschaft in den Ostalpen, mit Seen, Wäldern, Almen und kleinen Dörfern. Der Grund für alles liegt im Berg: Salz. Schon im zweiten Jahrtausend vor Christus wurde es hier gewonnen, und Hallstatt hat der ganzen Epoche der älteren Eisenzeit sogar ihren Namen gegeben, der Hallstattzeit, die man grob zwischen achthundert und vierhundert vor Christus ansetzt. Wer Salz hatte, hatte Reichtum, und der hielt in der Region bis weit ins zwanzigste Jahrhundert. Das Salzbergwerk ist übrigens bis heute in Betrieb. Aus dem Berg wird Sole gewonnen und durch Leitungen zu den Salinen in Bad Ischl und Ebensee geschickt. Das Besondere: Hier greifen Natur und Menschenwerk so ineinander, dass man die Grenze kaum noch sieht. Die Menschen leben seit mehr als drei Jahrtausenden in diesen Tälern, und ihre Wirtschaft hat die Landschaft über rund zweieinhalbtausend Jahre geformt, ohne sie zu zerstören. Im neunzehnten Jahrhundert zog genau dieses Bild Maler und Schriftsteller an. Die UNESCO nahm die Kulturlandschaft Hallstatt-Dachstein Salzkammergut im Jahr neunzehnhundertsiebenundneunzig in die Welterbeliste auf, wegen der über Jahrtausende gewachsenen Lebens- und Wirtschaftsweise und wegen einer Landschaft von großer Schönheit, die zugleich ihre Geschichte erzählt. Von München aus ist man in gut zwei Stunden da. Ein Salzkartoffel-Ausflug mit Weltrang, sozusagen.",
+    "lat": 47.5594,
+    "lon": 13.6464,
+    "quelle": {
+      "titel": "UNESCO Welterbezentrum: Hallstatt-Dachstein / Salzkammergut Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    }
   }
 ]
