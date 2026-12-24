@@ -1,12 +1,12 @@
 Feed: 15 Videos
+   A-9EvMfccjw 2026-12-24 None Min +625% und -$4.000: Unsere besten und schlechtesten Trades 2026
+   oEcsf2tyInA 2026-12-23 None Min 100 % Trefferquote: So entsteht der Track Record ohne Verluste
    fKsgE-pFzIM 2026-12-22 None Min S&P 500 oder Nasdaq Sparplan? Fast egal
    3pBIrBDlO2Q 2026-12-21 None Min #159: Alle Jahre wieder: Kann man vom Optionshandel leben?
    zc0Vv5m8JJs 2026-12-20 None Min Calendar Spread: Warum wir hier bewusst keinen Stop setzen
    MMDxr7wM-rg 2026-12-18 None Min MicroStrategy: Wer zahlt für die Vorzugsaktie?
    V3yN0Q-cWTw 2026-12-17 None Min Warum ich zum Jahresende alle Optionen schließe
    H1nu_em0ShI 2026-12-16 None Min #24: Wheel im Ausverkauf: Wenn aus Halten riesige Buchverluste werden
-   UAP9NEB_3Sw 2026-12-15 None Min Montag +17,6 % – ist der Black Monday Geschichte?
-   LvpBBtsB_-A 2026-12-14 None Min #158: Black Monday ist Geschichte – Montag +17,6%, alle anderen Tage i
 Werte aus: zc0Vv5m8JJs Calendar Spread: Warum wir hier bewusst keinen Stop setzen 2026-12-20
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -16,51 +16,7 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.7-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-flash-latest: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-flash-latest: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "s
+  8 Regeln, 4 Indikatoren (104687 Tokens)
 Werte aus: 3pBIrBDlO2Q #159: Alle Jahre wieder: Kann man vom Optionshandel leben? 2026-12-21
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -115,3 +71,13 @@ gemini-flash-latest: HTTP 503 {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
+Werte aus: oEcsf2tyInA 100 % Trefferquote: So entsteht der Track Record ohne Verluste 2026-12-23
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  kein Optionen-/Marktinhalt, übersprungen

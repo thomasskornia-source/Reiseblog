@@ -1,6 +1,126 @@
 {
  "beitraege": [
   {
+   "id": "zc0Vv5m8JJs",
+   "titel": "Calendar Spread: Warum wir hier bewusst keinen Stop setzen",
+   "datum": "2026-12-20",
+   "zeit": "2026-12-20T11:00:35+00:00",
+   "thema": "Vorstellung der Funktionsweise und eines konkreten 60/90-DTE-Regelwerks für SPY-Call-Calendar-Spreads als Baustein in einem diversifizierten Gesamtportfolio.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Laufzeit",
+     "regel": "Für den Calendar Spread eine Short-Option mit etwa 60 Tagen Restlaufzeit und eine Long-Option mit etwa 90 Tagen Restlaufzeit wählen.",
+     "zahl": "60/90 DTE",
+     "begruendung": "Backtest-Matrizen zeigen um den Bereich 60/90 DTE historisch die stabilste und höchste Sharpe Ratio.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Strike & Delta",
+     "regel": "Sowohl die Short- als auch die Long-Option am identischen Strike At-the-Money aufsetzen.",
+     "zahl": "At-the-Money",
+     "begruendung": "At-the-Money profitiert die Struktur optimal vom Zeitwertverfall bei moderater Marktentwicklung.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Gewinne mitnehmen, sobald ein Profit von etwa 30 % bezogen auf das eingesetzte Netto-Debit erreicht ist.",
+     "zahl": "30 % des Debits",
+     "begruendung": "Das frühzeitige Schließen bei 30 % sichert Gewinne ab, bevor das Risiko bei Annäherung an den Verfallstag steigt.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Den Trade spätestens dann komplett schließen, wenn die vordere Short-Option verfällt.",
+     "zahl": "bei Verfall der Short-Option",
+     "begruendung": "Wird die Position danach weitergehalten, mutiert sie zu einem reinen Long-Call mit hohem Zeitwertverlust.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Auf feste Stop-Loss-Regeln verzichten und das maximale Risiko über das bezahlte Debit begrenzen.",
+     "zahl": "kein Stop-Loss",
+     "begruendung": "Historische Auswertungen zeigen, dass vorzeitige Stop-Losses das Gesamtergebnis des Systems signifikant verschlechtern.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Sonstiges",
+     "regel": "Neue Calendar-Spread-Positionen vorzugsweise am Freitag eröffnen.",
+     "zahl": "freitags",
+     "begruendung": "Einstiege an Freitagen erzielten im statistischen Backtest die beste Performance und Sharpe Ratio.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Auf einem 100.000-Dollar-Konto wöchentlich genau einen Kontrakt aufsetzen, sodass maximal sechs bis sieben Trades parallel laufen.",
+     "zahl": "1 Kontrakt/Woche (max. 6-7 parallel)",
+     "begruendung": "Das bindet im Schnitt lediglich rund 3.000 Dollar Gesamtkapital bzw. Margin und hält das Klumpenrisiko gering.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Den Calendar Spread nicht isoliert als Hauptstrategie nutzen, sondern als unkorrelierten Baustein in einem diversifizierten Buch.",
+     "zahl": "",
+     "begruendung": "Verschiedene, voneinander unabhängige Strategien gleichen schwache Einzeljahre gegenseitig aus.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "DTE",
+     "art": "Kennzahl",
+     "wozu": "Steuerung der Restlaufzeiten von Short- und Long-Option für eine optimale Sharpe Ratio.",
+     "lage": ""
+    },
+    {
+     "name": "Theta",
+     "art": "Kennzahl",
+     "wozu": "Nutzung des schnelleren Zeitwertverfalls der kürzer laufenden Short-Option zugunsten eines positiven Gesamt-Thetas.",
+     "lage": ""
+    },
+    {
+     "name": "Vega",
+     "art": "Kennzahl",
+     "wozu": "Überwachung der Volatilitätssensitivität, von der die länger laufende Long-Option tendenziell stärker profitiert.",
+     "lage": ""
+    },
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Basiswert über den SPY-ETF für das systematische Aufsetzen der Calendar Spreads.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "OptionStrat",
+     "wozu": "Grafische Modellierung, Analyse der Griechen und Simulation von P&L-Kurven."
+    },
+    {
+     "name": "Option Omega",
+     "wozu": "Backtesting-Plattform zur statistischen Validierung der 60/90-DTE-Strategie."
+    },
+    {
+     "name": "Theta Profits",
+     "wozu": "YouTube-Kanal von John Einar, auf dem die Strategie im Interview präsentiert wurde."
+    },
+    {
+     "name": "Deutsche Optionstage",
+     "wozu": "Optionskongress von CapTrader, auf dem Strategien wie 0-DTE und Calendar Spreads vorgestellt werden."
+    },
+    {
+     "name": "CapTrader",
+     "wozu": "Ausführender Broker und Veranstalter der Deutschen Optionstage."
+    }
+   ],
+   "zitate": [
+    "den Trade schließe ich immer spätestens, wenn die Short-Option verfällt"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 104687
+  },
+  {
    "id": "MMDxr7wM-rg",
    "titel": "MicroStrategy: Wer zahlt für die Vorzugsaktie?",
    "datum": "2026-12-18",
@@ -2418,7 +2538,9 @@
   "H1nu_em0ShI",
   "V3yN0Q-cWTw",
   "MMDxr7wM-rg",
-  "fKsgE-pFzIM"
+  "fKsgE-pFzIM",
+  "zc0Vv5m8JJs",
+  "oEcsf2tyInA"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2435,5 +2557,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-22T13:09Z"
+ "stand": "2026-12-24T12:49Z"
 }
