@@ -2051,126 +2051,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "tv-aacded1807",
-  "rubrik": "tv",
-  "titel": "ARD Jahresrückblick 2026",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Rückblick auf die prägenden Geschehnisse und Höhepunkte des Jahres 2026 (45 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-21",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-b3cb1b3569",
-  "rubrik": "tv",
-  "titel": "Die Wahrheit über Feinkost von Aldi und Lidl",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über Feinkost-Angebote bei den Discountern Aldi und Lidl (45 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-21",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-c869823e86",
-  "rubrik": "tv",
-  "titel": "Markt",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Verbraucher- und Wirtschaftsmagazin des NDR Fernsehens (Dauer: 45 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-21",
-  "thema": "NDR"
- },
- {
-  "id": "tv-e35f6598a6",
-  "rubrik": "tv",
-  "titel": "Nord Nord Mord - Sievers und die letzte Fähre",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kriminalfilm von der Nordsee mit Carl Sievers und seinem Ermittlerteam (90 Minuten). Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-21",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-c95cc30964",
-  "rubrik": "tv",
-  "titel": "Wir singen! vor acht (5/7)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "19:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Gesangssendung im Vorabendprogramm des Ersten (fünfte von sieben Folgen). Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-21",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-27ad6d4812",
-  "rubrik": "tv",
-  "titel": "die nordstory Spezial - Gutshäuser im Weihnachtsfieber",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-21",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über norddeutsche Gutshäuser im Advent zwischen Tradition und Tango (45 Min.). Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-21",
-  "thema": "NDR"
- },
- {
   "id": "stream-bad-day",
   "rubrik": "stream",
   "titel": "Bad Day",
@@ -2192,70 +2072,26 @@
   "thema": "Netflix"
  },
  {
-  "id": "stream-john-wick-kapitel-4",
+  "id": "stream-blood",
   "rubrik": "stream",
-  "titel": "John Wick: Kapitel 4",
-  "ort": "Amazon Prime",
+  "titel": "Blood",
+  "ort": "ARTE Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Der Auftragskiller kämpft sich durch Paris, Berlin und Osaka, um sich von der Hohen Kammer zu befreien. Seit 24. Dezember.",
+  "kurz": "Cat kehrt in die irische Heimat zurück, zweifelt an der Todesursache ihres Familienmitglieds und stößt auf ein Geheimnis. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Film",
-   "Action",
-   "Thriller"
-  ],
-  "quelle": "serienjunkies: Prime Video im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-24",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-spiel-mir-das-lied-vom-tod",
-  "rubrik": "stream",
-  "titel": "Spiel mir das Lied vom Tod",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Western-Klassiker: Eine Witwe, ein Mundharmonika-Spieler und ein Killer ringen um Land, an dem die Bahn vorbeiführt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Abenteuer",
+   "Serie",
+   "Krimi",
    "Drama"
   ],
-  "quelle": "JustWatch: Neu in der ARD Mediathek",
-  "url": "https://www.ardmediathek.de",
+  "quelle": "hifi.de: Die besten Serien in der ARTE Mediathek",
+  "url": "https://www.arte.tv/de/",
   "stand": "2026-12-24",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-fantomas-1964",
-  "rubrik": "stream",
-  "titel": "Fantomas (1964)",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der Meisterverbrecher narrt Paris, ein Reporter und ein Kommissar jagen ihn: Krimikomödie mit Jean Marais und Louis de Funès. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Komödie",
-   "Action"
-  ],
-  "quelle": "news.de: Neue Filme in der ZDF Mediathek",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-24",
-  "thema": "ZDF Mediathek"
+  "thema": "ARTE Mediathek"
  },
  {
   "id": "stream-die-paepstin",
@@ -2302,9 +2138,31 @@
   "thema": "Netflix"
  },
  {
-  "id": "stream-the-devil-s-hour-staffel-3",
+  "id": "stream-fantomas-1964",
   "rubrik": "stream",
-  "titel": "The Devil's Hour, Staffel 3",
+  "titel": "Fantomas (1964)",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der Meisterverbrecher narrt Paris, ein Reporter und ein Kommissar jagen ihn: Krimikomödie mit Jean Marais und Louis de Funès. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Komödie",
+   "Action"
+  ],
+  "quelle": "news.de: Neue Filme in der ZDF Mediathek",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-24",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-john-wick-kapitel-4",
+  "rubrik": "stream",
+  "titel": "John Wick: Kapitel 4",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -2312,38 +2170,16 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Mystery-Thriller um eine Frau, die jede Nacht um 3:33 Uhr erwacht und mit Zeit und Mord ringt. Seit 4. Dezember.",
+  "kurz": "Der Auftragskiller kämpft sich durch Paris, Berlin und Osaka, um sich von der Hohen Kammer zu befreien. Seit 24. Dezember.",
   "tags": [
-   "Serie",
-   "Thriller",
-   "Fantasy"
+   "Film",
+   "Action",
+   "Thriller"
   ],
   "quelle": "serienjunkies: Prime Video im Dezember 2026",
   "url": "https://www.primevideo.com",
   "stand": "2026-12-24",
   "thema": "Amazon Prime"
- },
- {
-  "id": "stream-smillas-gespuer-fuer-schnee",
-  "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dystopische Thriller-Serie 2040: Smilla zweifelt in Kopenhagen am Unfalltod eines Jungen. Seit 11. Dezember.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-24",
-  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-ludwig-moerderische-raetsel",
@@ -2368,25 +2204,69 @@
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-blood",
+  "id": "stream-smillas-gespuer-fuer-schnee",
   "rubrik": "stream",
-  "titel": "Blood",
-  "ort": "ARTE Mediathek",
+  "titel": "Smillas Gespür für Schnee",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Cat kehrt in die irische Heimat zurück, zweifelt an der Todesursache ihres Familienmitglieds und stößt auf ein Geheimnis. Verfügbarkeit bitte prüfen.",
+  "kurz": "Dystopische Thriller-Serie 2040: Smilla zweifelt in Kopenhagen am Unfalltod eines Jungen. Seit 11. Dezember.",
   "tags": [
    "Serie",
-   "Krimi",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-24",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-spiel-mir-das-lied-vom-tod",
+  "rubrik": "stream",
+  "titel": "Spiel mir das Lied vom Tod",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Western-Klassiker: Eine Witwe, ein Mundharmonika-Spieler und ein Killer ringen um Land, an dem die Bahn vorbeiführt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Abenteuer",
    "Drama"
   ],
-  "quelle": "hifi.de: Die besten Serien in der ARTE Mediathek",
-  "url": "https://www.arte.tv/de/",
+  "quelle": "JustWatch: Neu in der ARD Mediathek",
+  "url": "https://www.ardmediathek.de",
   "stand": "2026-12-24",
-  "thema": "ARTE Mediathek"
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-the-devil-s-hour-staffel-3",
+  "rubrik": "stream",
+  "titel": "The Devil's Hour, Staffel 3",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Mystery-Thriller um eine Frau, die jede Nacht um 3:33 Uhr erwacht und mit Zeit und Mord ringt. Seit 4. Dezember.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Fantasy"
+  ],
+  "quelle": "serienjunkies: Prime Video im Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-24",
+  "thema": "Amazon Prime"
  }
 ]
