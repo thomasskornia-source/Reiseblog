@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24",
+ "stand": "2026-12-25",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -59,71 +59,6 @@
    "neu": "2026-11-29"
   },
   {
-   "id": "advent-focus",
-   "art": "advent",
-   "preisart": "geld",
-   "titel": "10.000 € in bar",
-   "veranstalter": "FOCUS online",
-   "wert": 10000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://games.focus.de/adventskalender/",
-   "hinweis": "Jeden Tag ein Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-bild",
-   "art": "advent",
-   "preisart": "geld",
-   "titel": "10.000 € in bar + Tagespreise",
-   "veranstalter": "BILDspielt",
-   "wert": 10000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://spiele.bild.de/adventskalender/",
-   "hinweis": "Jeden Tag ein Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-kaufland",
-   "art": "advent",
-   "preisart": "auto",
-   "titel": "Mercedes GLC, iPhone 17 Pro und Tagespreise",
-   "veranstalter": "Kaufland",
-   "wert": 60000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://filiale.kaufland.de/highlights/adventskalender.html",
-   "hinweis": "Jeden Tag ein Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-aldi-nord",
-   "art": "advent",
-   "preisart": "auto",
-   "titel": "MINI Cooper, Vespa, Reise und Wohnmobil",
-   "veranstalter": "ALDI Nord",
-   "wert": 50000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.aldiventskalender.de/nord",
-   "hinweis": "Ab 18, täglich Quizfrage + E-Mail (gilt nur für den Tagespreis). Am 6., 13. und 20.12. nur über die ALDI-Nord-App. Wohnmobil (Etrusco CV 540) nur mit hochgeladenem ALDI-Nord-Kassenbon.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-connect",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Kreuzfahrt für 2 auf der Mein Schiff Flow (5.000 €)",
-   "veranstalter": "connect",
-   "wert": 5000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://spiele.connect.de/adventskalender/",
-   "hinweis": "Jeden Tag ein Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
    "id": "advent-aida",
    "art": "advent",
    "preisart": "reise",
@@ -147,71 +82,6 @@
    "bis": "2026-12-27",
    "url": "https://www.holidaycheck.de/adventskalender",
    "hinweis": "27 Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-exclusiv-reisen",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "7 Nächte Malediven-Wasservilla für 2 (ohne Flug)",
-   "veranstalter": "exclusiv reisen",
-   "wert": 5000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://exclusiv-reisen.com/advent.php",
-   "hinweis": "Flüge sind nicht dabei.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-urlaubsguru",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "24 Reisen für 2",
-   "veranstalter": "Urlaubsguru",
-   "wert": 1000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.urlaubsguru.de/info/adventskalender/",
-   "hinweis": "Kostenloses Konto nötig.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-sylt",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Eine Woche Ferienwohnung auf Sylt für 2",
-   "veranstalter": "Insel Sylt Tourismus",
-   "wert": 1000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.insel-sylt.de/adventskalender/",
-   "hinweis": "Hauptpreis hinter Türchen 24.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-kostenlos-de",
-   "art": "advent",
-   "preisart": "ps5",
-   "titel": "PS5, iPhone 18 Pro, 500-€-Gutschein",
-   "veranstalter": "kostenlos.de",
-   "wert": 500,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.kostenlos.de/adventskalender",
-   "hinweis": "Jeden Tag ein Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
-   "id": "advent-playstation",
-   "art": "advent",
-   "preisart": "ps5",
-   "titel": "PlayStation-Weihnachtsgewinnspiel (Tagespreise)",
-   "veranstalter": "Sony PlayStation",
-   "wert": 500,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
-   "hinweis": "Für 2026 bestätigt (1.–24.12., DE/AT/CH, ab 18): Tagesaufgabe lösen, dann E-Mail. Einmal pro Tag bis 23:59 Uhr. Tagespreise bleiben bis Mitternacht geheim, ob eine PS5 dabei ist, ist offen.",
    "neu": "2026-11-29"
   },
   {
@@ -302,19 +172,6 @@
    "neu": "2026-12-04"
   },
   {
-   "id": "advent-fitstore24",
-   "art": "advent",
-   "preisart": "sport",
-   "titel": "Garmin Edge 1060 (749 €) + Rad- und Fitness-Tagespreise",
-   "veranstalter": "fitstore24",
-   "wert": 749,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://adventkalender.fitstore24.com/",
-   "hinweis": "Name, E-Mail, Land, Newsletter ist Bedingung. Jede bestätigte Teilnahme = ein Los für den Hauptpreis (Ziehung an Heiligabend). Türchen nur am jeweiligen Tag.",
-   "neu": "2026-12-04"
-  },
-  {
    "id": "tourispo-ski-juwel",
    "art": "reise",
    "titel": "Skiurlaub für 2 im Ski Juwel Alpbachtal Wildschönau (2 Nächte mit Frühstück + Skipässe)",
@@ -351,19 +208,6 @@
    "neu": "2026-12-11"
   },
   {
-   "id": "advent-haz",
-   "art": "advent",
-   "preisart": "auto",
-   "titel": "Renault 5 E-Tech, Las-Vegas-Reise (5.000 €) und E-Bike",
-   "veranstalter": "HAZ / Neue Presse (Madsack)",
-   "wert": 28699,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://aktion.haz.de/haznp/kalender/adventskalender26",
-   "hinweis": "Verlosung ohne Frage, einmal pro Tag. Name, Adresse, E-Mail, Geburtsdatum; Newsletter „5in5“ und Werbeeinwilligung (Telefon/E-Mail) sind Pflicht.",
-   "neu": "2026-12-12"
-  },
-  {
    "id": "eoft-wikinger-marokko",
    "art": "reise",
    "titel": "Trekkingreise „Panoramic High Atlas Crossing“ in Marokko (31.7.–7.8.2027)",
@@ -398,19 +242,6 @@
    "neu": "2026-12-13"
   },
   {
-   "id": "advent-hoernerdoerfer",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Hörnerdörfer-Adventskalender (Allgäu)",
-   "veranstalter": "Tourismus Hörnerdörfer",
-   "wert": 550,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.hoernerdoerfer.de/adventskalender",
-   "hinweis": "Täglich Türchen, Name und E-Mail. Ab 16, Wohnsitz DE. Hauptpreis Übernachtung Hotel die enzensberger (550 €), Gesamtwert ca. 4.300 €.",
-   "neu": "2026-12-13"
-  },
-  {
    "id": "europapark-rulantica",
    "art": "hotel",
    "titel": "Übernachtung Hotel Krønasår für bis zu 4 + 4 Rulantica-Tickets",
@@ -434,32 +265,6 @@
    "neu": "2026-12-14"
   },
   {
-   "id": "advent-lifestylehotels",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "24 Designhotels: je 2 Nächte für 2 (heute Hotel EDER, Maria Alm)",
-   "veranstalter": "Lifestylehotels",
-   "wert": 600,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.lifestylehotels.net/de/adventkalender-2026/",
-   "hinweis": "Jedes Türchen nur 24 Stunden offen, Gewinnfrage richtig beantworten. Newsletter freiwillig. Hotels u. a. NIDUM Mösern, Puradies Leogang, Seegut Zeppelin, Strandhotel Blankenese. Wert geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-rotflueh",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Wellness-Wochenende in der Suite (2 Nächte, ¾-Pension) + 23 Spa- und Hotelpreise",
-   "veranstalter": "Wellnesshotel liebes Rot-Flüh (Tannheimer Tal)",
-   "wert": 1500,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.rotflueh.com/angebote/adventgewinnspiel",
-   "hinweis": "24 Preise, zusammen 5.000 €. Einmal Formular ausfüllen (mit Newsletter-Einwilligung), dann täglich den Instagram-Post kommentieren und teilen. Instagram nötig. Wert des Hauptpreises geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
    "id": "advent-hotel-apollo",
    "art": "advent",
    "preisart": "hotel",
@@ -471,123 +276,6 @@
    "url": "https://www.hotel-apollo.de/de/hotel-apollo/adventskalender.html",
    "hinweis": "Hinter den 24 Türchen stehen Wörter, die zusammen den Weihnachtsspruch des Hotels ergeben. Spruch bis 31.12. über das Kontaktformular schicken. Wert geschätzt.",
    "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-bad-griesbach",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Grand Hotel Maximilian und Das Ludwig: 2 Nächte für 2 mit Halbpension",
-   "veranstalter": "Grand Hotel Maximilian / Sportresort Das Ludwig (Bad Griesbach)",
-   "wert": 700,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.sportresortludwig.com/adventskalender/",
-   "hinweis": "Täglich ein Türchen (0–23:59 Uhr), nur Vorname und E-Mail. Ab 18, kein Kauf. Hauptgewinne an Heiligabend. Wert geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "kaldewei-luxushotels",
-   "art": "hotel",
-   "titel": "2 Nächte für 2 in einem 5-Sterne-Grandhotel (Vier Jahreszeiten Hamburg, Palace Berlin, Breidenbacher Hof, Taschenbergpalais)",
-   "veranstalter": "KALDEWEI",
-   "wert": 900,
-   "bis": "2026-12-24",
-   "url": "https://www.kaldewei.de/unternehmen/geschenkesuche/",
-   "frage": "Wie heißt die Duschrinne von KALDEWEI?",
-   "loesung": "FLOWLINE ZERO",
-   "hinweis": "Jede Woche eine neue Runde bis Weihnachten (aktuell 14.–20.12.). Frage beantworten, dann auf der Seite das fliegende Geschenk suchen und anklicken. Kein Kauf. Wert geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-salzkammergut",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Hotelnächte und Genussgutscheine (heute: 2 Nächte im Chalet, 4* Hotel das Hintersee)",
-   "veranstalter": "Salzkammergut Touristik",
-   "wert": 600,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.salzkammergut.at/erleben/winter/advent-und-brauchtum/adventkalender.html",
-   "hinweis": "Täglich ein Türchen, je Preis eigene Gewinnspielseite. Weitere Preise u. a. Schlosshotel Mondsee, Goldener Ochs Bad Ischl. Teilnahmebedingungen (Österreich) vorher lesen. Wert geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-allgaeu",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Allgäuer Adventskalender: Hotelnächte (u. a. Parkhotel Oberstaufen 4*S, Gockelwirt 4*) und 500-€-Hotelgutschein",
-   "veranstalter": "Allgäu GmbH",
-   "wert": 500,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.allgaeu.de/adventskalender",
-   "hinweis": "24 Türchen, Kalender erscheint nur mit erlaubten Cookies. Ende auf der Seite nicht genannt, vermutlich 24.12.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-lindenwirt",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Wellnessurlaub im 4*S Hotel Lindenwirt (Bayerischer Wald)",
-   "veranstalter": "Hotel Lindenwirt",
-   "wert": 500,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://advent.hotel-lindenwirt.de/",
-   "hinweis": "Täglich ein Türchen, manche mit Gutscheinen ab 4 Nächten Aufenthalt. Wert und Ende nicht angegeben, geschätzt.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-abendzeitung",
-   "art": "advent",
-   "preisart": "geld",
-   "titel": "Täglich Geschenkkarten 150–250 € (Pasing und Riem Arcaden)",
-   "veranstalter": "Abendzeitung München",
-   "wert": 250,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.abendzeitung-muenchen.de/adventskalender2026/",
-   "hinweis": "Kostenlose Registrierung nötig, Abonnenten haben 3 Lose. Heute: 150-€-Karte der Riem Arcaden.",
-   "neu": "2026-12-14"
-  },
-  {
-   "id": "advent-toom",
-   "art": "advent",
-   "preisart": "haus",
-   "titel": "Navimow-Mähroboter, Häcksler, Hue-Sets, Werkzeugkoffer",
-   "veranstalter": "toom",
-   "wert": 800,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://toom.de/adventskalender/",
-   "hinweis": "Täglich ein Türchen, auf der Website oder in der toom-App.",
-   "neu": "2026-12-16"
-  },
-  {
-   "id": "advent-bauhaus",
-   "art": "advent",
-   "preisart": "haus",
-   "titel": "Werkzeug, Deko und DIY-Preise (u. a. Werkzeugkoffer 179 €)",
-   "veranstalter": "BAUHAUS",
-   "wert": 179,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.bauhaus.info/ad/online-adventskalender-2026",
-   "hinweis": "Newsletter-Anmeldung samt Bestätigungsmail ist Bedingung. Nicht jeder Tagespreis liegt über 100 €.",
-   "neu": "2026-12-16"
-  },
-  {
-   "id": "advent-condor",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Condor-Adventskalender: Reisegutscheine und Flugtickets",
-   "veranstalter": "Condor",
-   "wert": 1000,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.condor.com/de-de/entdecken/aktionen-specials/gewinnspiele/adventskalender/",
-   "hinweis": "Täglich ein Türchen mit Quizfrage, Teilnahme über condor-adventskalender.de. Am 17.12.: Gebeco-Städtereise-Gutschein über 1.000 € (Rom, Kairo, Paris oder Venedig). Kein Kauf nötig.",
-   "neu": "2026-12-17"
   },
   {
    "id": "tui-galeria-norwegen",
@@ -610,19 +298,6 @@
    "url": "https://www.bike-x.de/blog/bikex-weihnachts-gewinnspiel-2026-mountainbike-urlaub-in-der-lake-bike-region/",
    "frage": "Wie viele Fahrrad-Werkzeugkoffer haben wir in unserem 2026er Praxistest verglichen?",
    "hinweis": "Formular am Seitenende mit Antwort, danach Bestätigungsmail anklicken. Für 2 Personen mit Halbpension, Spa und Trail-Tickets. Tipp zur Antwort: BikeX-Test der Werkzeugkoffer (Unior Pro, Topeak). Teilnahme bis 31.12., 23:59 Uhr.",
-   "neu": "2026-12-18"
-  },
-  {
-   "id": "advent-oberoesterreich",
-   "art": "advent",
-   "preisart": "hotel",
-   "titel": "Oberösterreich-Adventkalender: täglich ein Urlaub",
-   "veranstalter": "Oberösterreich Tourismus",
-   "wert": 600,
-   "start": "2026-12-01",
-   "bis": "2026-12-24",
-   "url": "https://www.oberoesterreich.at/adventkalender.html",
-   "hinweis": "Täglich ein Türchen mit eigener Gewinnspielseite, meist Hotel- und Wellnessaufenthalte. Teilnahmebedingungen je Türchen lesen (Österreich). Wert geschätzt.",
    "neu": "2026-12-18"
   },
   {
@@ -684,6 +359,19 @@
    "loesung": "4",
    "hinweis": "Name, Adresse, Land, E-Mail. Gutschein für Reisen mit Anreise 2027 über rewe-reisen.de.",
    "neu": "2026-12-23"
+  },
+  {
+   "id": "kribbelbunt-usedom-silvester",
+   "art": "hotel",
+   "titel": "3 Nächte All-inclusive im Familienresort Usedom (SEETELHOTELS) für 2 Erwachsene + 2 Kinder",
+   "veranstalter": "kribbelbunt.de",
+   "wert": 1200,
+   "bis": "2027-01-09",
+   "url": "https://www.kribbelbunt.de/gewinnspiele-1/weihnachtsgewinnspiel-2026/silvestergewinnspiel/",
+   "frage": "Auf welcher Insel liegen die SEETELHOTELS?",
+   "loesung": "Usedom",
+   "hinweis": "Silvestergewinnspiel (20.12.–9.1.). Name, Adresse, E-Mail; Werbeeinwilligung per E-Mail ist Pflicht. Kein Kauf nötig. Wert geschätzt.",
+   "neu": "2026-12-25"
   }
  ]
 }
