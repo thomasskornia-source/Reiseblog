@@ -2051,9 +2051,9 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-bad-day",
+  "id": "stream-in-a-holidaze",
   "rubrik": "stream",
-  "titel": "Bad Day",
+  "titel": "In a Holidaze",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -2061,130 +2061,42 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Cameron Diaz als alleinerziehende Mutter, die am schlimmsten Tag ihres Lebens ein Versprechen halten will. Seit 11. Dezember.",
+  "kurz": "Zeitschleifen-Weihnachtskomödie: Eine junge Frau erlebt dieselbe Festtagswoche immer wieder. Seit 2. Dezember.",
   "tags": [
    "Film",
    "Komödie"
   ],
-  "quelle": "mobiflip: Netflix-Neuheiten im Dezember 2026",
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
   "url": "https://www.netflix.com",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "thema": "Netflix"
  },
  {
-  "id": "stream-blood",
+  "id": "stream-es-ist-nur-eine-phase-hase",
   "rubrik": "stream",
-  "titel": "Blood",
-  "ort": "ARTE Mediathek",
+  "titel": "Es ist nur eine Phase Hase",
+  "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Cat kehrt in die irische Heimat zurück, zweifelt an der Todesursache ihres Familienmitglieds und stößt auf ein Geheimnis. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "hifi.de: Die besten Serien in der ARTE Mediathek",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-24",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-die-paepstin",
-  "rubrik": "stream",
-  "titel": "Die Päpstin",
-  "ort": "3sat Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine Frau verkleidet sich im Mittelalter als Mann und steigt bis zum Papstamt auf. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Historie",
-   "Drama"
-  ],
-  "quelle": "JustWatch: Neu bei 3sat",
-  "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-24",
-  "thema": "3sat Mediathek"
- },
- {
-  "id": "stream-die-re-morde-staffel-2",
-  "rubrik": "stream",
-  "titel": "Die Åre-Morde, Staffel 2",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zwei Ermittler untersuchen den Tod einer Geschäftsfrau im schwedischen Skiort. Seit 20. Dezember.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Thriller"
-  ],
-  "quelle": "mobiflip: Netflix-Neuheiten im Dezember 2026",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-24",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-fantomas-1964",
-  "rubrik": "stream",
-  "titel": "Fantomas (1964)",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der Meisterverbrecher narrt Paris, ein Reporter und ein Kommissar jagen ihn: Krimikomödie mit Jean Marais und Louis de Funès. Verfügbarkeit bitte prüfen.",
+  "kurz": "Tragikomödie (2021): Eine Beziehungspause bringt Paul und Emilia an ihrem Geburtstagsfest an den Rand. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
    "Komödie",
-   "Action"
+   "Drama"
   ],
-  "quelle": "news.de: Neue Filme in der ZDF Mediathek",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-24",
-  "thema": "ZDF Mediathek"
+  "quelle": "news.de: Neue Filme in der ARD Mediathek (Stand 18.12.2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-25",
+  "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-john-wick-kapitel-4",
+  "id": "stream-a-weekend-in-taipei",
   "rubrik": "stream",
-  "titel": "John Wick: Kapitel 4",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Der Auftragskiller kämpft sich durch Paris, Berlin und Osaka, um sich von der Hohen Kammer zu befreien. Seit 24. Dezember.",
-  "tags": [
-   "Film",
-   "Action",
-   "Thriller"
-  ],
-  "quelle": "serienjunkies: Prime Video im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-24",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-ludwig-moerderische-raetsel",
-  "rubrik": "stream",
-  "titel": "Ludwig – Mörderische Rätsel",
+  "titel": "A Weekend in Taipei",
   "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
@@ -2192,43 +2104,42 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Ein Rätselautor sucht seinen verschwundenen Zwillingsbruder, einen Chefermittler, und löst nebenbei Fälle. Verfügbarkeit bitte prüfen.",
+  "kurz": "Actionthriller, seit 7. Dezember im ZDF-Streaming. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Krimi",
-   "Komödie"
+   "Film",
+   "Thriller"
   ],
   "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-24",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-25",
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-smillas-gespuer-fuer-schnee",
+  "id": "stream-minority-report-2002",
   "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
+  "titel": "Minority Report (2002)",
+  "ort": "Apple TV",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Dystopische Thriller-Serie 2040: Smilla zweifelt in Kopenhagen am Unfalltod eines Jungen. Seit 11. Dezember.",
+  "kurz": "Sci-Fi-Klassiker um eine Polizeieinheit, die Morde vor der Tat verhindert. Seit 1. Dezember im Abo.",
   "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
+   "Film",
+   "Sci-Fi",
+   "Action"
   ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-24",
-  "thema": "ARD Mediathek"
+  "quelle": "netzwelt: Neu auf Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-25",
+  "thema": "Apple TV"
  },
  {
-  "id": "stream-spiel-mir-das-lied-vom-tod",
+  "id": "stream-die-fahrten-des-odysseus-1954",
   "rubrik": "stream",
-  "titel": "Spiel mir das Lied vom Tod",
+  "titel": "Die Fahrten des Odysseus (1954)",
   "ort": "ARD Mediathek",
   "adresse": "",
   "datum": "",
@@ -2236,21 +2147,42 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Western-Klassiker: Eine Witwe, ein Mundharmonika-Spieler und ein Killer ringen um Land, an dem die Bahn vorbeiführt. Verfügbarkeit bitte prüfen.",
+  "kurz": "Klassiker: Odysseus irrt nach Troja über die Meere, trifft Zyklopen und Sirenen. Verfügbarkeit bitte prüfen.",
   "tags": [
    "Film",
    "Abenteuer",
-   "Drama"
+   "Fantasy"
   ],
-  "quelle": "JustWatch: Neu in der ARD Mediathek",
+  "quelle": "news.de: Neue Filme in der ARD Mediathek (Stand 18.12.2026)",
   "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-the-devil-s-hour-staffel-3",
+  "id": "stream-trinity",
   "rubrik": "stream",
-  "titel": "The Devil's Hour, Staffel 3",
+  "titel": "Trinity",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller-Serie, seit 1. Dezember bei Netflix.",
+  "tags": [
+   "Serie",
+   "Thriller"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-25",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-blade-runner-2099",
+  "rubrik": "stream",
+  "titel": "Blade Runner 2099",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -2258,15 +2190,80 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Mystery-Thriller um eine Frau, die jede Nacht um 3:33 Uhr erwacht und mit Zeit und Mord ringt. Seit 4. Dezember.",
+  "kurz": "Sci-Fi-Serie im Blade-Runner-Universum, derzeit bei Prime Video.",
   "tags": [
    "Serie",
-   "Thriller",
-   "Fantasy"
+   "Sci-Fi",
+   "Thriller"
   ],
-  "quelle": "serienjunkies: Prime Video im Dezember 2026",
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
   "url": "https://www.primevideo.com",
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-nocturne",
+  "rubrik": "stream",
+  "titel": "Nocturne",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neue Krimi-Drama-Serie, seit 11. Dezember bei Apple TV.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
+  ],
+  "quelle": "netzwelt: Neu auf Apple TV im Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-25",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-charit-1831-staffel-5",
+  "rubrik": "stream",
+  "titel": "Charité 1831, Staffel 5",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Medizindrama-Reihe, neue Staffel seit 18. Dezember. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-25",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-die-falsche-tochter",
+  "rubrik": "stream",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama-Serie, seit 4. Dezember im ZDF-Streaming. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-25",
+  "thema": "ZDF Mediathek"
  }
 ]
