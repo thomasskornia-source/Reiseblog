@@ -7,16 +7,6 @@ Feed: 15 Videos
    MMDxr7wM-rg 2026-12-18 None Min MicroStrategy: Wer zahlt für die Vorzugsaktie?
    V3yN0Q-cWTw 2026-12-17 None Min Warum ich zum Jahresende alle Optionen schließe
    H1nu_em0ShI 2026-12-16 None Min #24: Wheel im Ausverkauf: Wenn aus Halten riesige Buchverluste werden
-Werte aus: zc0Vv5m8JJs Calendar Spread: Warum wir hier bewusst keinen Stop setzen 2026-12-20
-gemini-3.8-flash: HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  8 Regeln, 4 Indikatoren (104687 Tokens)
 Werte aus: 3pBIrBDlO2Q #159: Alle Jahre wieder: Kann man vom Optionshandel leben? 2026-12-21
 gemini-3.8-flash: HTTP 503 {
   "error": {
@@ -71,7 +61,7 @@ gemini-flash-latest: HTTP 503 {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
-Werte aus: oEcsf2tyInA 100 % Trefferquote: So entsteht der Track Record ohne Verluste 2026-12-23
+Werte aus: A-9EvMfccjw +625% und -$4.000: Unsere besten und schlechtesten Trades 2026 2026-12-24
 gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -80,4 +70,48 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-  kein Optionen-/Marktinhalt, übersprungen
+gemini-3.8-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
