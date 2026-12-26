@@ -1,5 +1,5 @@
 {
- "stand": "25.12.2026",
+ "stand": "26.12.2026",
  "skala": 11,
  "aktien": [
   {
@@ -140,7 +140,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "GOOGL",
@@ -292,7 +292,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "BRK-B",
@@ -443,7 +443,7 @@
     }
    },
    "ampel_vorher": "Up",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "NVDA",
@@ -584,7 +584,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "TTWO",
@@ -725,7 +725,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "AMZN",
@@ -865,7 +865,7 @@
     }
    },
    "ampel_vorher": "Up",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "INTC",
@@ -1006,7 +1006,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   },
   {
    "ticker": "UBER",
@@ -1139,7 +1139,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "25.12.2026"
+   "stand": "26.12.2026"
   }
  ]
 }
