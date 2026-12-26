@@ -1,6 +1,158 @@
 {
  "beitraege": [
   {
+   "id": "A-9EvMfccjw",
+   "titel": "+625% und -$4.000: Unsere besten und schlechtesten Trades 2026",
+   "datum": "2026-12-24",
+   "zeit": "2026-12-24T11:00:30+00:00",
+   "thema": "Jahresrückblick auf das Trading-Jahr mit einer Reflexion über schwierige Marktphasen, Rohstoff- und Volatilitäts-Trades sowie Learnings für das Risikomanagement.",
+   "marktlage": "Das Börsenjahr war von phasenweise extrem niedriger Volatilität im Sommer und anschließenden schlagartigen Volatilitätsspitzen durch geopolitische Krisen (u. a. Nahost/Iran) geprägt.",
+   "regeln": [
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Positionsgrößen in volatilen Märkten und bei Rohstoffen zwingend klein halten, um plötzliche Volatilitätsexplosionen abzufedern.",
+     "zahl": "",
+     "begruendung": "Bei Rohstoffen wie Rohöl kann sich die implizite Volatilität extrem schnell vervielfachen und bei zu großer Positionsgröße massive Verluste verursachen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Einzelne Positionen manuell trimmen und Teilgewinne mitnehmen, wenn sie durch extreme Kursgewinne zu einem ungesunden Klumpenrisiko im Depot anwachsen.",
+     "zahl": "",
+     "begruendung": "Selbst bei starkem Aufwärtstrend schützt das Reduzieren übergroßer Positionen das Gesamtdepot vor scharfen Korrekturen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Keine Volatilitätstrades ohne klare Divergenzen oder charttechnische Signale eingehen.",
+     "zahl": "",
+     "begruendung": "Ohne statistische oder markttechnische Anzeichen für eine Trendwende gleicht das Handeln der Volatilität reinem Glücksspiel.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "Lieber über mehrere Wochen gar keinen Trade eröffnen, als Trades ohne passendes Setup zu erzwingen.",
+     "zahl": "4-6 Wochen",
+     "begruendung": "Hektisches Handeln ohne klare Begründung mindert den Ertrag und erhöht das Risiko unnötig.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Laufzeit",
+     "regel": "Langlaufende LEAPs bzw. Short Puts am Geld (ATM) als zeiteffizienten Ansatz für Cash-Secured Puts nutzen.",
+     "zahl": "",
+     "begruendung": "Langläufer am Geld bieten ein sehr entspanntes Risiko-Rendite-Verhältnis bei minimalem wöchentlichem Zeitaufwand.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "OVX",
+     "art": "Index",
+     "wozu": "Messung der impliziten Volatilität auf Rohöl (Crude Oil).",
+     "lage": "Stieg in der Krise sprunghaft von knapp 30 auf 120 Punkte."
+    },
+    {
+     "name": "VIX / VXX",
+     "art": "Index",
+     "wozu": "Indikator für die Marktvolatilität und Basis für Absicherungs- und Vola-Trades.",
+     "lage": ""
+    },
+    {
+     "name": "VVIX",
+     "art": "Index",
+     "wozu": "Überprüfung von Divergenzen zur Volatilität des VIX.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Der Optionsbrief",
+     "wozu": "Publikation von Eichhorn Coaching mit konkreten Trade-Empfehlungen und Marktanalysen."
+    },
+    {
+     "name": "Trader Workstation (TWS)",
+     "wozu": "Handelsplattform von Interactive Brokers zur Überwachung von Positionen und Margin."
+    }
+   ],
+   "zitate": [
+    "Wir wissen einfach nicht, was rechts vom Chart passiert.",
+    "Das Einzige, was uns retten kann, ist das Risikomanagement."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 150969
+  },
+  {
+   "id": "3pBIrBDlO2Q",
+   "titel": "#159: Alle Jahre wieder: Kann man vom Optionshandel leben?",
+   "datum": "2026-12-21",
+   "zeit": "2026-12-21T11:00:36+00:00",
+   "thema": "Realistische Betrachtung der Voraussetzungen, des nötigen Kapitals und des mentalen Drucks beim Versuch, vom Optionshandel zu leben.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Prämie & Rendite",
+     "regel": "Bei 0DTE-Optionen im SPX/SPXW mit einem realistischen Netto-Gewinn (Capture Rate) von etwa 50 Dollar pro Kontrakt und Tag kalkulieren",
+     "zahl": "50 $ pro Tag/Kontrakt",
+     "begruendung": "Nicht die vereinnahmte Bruttoprämie, sondern der langfristige Durchschnittsgewinn nach Verlusten ist für die Lebenshaltungsrechnung maßgeblich.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Für ein Auskommen vom Trading ohne existenzbedrohlichen Hebel ausreichend Kapital einplanen und nicht mit Kleinkonten den Vollzeit-Ausstieg erzwingen",
+     "zahl": "250.000 $ bis 1.000.000 $",
+     "begruendung": "Ein zu geringes Handelskonto erzeugt extremen mentalen Druck, wenn monatlich zwingend feste Beträge entnommen werden müssen.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Mehrere Einkommensströme aufbauen, anstatt die Existenz ausschließlich vom Optionshandel abhängig zu machen",
+     "zahl": "",
+     "begruendung": "Zusätzliche Einnahmen mindern den Zwang zu riskanten Trades und schaffen echte persönliche Freiheit.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Trading als unternehmerische Tätigkeit begreifen, bei der die Trades die Arbeiter sind und einzelne Ausgänge nicht erzwungen werden können",
+     "zahl": "",
+     "begruendung": "Der Händler kann nur Risiko, Positionsgröße und Setup kontrollieren, nicht aber das konkrete Marktergebnis.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Bei der Lebenshaltungskalkulation als Privatier die Beiträge zur freiwilligen gesetzlichen Krankenversicherung auf Kapitalerträge einberechnen",
+     "zahl": "",
+     "begruendung": "Freiwillig gesetzlich Versicherte ohne Anstellung müssen auf ihre Kapitalerträge Krankenkassenbeiträge abführen, was die monatlichen Fixkosten spürbar erhöht.",
+     "art": "warnung"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "S&P 500",
+     "art": "Index",
+     "wozu": "Dient als Basiswert für 0DTE-Optionsstrategien (SPX/SPXW) und Vergleichsmaßstab für Sparpläne",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Interactive Brokers",
+     "wozu": "Als primärer Broker für die Verwahrung des Handels- und Optionskapitals genannt"
+    },
+    {
+     "name": "CapTrader",
+     "wozu": "Sponsor des Podcasts und Brokerplattform"
+    }
+   ],
+   "zitate": [
+    "dass ein Trader immer ein Unternehmer ist",
+    "Change it, leave it or love it."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 148339
+  },
+  {
    "id": "zc0Vv5m8JJs",
    "titel": "Calendar Spread: Warum wir hier bewusst keinen Stop setzen",
    "datum": "2026-12-20",
@@ -2540,7 +2692,9 @@
   "MMDxr7wM-rg",
   "fKsgE-pFzIM",
   "zc0Vv5m8JJs",
-  "oEcsf2tyInA"
+  "oEcsf2tyInA",
+  "3pBIrBDlO2Q",
+  "A-9EvMfccjw"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2557,5 +2711,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-24T12:49Z"
+ "stand": "2026-12-26T11:53Z"
 }
