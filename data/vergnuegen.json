@@ -341,30 +341,6 @@
   "stand": "2026-10-29"
  },
  {
-  "id": "events-77f78516ad",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Sternenflotte Weihnachtsmarkt",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-11-18",
-  "datum_bis": "2026-12-23",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Weihnachtszauber auf dem Sendlinger Kulturschiff mit Kunsthandwerk, duftendem Glühwein, Streetfood und stimmungsvoller Live-Musik hoch über den Gleisen.",
-  "tags": [
-   "Märkte",
-   "Kostenlos",
-   "Kultur"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-11"
- },
- {
   "id": "events-60f76325d9",
   "lat": 48.14023,
   "lon": 11.57601,
@@ -472,54 +448,6 @@
    "Kultur"
   ],
   "thema": "Ausstellung & Museum",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-f5650d9c19",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Sternenflotte",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-12-05",
-  "datum_bis": "2026-12-23",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Weihnachtshafen auf dem Passagierschiff mit wechselndem Kunsthandwerk in den Hütten, Live-Musik, Glühwein und Streetfood bei freiem Eintritt.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-05"
- },
- {
-  "id": "events-a033101e1f",
-  "lat": 48.13567,
-  "lon": 11.55223,
-  "rubrik": "events",
-  "titel": "Tollwood-Winterfestival 2026",
-  "ort": "Theresienwiese",
-  "adresse": "",
-  "datum": "2026-12-05",
-  "datum_bis": "2026-12-23",
-  "zeit": "11:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Das beliebte alternative Winterfestival bietet Kunsthandwerk, bio-zertifizierte Gastronomie, Kulturzelte und internationale Shows auf der Münchner Theresienwiese.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-05"
@@ -684,29 +612,6 @@
   "stand": "2026-12-06"
  },
  {
-  "id": "events-b9033d3952",
-  "lat": 48.13567,
-  "lon": 11.55223,
-  "rubrik": "events",
-  "titel": "Tollwood-Winterfestival 2026",
-  "ort": "Theresienwiese",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-23",
-  "zeit": "11:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Alternatives Winterfestival mit internationalem Kunsthandwerk, Bio-Gastronomie und abwechslungsreichen Kultur- sowie Artistikprogrammen.",
-  "tags": [
-   "Märkte",
-   "Kultur"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
   "id": "events-9164cca804",
   "lat": 48.13819,
   "lon": 11.5824,
@@ -728,30 +633,6 @@
   "quelle": "Münchner Kammerspiele",
   "url": "https://www.muenchner-kammerspiele.de/",
   "stand": "2026-12-05"
- },
- {
-  "id": "events-5916fd3b51",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Sternenflotte",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-12-09",
-  "datum_bis": "2026-12-23",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Stimmungsvoller Weihnachtshafen auf dem alten Ausflugsschiff mit Kunsthandwerkshütten, Live-Musik, Glühwein und Streetfood über Sendling.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-09"
  },
  {
   "id": "events-8581a0b8f6",
@@ -842,30 +723,6 @@
    "Familie"
   ],
   "thema": "Draußen & Sport",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
-  "id": "events-d5023940a1",
-  "lat": 48.13567,
-  "lon": 11.55223,
-  "rubrik": "events",
-  "titel": "Tollwood-Winterfestival 2026",
-  "ort": "Theresienwiese",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "2026-12-23",
-  "zeit": "14:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Alternatives Winterfestival mit Kunsthandwerk, Bio-Gastronomie, Zelt-Shows und buntem Kulturprogramm auf der Theresienwiese.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-10"
@@ -1007,30 +864,6 @@
   "stand": "2026-12-11"
  },
  {
-  "id": "events-ca9263eab0",
-  "lat": 48.13567,
-  "lon": 11.55223,
-  "rubrik": "events",
-  "titel": "Tollwood-Winterfestival 2026",
-  "ort": "Theresienwiese",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "2026-12-23",
-  "zeit": "14:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Das alternative Winterfestival bietet Marktstände, internationales Kunsthandwerk, Artistik und ein vielseitiges Kulturprogramm auf der Theresienwiese.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
   "id": "events-2faab60faa",
   "lat": 48.13511,
   "lon": 11.58204,
@@ -1053,56 +886,6 @@
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-12"
- },
- {
-  "id": "events-522fa3bc74",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Sternenflotte",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-12-13",
-  "datum_bis": "2026-12-23",
-  "zeit": "",
-  "preis": "kostenlos",
-  "dauer": "",
-  "kurz": "Stimmungsvoller Weihnachtsmarkt auf dem Schiff mit Kunsthandwerk, Streetfood, Musik und Heißgetränken.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Kostenlos",
-   "Draußen",
-   "Musik"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-13"
- },
- {
-  "id": "events-7013be1d41",
-  "lat": 48.11998,
-  "lon": 11.55626,
-  "rubrik": "events",
-  "titel": "Sternenflotte Weihnachtshafen",
-  "ort": "Alte Utting",
-  "adresse": "Lagerhausstraße 15, 81371 München",
-  "datum": "2026-12-14",
-  "datum_bis": "2026-12-23",
-  "zeit": "",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Kunsthandwerk, Streetfood, Glühwein und winterliche Stimmung auf dem Ausflugsschiff auf der Brücke mit wöchentlich wechselnden Ausstellern.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Kostenlos"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "Alte Utting (Musik und Kultur)",
-  "url": "https://www.in-muenchen.de/locations/alte-utting.html",
-  "stand": "2026-12-14"
  },
  {
   "id": "events-feb51df6f4",
@@ -1192,30 +975,6 @@
    "Familie"
   ],
   "thema": "Draußen & Sport",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-16"
- },
- {
-  "id": "events-46538d8637",
-  "lat": 48.13567,
-  "lon": 11.55223,
-  "rubrik": "events",
-  "titel": "Tollwood-Winterfestival 2026",
-  "ort": "Theresienwiese",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "2026-12-23",
-  "zeit": "14:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Alternatives Winterfestival mit internationalem Kunsthandwerk, Zirkuszelten und bio-zertifizierter Gastronomie.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-16"
@@ -2051,94 +1810,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-wake-up-dead-man-a-knives-out-mystery",
-  "rubrik": "stream",
-  "titel": "Wake Up Dead Man – A Knives Out Mystery",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dritter Fall von Detektiv Benoit Blanc: ein Todesfall in einer Kirchengemeinde, viele Verdächtige, trockener Humor.",
-  "tags": [
-   "Film",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights zu Weihnachten",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-26",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-the-accountant",
-  "rubrik": "stream",
-  "titel": "The Accountant",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein autistischer Buchhalter prüft heimlich die Bücher von Verbrechern und gerät selbst ins Visier. Seit 4. Dezember dabei.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Action"
-  ],
-  "quelle": "serienjunkies.de: Prime Video Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-26",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-men-in-black-1997",
-  "rubrik": "stream",
-  "titel": "Men in Black (1997)",
-  "ort": "Apple TV",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zwei Agenten überwachen Außerirdische auf der Erde. Sci-Fi-Klassiker, seit 1. Dezember bei Apple TV.",
-  "tags": [
-   "Film",
-   "Action",
-   "Abenteuer"
-  ],
-  "quelle": "netzwelt.de: Apple TV Dezember 2026",
-  "url": "https://tv.apple.com",
-  "stand": "2026-12-26",
-  "thema": "Apple TV"
- },
- {
-  "id": "stream-spiel-mir-das-lied-vom-tod",
-  "rubrik": "stream",
-  "titel": "Spiel mir das Lied vom Tod",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Leones Western-Klassiker um Rache, Land und eine Eisenbahn. Seit 20. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Abenteuer"
-  ],
-  "quelle": "JustWatch: Neu in der ARD Mediathek",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-26",
-  "thema": "ARD Mediathek"
- },
- {
   "id": "stream-die-drei-musketiere-zweiteiler",
   "rubrik": "stream",
   "titel": "Die drei Musketiere (Zweiteiler)",
@@ -2159,28 +1830,6 @@
   "url": "https://www.zdf.de",
   "stand": "2026-12-26",
   "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-stadt-der-schatten",
-  "rubrik": "stream",
-  "titel": "Stadt der Schatten",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller-Serie, im Weihnachts-Streamingtipp genannt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights zu Weihnachten",
-  "url": "https://www.netflix.com",
-  "stand": "2026-12-26",
-  "thema": "Netflix"
  },
  {
   "id": "stream-fallout-staffel-2",
@@ -2205,9 +1854,9 @@
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-stick",
+  "id": "stream-men-in-black-1997",
   "rubrik": "stream",
-  "titel": "Stick",
+  "titel": "Men in Black (1997)",
   "ort": "Apple TV",
   "adresse": "",
   "datum": "",
@@ -2215,11 +1864,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Serie über einen Ex-Golfprofi und ein junges Talent, Start 9. Dezember bei Apple TV.",
+  "kurz": "Zwei Agenten überwachen Außerirdische auf der Erde. Sci-Fi-Klassiker, seit 1. Dezember bei Apple TV.",
   "tags": [
-   "Serie",
-   "Komödie",
-   "Drama"
+   "Film",
+   "Action",
+   "Abenteuer"
   ],
   "quelle": "netzwelt.de: Apple TV Dezember 2026",
   "url": "https://tv.apple.com",
@@ -2249,6 +1898,94 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "stream-spiel-mir-das-lied-vom-tod",
+  "rubrik": "stream",
+  "titel": "Spiel mir das Lied vom Tod",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Leones Western-Klassiker um Rache, Land und eine Eisenbahn. Seit 20. Dezember in der ARD Mediathek. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Abenteuer"
+  ],
+  "quelle": "JustWatch: Neu in der ARD Mediathek",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-26",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-stadt-der-schatten",
+  "rubrik": "stream",
+  "titel": "Stadt der Schatten",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller-Serie, im Weihnachts-Streamingtipp genannt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights zu Weihnachten",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-26",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-stick",
+  "rubrik": "stream",
+  "titel": "Stick",
+  "ort": "Apple TV",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Serie über einen Ex-Golfprofi und ein junges Talent, Start 9. Dezember bei Apple TV.",
+  "tags": [
+   "Serie",
+   "Komödie",
+   "Drama"
+  ],
+  "quelle": "netzwelt.de: Apple TV Dezember 2026",
+  "url": "https://tv.apple.com",
+  "stand": "2026-12-26",
+  "thema": "Apple TV"
+ },
+ {
+  "id": "stream-the-accountant",
+  "rubrik": "stream",
+  "titel": "The Accountant",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein autistischer Buchhalter prüft heimlich die Bücher von Verbrechern und gerät selbst ins Visier. Seit 4. Dezember dabei.",
+  "tags": [
+   "Film",
+   "Thriller",
+   "Action"
+  ],
+  "quelle": "serienjunkies.de: Prime Video Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-26",
+  "thema": "Amazon Prime"
+ },
+ {
   "id": "stream-the-tower",
   "rubrik": "stream",
   "titel": "The Tower",
@@ -2269,5 +2006,27 @@
   "url": "https://www.arte.tv",
   "stand": "2026-12-26",
   "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-wake-up-dead-man-a-knives-out-mystery",
+  "rubrik": "stream",
+  "titel": "Wake Up Dead Man – A Knives Out Mystery",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dritter Fall von Detektiv Benoit Blanc: ein Todesfall in einer Kirchengemeinde, viele Verdächtige, trockener Humor.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights zu Weihnachten",
+  "url": "https://www.netflix.com",
+  "stand": "2026-12-26",
+  "thema": "Netflix"
  }
 ]
