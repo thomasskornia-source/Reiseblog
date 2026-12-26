@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "gesamt": {
   "score": 75,
   "pfeil": "hoch",
@@ -80,7 +80,7 @@
     14.82
    ],
    "datum": "2026-12-24",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "kurve",
@@ -155,7 +155,7 @@
     0.792
    ],
    "datum": "2026-12-24",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "breite",
@@ -230,7 +230,7 @@
     0.294
    ],
    "datum": "2026-12-24",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "pc",
@@ -305,7 +305,7 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2639,
+   "alter_tage": 2640,
    "veraltet": true
   },
   {
@@ -381,7 +381,7 @@
     54.286
    ],
    "datum": "2026-12-24",
-   "alter_tage": 1
+   "alter_tage": 2
   }
  ],
  "makro": [
@@ -459,7 +459,7 @@
    ],
    "datum": "2026-12-24",
    "max_alter": 7,
-   "alter_tage": 1
+   "alter_tage": 2
   }
  ],
  "verlauf": [
@@ -661,6 +661,10 @@
   },
   {
    "d": "2026-12-25",
+   "score": 75
+  },
+  {
+   "d": "2026-12-26",
    "score": 75
   }
  ],
