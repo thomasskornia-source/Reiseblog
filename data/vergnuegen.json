@@ -2028,5 +2028,385 @@
   "url": "https://www.netflix.com",
   "stand": "2026-12-26",
   "thema": "Netflix"
+ },
+ {
+  "id": "tv-2a8d0d6362",
+  "rubrik": "tv",
+  "titel": "Nord bei Nordwest",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimireihe über knifflige Fälle an der norddeutschen Küste. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-26",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-ed9e638c4f",
+  "rubrik": "tv",
+  "titel": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Britischer Agentenfilmklassiker um James Bond aus dem Jahr 1969. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-26",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-fb24be4b4e",
+  "rubrik": "tv",
+  "titel": "Zu Tisch mit Lucie - Kitchen Hacks",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Küchenmagazin mit praktischen Kniffen und Zubereitungsideen von Lucie. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-26",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-b7b2d57ad5",
+  "rubrik": "tv",
+  "titel": "45. Weltfestival des Zirkus von Morgen",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Akrobatik und Zirkuskunst junger Talente beim weltweiten Festivalwettbewerb. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-26",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-e4711409db",
+  "rubrik": "tv",
+  "titel": "Striptease mit Chic! - Der Pariser Nachtclub \"Crazy Horse\"",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Einblick in das traditionsreiche Pariser Nachtkabarett Crazy Horse. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-26",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-5bbc138bc7",
+  "rubrik": "tv",
+  "titel": "Kunst + Krempel",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Magazinsendung über die Begutachtung historischer Kunstwerke und Antiquitäten. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-d1a1bb562e",
+  "rubrik": "tv",
+  "titel": "70 Jahre Lach & Schießgesellschaft",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kabarettprogramm zum 70-jährigen Bestehen der Münchner Lach- und Schießgesellschaft. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-26eec195a0",
+  "rubrik": "tv",
+  "titel": "Hubert und Staller",
+  "ort": "BR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Bayerische Krimi-Comedyserie um das ungleiche Polizistenduo Hubert und Staller. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.br.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "BR"
+ },
+ {
+  "id": "tv-9b615e1797",
+  "rubrik": "tv",
+  "titel": "Lotto am Samstag",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "19:57",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ziehung der Gewinnzahlen der 52. Ausspielung im Lotto am Samstag. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-26",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-e96d8e50b6",
+  "rubrik": "tv",
+  "titel": "Tatort: Die guten Leute",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ballauf und Schenk untersuchen einen Raubmord im Umfeld einer traditionsreichen Kölner Bio-Bäckerei. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-26",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-fec3ac4efe",
+  "rubrik": "tv",
+  "titel": "Maria Wern, Kripo Gotland - Der letzte Vorhang",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Schwedischer Kriminalfilm um Kommissarin Maria Wern auf Gotland. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-26",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-ac9ed5beee",
+  "rubrik": "tv",
+  "titel": "Leben in Eis und Schnee",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentarfilm über die Lebensbedingungen im finnischen und norwegischen Winter. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-f2ab65b479",
+  "rubrik": "tv",
+  "titel": "Nordwärts im Schnee",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Reisereportage über eine winterliche Fahrt durch Finnland und Schweden. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-51ca7ea17f",
+  "rubrik": "tv",
+  "titel": "Ostseereport Spezial - Das wilde Island",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spezialausgabe über Island und das Spannungsfeld von Tourismus und Natur. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-898fc8147d",
+  "rubrik": "tv",
+  "titel": "Hannes und der Bürgermeister",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Comedyserie über die Streitigkeiten und Absprachen zwischen Schultes und Amtsbote. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2026-12-26",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-f68c622cda",
+  "rubrik": "tv",
+  "titel": "Best of Hape Kerkeling",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zusammenstellung komödiantischer Höhepunkte mit Hape Kerkeling. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-730c3210e5",
+  "rubrik": "tv",
+  "titel": "Immer lustig - Von Anke Engelke bis Hape Kerkeling",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Unterhaltungssendung mit Sketchen und Momenten prominenter deutscher Comedians. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-26",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-65a2f77762",
+  "rubrik": "tv",
+  "titel": "Das Traumschiff: Nil",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Die Reise nach Ägypten konfrontiert Passagiere an Bord mit emotionalen Herausforderungen und Ehekonflikten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-26",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-46a905c801",
+  "rubrik": "tv",
+  "titel": "Kreuzfahrt ins Glück",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-26",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Romantischer Fernsehfilm aus Österreich und Deutschland. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-26",
+  "thema": "ZDF"
  }
 ]
