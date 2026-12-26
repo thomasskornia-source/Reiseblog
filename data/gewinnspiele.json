@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25",
+ "stand": "2026-12-26",
  "eintraege": [
   {
    "id": "lidl-bmw-x3",
@@ -372,6 +372,17 @@
    "loesung": "Usedom",
    "hinweis": "Silvestergewinnspiel (20.12.–9.1.). Name, Adresse, E-Mail; Werbeeinwilligung per E-Mail ist Pflicht. Kein Kauf nötig. Wert geschätzt.",
    "neu": "2026-12-25"
+  },
+  {
+   "id": "schneehoehen-award-almliesl",
+   "art": "reise",
+   "titel": "5 Nächte in der Almhütte Krems (Almliesl) + Doubledeck-Snowboard",
+   "veranstalter": "Schneehöhen.de",
+   "wert": 600,
+   "bis": "2027-03-15",
+   "url": "https://www.schneehoehen.de/top-skigebiete",
+   "hinweis": "Top-Skigebiete-Award: in einer oder mehreren Kategorien für das Lieblingsskigebiet abstimmen. Sommerurlaub in der Hütte. Wert vom Veranstalter nicht genannt (ca.-Angabe aus Gewinnspiel-Verzeichnis). Kein Kauf nötig.",
+   "neu": "2026-12-26"
   }
  ]
 }
