@@ -386,28 +386,6 @@
   "stand": "2026-12-05"
  },
  {
-  "id": "events-0c3289ac2d",
-  "rubrik": "events",
-  "titel": "Münchner Christkindlmarkt 2026",
-  "ort": "Marienplatz in München",
-  "adresse": "",
-  "datum": "2026-12-05",
-  "datum_bis": "2026-12-24",
-  "zeit": "10:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Traditioneller Weihnachtsmarkt im Herzen der Altstadt mit festlicher Musik, Kripperlmarkt und zahlreichen Ständen rund um das Rathaus.",
-  "tags": [
-   "Märkte",
-   "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-05"
- },
- {
   "id": "events-109411b09c",
   "lat": 48.13949,
   "lon": 11.56562,
@@ -544,28 +522,6 @@
   "stand": "2026-12-06"
  },
  {
-  "id": "events-7065299072",
-  "rubrik": "events",
-  "titel": "Münchner Christkindlmarkt 2026",
-  "ort": "Marienplatz in München",
-  "adresse": "",
-  "datum": "2026-12-06",
-  "datum_bis": "2026-12-24",
-  "zeit": "10:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Traditioneller Weihnachtsmarkt im Herzen von München mit zahlreichen Marktständen, Krippenfiguren und Glühwein vor historischer Rathauskulisse.",
-  "tags": [
-   "Märkte",
-   "Draußen",
-   "Familie"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-06"
- },
- {
   "id": "events-4d7a9e2e29",
   "lat": 48.13949,
   "lon": 11.56562,
@@ -683,28 +639,6 @@
   "stand": "2026-12-10"
  },
  {
-  "id": "events-5a2654e8eb",
-  "rubrik": "events",
-  "titel": "Münchner Christkindlmarkt 2026",
-  "ort": "Marienplatz in München",
-  "adresse": "",
-  "datum": "2026-12-10",
-  "datum_bis": "2026-12-24",
-  "zeit": "10:00",
-  "preis": "frei",
-  "dauer": "",
-  "kurz": "Traditioneller Weihnachtsmarkt im Herzen Münchens mit festlich geschmückten Buden, Glühwein, Lebkuchen und Kunsthandwerk rund um das Rathaus.",
-  "tags": [
-   "Märkte",
-   "Familie",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-10"
- },
- {
   "id": "events-f922847f6d",
   "lat": 48.13949,
   "lon": 11.56562,
@@ -790,27 +724,6 @@
    "Märkte",
    "Familie",
    "Kultur",
-   "Draußen"
-  ],
-  "thema": "Feste & Märkte",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-11"
- },
- {
-  "id": "events-feb39d9d05",
-  "rubrik": "events",
-  "titel": "Münchner Christkindlmarkt 2026",
-  "ort": "Marienplatz in München",
-  "adresse": "",
-  "datum": "2026-12-11",
-  "datum_bis": "2026-12-24",
-  "zeit": "10:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Traditioneller Weihnachtsmarkt im Herzen der Altstadt mit festlich geschmückten Ständen, Glühwein und Kunsthandwerk rund um das Rathaus.",
-  "tags": [
-   "Märkte",
    "Draußen"
   ],
   "thema": "Feste & Märkte",
@@ -929,29 +842,6 @@
    "Kultur"
   ],
   "thema": "Ausstellung & Museum",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-16"
- },
- {
-  "id": "events-27058333e0",
-  "rubrik": "events",
-  "titel": "Münchner Christkindlmarkt 2026",
-  "ort": "Marienplatz in München",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "2026-12-24",
-  "zeit": "10:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Traditionsreicher Weihnachtsmarkt mit Kunsthandwerk, Adventsmusik und Glühweinständen vor dem Rathaus.",
-  "tags": [
-   "Märkte",
-   "Draußen",
-   "Familie",
-   "Kultur"
-  ],
-  "thema": "Feste & Märkte",
   "quelle": "muenchen.de – Wochenende",
   "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
   "stand": "2026-12-16"
@@ -1810,6 +1700,226 @@
   "stand": "2026-10-18"
  },
  {
+  "id": "stream-a-weekend-in-taipei",
+  "rubrik": "stream",
+  "titel": "A Weekend in Taipei",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Thriller, in der ZDF-Mediathek seit 7. Dezember gelistet. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Thriller",
+   "Action"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-27",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-blade-runner-2099",
+  "rubrik": "stream",
+  "titel": "Blade Runner 2099",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Los Angeles 2099: Eine Frau im Untergrund wird zur Replikantenjägerin.",
+  "tags": [
+   "Serie",
+   "Sci-Fi",
+   "Action"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-27",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-charit-1831",
+  "rubrik": "stream",
+  "titel": "Charité 1831",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Neue Staffel des Medizindramas um die Berliner Charité, seit 18. Dezember abrufbar. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "news.de: ARD Mediathek (Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-27",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-cover-up",
+  "rubrik": "stream",
+  "titel": "Cover-Up",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Porträt des Enthüllungsjournalisten Seymour Hersh und seiner Aufdeckungen, etwa zur Folter in Abu Ghraib.",
+  "tags": [
+   "Film",
+   "Doku"
+  ],
+  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-27",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-goodbye-june",
+  "rubrik": "stream",
+  "titel": "Goodbye June",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kate Winslets Regiedebüt: Nach der Krebsdiagnose der Mutter versammelt sich die zerstrittene Familie an Weihnachten.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Familie"
+  ],
+  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-27",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-ist-das-leben-nicht-schoen",
+  "rubrik": "stream",
+  "titel": "Ist das Leben nicht schön?",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Capra-Klassiker von 1946: Ein verzweifelter Bankier sieht, wie seine Stadt ohne ihn aussähe. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Familie",
+   "Fantasy"
+  ],
+  "quelle": "news.de: Neue Filme in der ARD Mediathek (Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-27",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-ludwig-moerderische-raetsel",
+  "rubrik": "stream",
+  "titel": "Ludwig – Mörderische Rätsel",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Rätselautor John Taylor sucht seinen verschwundenen Zwillingsbruder und löst nebenbei Fälle. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-27",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-miss-sophie-same-procedure-as-every-year",
+  "rubrik": "stream",
+  "titel": "Miss Sophie – Same Procedure As Every Year",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Prequel zu „Dinner for One“: Miss Sophie ermittelt mit Butler James, als ein Verehrer ermordet wird.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-27",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-sauerkrautkoma",
+  "rubrik": "stream",
+  "titel": "Sauerkrautkoma",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dorfpolizist Eberhofer wird nach München versetzt, bis eine Leiche im Heimatdorf ihn zurückholt. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Komödie"
+  ],
+  "quelle": "news.de: Neue Filme in der ARD Mediathek (Dezember 2026)",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-27",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-smillas-gespuer-fuer-schnee",
+  "rubrik": "stream",
+  "titel": "Smillas Gespür für Schnee",
+  "ort": "ARD Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kopenhagen 2040: Nach dem Tod eines Jungen glaubt eine Nachbarin an Mord. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "quelle": "zdfheute: Streaming-Highlights im Dezember",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-27",
+  "thema": "ARD Mediathek"
+ },
+ {
   "id": "tv-b7b2d57ad5",
   "rubrik": "tv",
   "titel": "45. Weltfestival des Zirkus von Morgen",
@@ -2188,225 +2298,5 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-26",
   "thema": "ARTE"
- },
- {
-  "id": "stream-goodbye-june",
-  "rubrik": "stream",
-  "titel": "Goodbye June",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kate Winslets Regiedebüt: Nach der Krebsdiagnose der Mutter versammelt sich die zerstrittene Familie an Weihnachten.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Familie"
-  ],
-  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-27",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-cover-up",
-  "rubrik": "stream",
-  "titel": "Cover-Up",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Porträt des Enthüllungsjournalisten Seymour Hersh und seiner Aufdeckungen, etwa zur Folter in Abu Ghraib.",
-  "tags": [
-   "Film",
-   "Doku"
-  ],
-  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-27",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-ist-das-leben-nicht-schoen",
-  "rubrik": "stream",
-  "titel": "Ist das Leben nicht schön?",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Capra-Klassiker von 1946: Ein verzweifelter Bankier sieht, wie seine Stadt ohne ihn aussähe. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Familie",
-   "Fantasy"
-  ],
-  "quelle": "news.de: Neue Filme in der ARD Mediathek (Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-27",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-sauerkrautkoma",
-  "rubrik": "stream",
-  "titel": "Sauerkrautkoma",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dorfpolizist Eberhofer wird nach München versetzt, bis eine Leiche im Heimatdorf ihn zurückholt. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "news.de: Neue Filme in der ARD Mediathek (Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-27",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-a-weekend-in-taipei",
-  "rubrik": "stream",
-  "titel": "A Weekend in Taipei",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Thriller, in der ZDF-Mediathek seit 7. Dezember gelistet. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Action"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-27",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-miss-sophie-same-procedure-as-every-year",
-  "rubrik": "stream",
-  "titel": "Miss Sophie – Same Procedure As Every Year",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Prequel zu „Dinner for One“: Miss Sophie ermittelt mit Butler James, als ein Verehrer ermordet wird.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "vol.at: Streaming-Starts 22.–28. Dezember",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-27",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-blade-runner-2099",
-  "rubrik": "stream",
-  "titel": "Blade Runner 2099",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Los Angeles 2099: Eine Frau im Untergrund wird zur Replikantenjägerin.",
-  "tags": [
-   "Serie",
-   "Sci-Fi",
-   "Action"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-27",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-ludwig-moerderische-raetsel",
-  "rubrik": "stream",
-  "titel": "Ludwig – Mörderische Rätsel",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Rätselautor John Taylor sucht seinen verschwundenen Zwillingsbruder und löst nebenbei Fälle. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi",
-   "Komödie"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-27",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-smillas-gespuer-fuer-schnee",
-  "rubrik": "stream",
-  "titel": "Smillas Gespür für Schnee",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kopenhagen 2040: Nach dem Tod eines Jungen glaubt eine Nachbarin an Mord. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Sci-Fi"
-  ],
-  "quelle": "zdfheute: Streaming-Highlights im Dezember",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-27",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-charit-1831",
-  "rubrik": "stream",
-  "titel": "Charité 1831",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Neue Staffel des Medizindramas um die Berliner Charité, seit 18. Dezember abrufbar. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "news.de: ARD Mediathek (Dezember 2026)",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-27",
-  "thema": "ARD Mediathek"
  }
 ]
