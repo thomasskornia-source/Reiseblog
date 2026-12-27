@@ -1,6 +1,61 @@
 {
  "beitraege": [
   {
+   "id": "wuKjTFVxwf0",
+   "titel": "Mein Wunschzettel für 2027: Auf diese 5 Aktien will ich Puts verkaufen",
+   "datum": "2026-12-27",
+   "zeit": "2026-12-27T11:00:13+00:00",
+   "thema": "Vorstellung ausgewählter Underlyings und Sektoren wie Software, Goldminen, Uber, Netflix und REITs für antizyklische Put-Verkäufe zum Jahreswechsel.",
+   "marktlage": "Nach deutlichen Kurskorrekturen in Einzelsektoren wie Software, Streaming und REITs sowie einer Konsolidierung bei Gold bieten sich antizyklische Chancen für Stillhalter.",
+   "regeln": [
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "Nach massiven Kurskorrekturen in fundamental soliden Unternehmen mit starkem Free Cashflow Puts zur Prämieneinnahme verkaufen",
+     "zahl": "",
+     "begruendung": "Stark gefallene Kurse bieten attraktive Einstiegschancen und Bewertungsniveaus bei soliden Kennzahlen.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Beim Handeln von Gold für Optionsstrategien vorzugsweise Goldminenaktien oder Minen-ETFs wählen",
+     "zahl": "",
+     "begruendung": "Einzelne Minenbetreiber und Sektor-ETFs bieten nach Rücksetzern gute Hebel und Volatilitätsbedingungen für Put-Verkäufe.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Zum Jahresende das Depot aufräumen und steuerliche Verlustverrechnungen prüfen",
+     "zahl": "",
+     "begruendung": "Vor dem Jahreswechsel können steuerliche Optimierungen im Depot realisiert werden.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Free Cashflow",
+     "art": "Kennzahl",
+     "wozu": "Fundamentale Qualitätsprüfung von Wachstums- und Tech-Werten vor dem Verkauf von Puts",
+     "lage": ""
+    },
+    {
+     "name": "Dividendenrendite",
+     "art": "Kennzahl",
+     "wozu": "Bewertung des Chance-Risiko-Verhältnisses bei Wohnimmobilien-REITs",
+     "lage": "gestiegen"
+    }
+   ],
+   "quellen": [
+    {
+     "name": "TradingView",
+     "wozu": "Chartanalyse von Aktien, ETFs und Rohstoff-Futures"
+    }
+   ],
+   "zitate": [],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 37601
+  },
+  {
    "id": "A-9EvMfccjw",
    "titel": "+625% und -$4.000: Unsere besten und schlechtesten Trades 2026",
    "datum": "2026-12-24",
@@ -2694,7 +2749,9 @@
   "zc0Vv5m8JJs",
   "oEcsf2tyInA",
   "3pBIrBDlO2Q",
-  "A-9EvMfccjw"
+  "A-9EvMfccjw",
+  "wuKjTFVxwf0",
+  "8c0Uf516vqs"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2711,5 +2768,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-26T11:53Z"
+ "stand": "2026-12-27T12:05Z"
 }
