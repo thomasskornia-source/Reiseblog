@@ -277,5 +277,71 @@
     "s": "Heute kannst du das Schloss besichtigen. Zweitausendneunzehn kamen rund dreihundertsiebenundfünfzigtausend Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
+ },
+ {
+  "id": "partnachklamm",
+  "date": "2026-12-28",
+  "titel": "Der Bach, der den Fels zersägt",
+  "teaser": "Warum die Partnach bei Garmisch durch einen engen Spalt muss, und was dort früher alles durchschwamm.",
+  "ort": "Garmisch-Partenkirchen, Oberbayern",
+  "quelle": {
+   "titel": "Wikipedia: Partnachklamm",
+   "url": "https://de.wikipedia.org/wiki/Partnachklamm"
+  },
+  "segmente": [
+   {
+    "k": "t",
+    "t": "Das Bayern-Rätsel der Woche: Die Partnachklamm. Wo sich ein Bach durch den Fels sägt."
+   },
+   {
+    "k": "t",
+    "t": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, 700 Meter lang und stellenweise über 80 Meter tief. Der Fels ist rund 240 Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit.",
+    "s": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, siebenhundert Meter lang und stellenweise über achtzig Meter tief. Der Fels ist rund zweihundertvierzig Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit."
+   },
+   {
+    "k": "f",
+    "t": "Erste Frage: Was glaubst du, warum ist die Partnach ausgerechnet in der Klamm so eng eingezwängt? Denk kurz nach.",
+    "pause": 8
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: Weil der Fels dort so hart ist. Weiches Gestein räumt der Bach großzügig zur Seite. Im harten Muschelkalk schafft er nur einen schmalen Schnitt, und der wird mit der Zeit immer tiefer."
+   },
+   {
+    "k": "t",
+    "t": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im 18. Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander.",
+    "s": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im achtzehnten Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander."
+   },
+   {
+    "k": "f",
+    "t": "Zweite Frage: Woher wusste man unten im Tal, wem welcher Stamm gehört? Du hast ein paar Sekunden.",
+    "pause": 8
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die 1960er Jahre.",
+    "s": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die neunzehnhundertsechziger Jahre."
+   },
+   {
+    "k": "t",
+    "t": "Im Jahr 1912 wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am 1. Juni 1991 brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben.",
+    "s": "Im Jahr neunzehnhundertzwölf wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am ersten Juni neunzehnhunderteinundneunzig brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben."
+   },
+   {
+    "k": "f",
+    "t": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa 50, 500 oder 5000 Kubikmeter? Schätze mal.",
+    "pause": 8,
+    "s": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa fünfzig, fünfhundert oder fünftausend Kubikmeter? Schätze mal."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: etwa 5000 Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, 108 Meter lang. Es gibt ihn seit 1992, und er hat sogar Fenster zum Hinausschauen.",
+    "s": "Die Antwort: etwa fünftausend Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, einhundertacht Meter lang. Es gibt ihn seit neunzehnhundertzweiundneunzig, und er hat sogar Fenster zum Hinausschauen."
+   },
+   {
+    "k": "t",
+    "t": "Und heute? Die Partnachklamm gehört zu den meistbesuchten Klammen Deutschlands und trägt das Gütesiegel „Bayerns schönste Geotope“. Man kann das ganze Jahr über hindurchgehen, gegen Eintritt und fast ohne Steigung. Nur bei Schneeschmelze oder nach Unwettern ist manchmal zu, also vorher kurz nachschauen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+   }
+  ]
  }
 ]
