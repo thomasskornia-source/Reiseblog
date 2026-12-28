@@ -1,139 +1,134 @@
 [
  {
-  "id": "soleleitung",
-  "date": "2026-10-05",
-  "titel": "Das Salz-Rohr",
-  "teaser": "Wie Salzwasser ohne Strom durch Oberbayern kam, und warum man die Leitung heute wandern kann.",
-  "ort": "Bad Reichenhall, Traunstein, Berchtesgaden",
+  "id": "partnachklamm",
+  "date": "2026-12-28",
+  "titel": "Der Bach, der den Fels zersägt",
+  "teaser": "Warum die Partnach bei Garmisch durch einen engen Spalt muss, und was dort früher alles durchschwamm.",
+  "ort": "Garmisch-Partenkirchen, Oberbayern",
   "quelle": {
-   "titel": "Wikipedia: Soleleitung",
-   "url": "https://de.wikipedia.org/wiki/Soleleitung"
+   "titel": "Wikipedia: Partnachklamm",
+   "url": "https://de.wikipedia.org/wiki/Partnachklamm"
   },
   "segmente": [
    {
     "k": "t",
-    "t": "Das Bayern-Rätsel der Woche: Das Salz-Rohr. Die Soleleitung durch Oberbayern."
+    "t": "Das Bayern-Rätsel der Woche: Die Partnachklamm. Wo sich ein Bach durch den Fels sägt."
    },
    {
     "k": "t",
-    "t": "Stell dir vor: Bei Bad Reichenhall sprudelt Salzwasser aus dem Berg, die Sole. Daraus kochen die Salzsieder Salz. Das Problem: Zum Kochen braucht man riesige Mengen Holz. Und um das Jahr 1600 war das Holz rund um Reichenhall knapp geworden."
+    "t": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, 700 Meter lang und stellenweise über 80 Meter tief. Der Fels ist rund 240 Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit.",
+    "s": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, siebenhundert Meter lang und stellenweise über achtzig Meter tief. Der Fels ist rund zweihundertvierzig Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit."
    },
    {
     "k": "f",
-    "t": "Erste Frage: Was glaubst du, was die Menschen damals getan haben? Das Holz zur Sole gebracht, oder die Sole zum Holz? Denk kurz nach.",
+    "t": "Erste Frage: Was glaubst du, warum ist die Partnach ausgerechnet in der Klamm so eng eingezwängt? Denk kurz nach.",
     "pause": 8
    },
    {
     "k": "a",
-    "t": "Die Antwort: Sie haben die Sole zum Holz geschickt. Von 1617 bis 1619 baute der Hofbaumeister Hanns Reiffenstuel, zusammen mit seinem Sohn Simon, eine Rohrleitung von Reichenhall nach Traunstein, wo es noch genug Wald gab. Später wurde die Leitung bis Rosenheim verlängert.",
-    "s": "Die Antwort: Sie haben die Sole zum Holz geschickt. Von sechzehnhundertsiebzehn bis sechzehnhundertneunzehn baute der Hofbaumeister Hanns Reiffenstuel, zusammen mit seinem Sohn Simon, eine Rohrleitung von Reichenhall nach Traunstein, wo es noch genug Wald gab. Später wurde die Leitung bis Rosenheim verlängert."
+    "t": "Die Antwort: Weil der Fels dort so hart ist. Weiches Gestein räumt der Bach großzügig zur Seite. Im harten Muschelkalk schafft er nur einen schmalen Schnitt, und der wird mit der Zeit immer tiefer."
    },
    {
     "k": "t",
-    "t": "Das Besondere: Es gab damals weder Strom noch Motoren. Und trotzdem musste das Salzwasser auf der Strecke immer wieder bergauf."
+    "t": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im 18. Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander.",
+    "s": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im achtzehnten Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander."
    },
    {
     "k": "f",
-    "t": "Zweite Frage: Wie, glaubst du, hat man das geschafft? Du hast ein paar Sekunden.",
+    "t": "Zweite Frage: Woher wusste man unten im Tal, wem welcher Stamm gehört? Du hast ein paar Sekunden.",
     "pause": 8
    },
    {
     "k": "a",
-    "t": "Die Antwort: mit Wasserkraft. In sieben Brunnhäusern entlang der Strecke trieben Wasserräder Kolbenpumpen an, und die drückten die Sole weiter bergauf."
+    "t": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die 1960er Jahre.",
+    "s": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die neunzehnhundertsechziger Jahre."
    },
    {
     "k": "t",
-    "t": "Knapp 200 Jahre später kam noch eine Leitung dazu. Berchtesgaden gehörte seit 1810 zu Bayern, und der Baumeister Georg Friedrich von Reichenbach legte 1816 und 1817 eine neue Strecke nach Reichenhall an, rund 29 Kilometer lang. Dabei musste die Sole an einer Stelle bei Ilsank einen steilen Berg hinauf.",
-    "s": "Knapp zweihundert Jahre später kam noch eine Leitung dazu. Berchtesgaden gehörte seit achtzehnhundertzehn zu Bayern, und der Baumeister Georg Friedrich von Reichenbach legte achtzehnhundertsechzehn und siebzehn eine neue Strecke nach Reichenhall an, rund neunundzwanzig Kilometer lang. Dabei musste die Sole an einer Stelle bei Ilsank einen steilen Berg hinauf."
+    "t": "Im Jahr 1912 wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am 1. Juni 1991 brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben.",
+    "s": "Im Jahr neunzehnhundertzwölf wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am ersten Juni neunzehnhunderteinundneunzig brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben."
    },
    {
     "k": "f",
-    "t": "Dritte Frage: Wie viele Höhenmeter waren das an der steilsten Stelle? 50, 350 oder 1000? Schätze mal.",
+    "t": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa 50, 500 oder 5000 Kubikmeter? Schätze mal.",
     "pause": 8,
-    "s": "Dritte Frage: Wie viele Höhenmeter waren das an der steilsten Stelle? Fünfzig, dreihundertfünfzig oder tausend? Schätze mal."
+    "s": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa fünfzig, fünfhundert oder fünftausend Kubikmeter? Schätze mal."
    },
    {
     "k": "a",
-    "t": "Die Antwort: rund 356 Meter. Das schaffte man mit sogenannten Solehebemaschinen. Eine kleinere Stufe, die Pfisterleiten, hatte noch einmal 90 Höhenmeter.",
-    "s": "Die Antwort: rund dreihundertsechsundfünfzig Meter. Das schaffte man mit sogenannten Solehebemaschinen. Eine kleinere Stufe, die Pfisterleiten, hatte noch einmal neunzig Höhenmeter."
+    "t": "Die Antwort: etwa 5000 Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, 108 Meter lang. Es gibt ihn seit 1992, und er hat sogar Fenster zum Hinausschauen.",
+    "s": "Die Antwort: etwa fünftausend Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, einhundertacht Meter lang. Es gibt ihn seit neunzehnhundertzweiundneunzig, und er hat sogar Fenster zum Hinausschauen."
    },
    {
     "k": "t",
-    "t": "Und heute? Die alte Strecke von Berchtesgaden nach Reichenhall ist seit 1961 stillgelegt. Dafür gibt es den Soleleitungsweg, einen beliebten Wanderweg mit einem begehbaren Tunnel, in dem man noch Originalrohre sehen kann. Die Leitung selbst gibt es aber noch: Eine neue, 18 Kilometer lange Leitung über Hallthurm bringt bis heute Sole nach Reichenhall. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
-    "s": "Und heute? Die alte Strecke von Berchtesgaden nach Reichenhall ist seit neunzehnhunderteinundsechzig stillgelegt. Dafür gibt es den Soleleitungsweg, einen beliebten Wanderweg mit einem begehbaren Tunnel, in dem man noch Originalrohre sehen kann. Die Leitung selbst gibt es aber noch: Eine neue, achtzehn Kilometer lange Leitung über Hallthurm bringt bis heute Sole nach Reichenhall. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+    "t": "Und heute? Die Partnachklamm gehört zu den meistbesuchten Klammen Deutschlands und trägt das Gütesiegel „Bayerns schönste Geotope“. Man kann das ganze Jahr über hindurchgehen, gegen Eintritt und fast ohne Steigung. Nur bei Schneeschmelze oder nach Unwettern ist manchmal zu, also vorher kurz nachschauen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
  },
  {
-  "id": "walchenseekraftwerk",
-  "date": "2026-10-19",
-  "titel": "Der See, der Strom macht",
-  "teaser": "Wie ein Bergsee in Oberbayern ein ganzes Kraftwerk antreibt.",
-  "ort": "Walchensee, Kochel am See, Krün",
+  "id": "herrenchiemsee",
+  "date": "2026-12-14",
+  "titel": "Ein König baut sich sein Versailles",
+  "teaser": "Warum steht mitten im Chiemsee ein Schloss nach französischem Vorbild?",
+  "ort": "Herreninsel, Chiemsee, Oberbayern",
   "quelle": {
-   "titel": "Wikipedia: Walchenseekraftwerk",
-   "url": "https://de.wikipedia.org/wiki/Walchenseekraftwerk"
+   "titel": "Wikipedia: Neues Schloss Herrenchiemsee",
+   "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Herrenchiemsee"
   },
   "segmente": [
    {
     "k": "t",
-    "t": "Das Bayern-Rätsel der Woche: Das Walchenseekraftwerk. Wie ein See zum Stromspeicher wurde."
+    "t": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles.",
+    "s": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles."
    },
    {
     "k": "t",
-    "t": "Wir sind am Walchensee in Oberbayern. Das Wasser ist türkisblau, die Berge ringsum sind hoch. Nur 200 Meter tiefer liegt der Kochelsee. Ein Ingenieur namens Oskar von Miller sah das und hatte eine Idee: Man könnte das Wasser vom einen See zum anderen stürzen lassen und damit Strom erzeugen. Im Juni 1918 beschloss der bayerische Landtag den Bau. Im November ging es los.",
-    "s": "Wir sind am Walchensee in Oberbayern. Das Wasser ist türkisblau, die Berge ringsum sind hoch. Nur zweihundert Meter tiefer liegt der Kochelsee. Ein Ingenieur namens Oskar von Miller sah das und hatte eine Idee: Man könnte das Wasser vom einen See zum anderen stürzen lassen und damit Strom erzeugen. Im Juni neunzehnhundertachtzehn beschloss der bayerische Landtag den Bau. Im November ging es los."
+    "t": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig II. 1878 wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist.",
+    "s": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig der Zweite. Achtzehnhundertachtundsiebzig wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist."
    },
    {
     "k": "f",
-    "t": "Erste Frage: Wie groß ist der Höhenunterschied, den das Wasser auf dem Weg zum Kochelsee hinabstürzt? Etwa 20, 200 oder 2000 Meter? Denk kurz nach.",
-    "pause": 8,
-    "s": "Erste Frage: Wie groß ist der Höhenunterschied, den das Wasser auf dem Weg zum Kochelsee hinabstürzt? Etwa zwanzig, zweihundert oder zweitausend Meter? Denk kurz nach."
+    "t": "Erste Frage: Welches berühmte Schloss stand Pate? Was glaubst du, wo steht das Original? Denk kurz nach.",
+    "pause": 8
    },
    {
     "k": "a",
-    "t": "Die Antwort: 201 Meter. Der Walchensee liegt auf 801 Metern, der Kochelsee auf 600 Metern. Dieses Gefälle treibt die Turbinen an.",
-    "pause": null,
-    "s": "Die Antwort: zweihunderteins Meter. Der Walchensee liegt auf achthunderteins Metern, der Kochelsee auf sechshundert Metern. Dieses Gefälle treibt die Turbinen an."
+    "t": "Die Antwort: Schloss Versailles bei Paris. Ludwig bewunderte den französischen Sonnenkönig und wollte ihm in Bayern ein Denkmal setzen."
    },
    {
     "k": "t",
-    "t": "Doch der Walchensee allein liefert nicht genug Wasser. Also holte man sich Verstärkung. Bei Krün wird die Isar aufgestaut und fast vollständig in einen Stollen zum See geleitet. Dazu kommt noch der Rißbach.",
-    "pause": null
+    "t": "Ein Prunkstück ist die Spiegelgalerie. Sie ist 75 Meter lang, mit 17 großen Spiegeln, 33 Deckenlüstern und 44 Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei 5,7 Millionen Mark.",
+    "s": "Ein Prunkstück ist die Spiegelgalerie. Sie ist fünfundsiebzig Meter lang, mit siebzehn großen Spiegeln, dreiunddreißig Deckenlüstern und vierundvierzig Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei fünf Komma sieben Millionen Mark."
    },
    {
     "k": "f",
-    "t": "Zweite Frage: Wie viel Wasser kann die Isar höchstens pro Sekunde zum See schicken? Zwei, 25 oder 250 Kubikmeter? Das sind Badewannen voll, und zwar viele. Schätze mal.",
+    "t": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa 8 Millionen, 16,6 Millionen oder 30 Millionen Mark? Denk kurz nach.",
     "pause": 8,
-    "s": "Zweite Frage: Wie viel Wasser kann die Isar höchstens pro Sekunde zum See schicken? Zwei, fünfundzwanzig oder zweihundertfünfzig Kubikmeter? Das sind Badewannen voll, und zwar viele. Schätze mal."
+    "s": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa acht Millionen, sechzehn Komma sechs Millionen oder dreißig Millionen Mark? Denk kurz nach."
    },
    {
     "k": "a",
-    "t": "Die Antwort: höchstens 25 Kubikmeter pro Sekunde. Seit 1990 muss allerdings eine Mindestmenge in der Isar bleiben, damit der Fluss nicht ausgetrocknet wird.",
-    "pause": null,
-    "s": "Die Antwort: höchstens fünfundzwanzig Kubikmeter pro Sekunde. Seit neunzehnhundertneunzig muss allerdings eine Mindestmenge in der Isar bleiben, damit der Fluss nicht ausgetrocknet wird."
+    "t": "Die Antwort: 16,6 Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht.",
+    "s": "Die Antwort: sechzehn Komma sechs Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht."
    },
    {
     "k": "t",
-    "t": "Der Bau war eine Riesenaufgabe, mitten in der Notzeit nach dem Ersten Weltkrieg. Die Zahl der Arbeiter wuchs von 120 im Januar 1919 immer weiter. Am 24. Januar 1924 lieferte die erste Turbine Strom, die anderen folgten in den Monaten danach.",
-    "s": "Der Bau war eine Riesenaufgabe, mitten in der Notzeit nach dem Ersten Weltkrieg. Die Zahl der Arbeiter wuchs von einhundertzwanzig im Januar neunzehnhundertneunzehn immer weiter. Am vierundzwanzigsten Januar neunzehnhundertvierundzwanzig lieferte die erste Turbine Strom, die anderen folgten in den Monaten danach."
+    "t": "Von der geplanten Anlage entstand nur ein Teil. Der nördliche Seitenflügel wurde später sogar abgerissen, vom südlichen gab es nur die Fundamente. Teile des Erdgeschosses blieben im Rohbau. Und der König selbst? Er kam in das fertige Prunkschlafzimmer und ins Schloss, aber nur ganz kurz."
    },
    {
     "k": "f",
-    "t": "Dritte Frage: Wie viele Menschen arbeiteten zur Spitze auf der Baustelle? Etwa 200, 2000 oder 20000? Schätze mal.",
-    "pause": 8,
-    "s": "Dritte Frage: Wie viele Menschen arbeiteten zur Spitze auf der Baustelle? Etwa zweihundert, zweitausend oder zwanzigtausend? Schätze mal."
+    "t": "Dritte Frage: Wie lange hat Ludwig II. in seinem Schloss gewohnt? Neun Tage, neun Wochen oder neun Monate? Denk kurz nach.",
+    "pause": 8
    },
    {
     "k": "a",
-    "t": "Die Antwort: rund 2000. Im November 1923 waren es sogar 2100. Leider kamen beim Bau 17 Arbeiter ums Leben.",
-    "pause": null,
-    "s": "Die Antwort: rund zweitausend. Im November neunzehnhundertdreiundzwanzig waren es sogar zweitausendeinhundert. Leider kamen beim Bau siebzehn Arbeiter ums Leben."
+    "t": "Die Antwort: neun Tage, vom 7. bis 16. September 1885. Danach kam er nie wieder.",
+    "s": "Die Antwort: neun Tage, vom siebten bis sechzehnten September achtzehnhundertfünfundachtzig. Danach kam er nie wieder."
    },
    {
     "k": "t",
-    "t": "Und heute? Das Kraftwerk läuft noch immer und leistet 124 Megawatt. Ein Teil davon ist Bahnstrom, der die Züge antreibt. Seit 1983 steht es unter Denkmalschutz. Im Besucherzentrum kann man sich alles ansehen, es kommen knapp 100.000 Gäste im Jahr. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
-    "s": "Und heute? Das Kraftwerk läuft noch immer und leistet einhundertvierundzwanzig Megawatt. Ein Teil davon ist Bahnstrom, der die Züge antreibt. Seit neunzehnhundertdreiundachtzig steht es unter Denkmalschutz. Im Besucherzentrum kann man sich alles ansehen, es kommen knapp einhunderttausend Gäste im Jahr. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+    "t": "Heute kannst du das Schloss besichtigen. 2019 kamen rund 357.000 Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
+    "s": "Heute kannst du das Schloss besichtigen. Zweitausendneunzehn kamen rund dreihundertsiebenundfünfzigtausend Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
  },
@@ -212,135 +207,75 @@
   ]
  },
  {
-  "id": "herrenchiemsee",
-  "date": "2026-12-14",
-  "titel": "Ein König baut sich sein Versailles",
-  "teaser": "Warum steht mitten im Chiemsee ein Schloss nach französischem Vorbild?",
-  "ort": "Herreninsel, Chiemsee, Oberbayern",
+  "id": "walchenseekraftwerk",
+  "date": "2026-10-19",
+  "titel": "Der See, der Strom macht",
+  "teaser": "Wie ein Bergsee in Oberbayern ein ganzes Kraftwerk antreibt.",
+  "ort": "Walchensee, Kochel am See, Krün",
   "quelle": {
-   "titel": "Wikipedia: Neues Schloss Herrenchiemsee",
-   "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Herrenchiemsee"
+   "titel": "Wikipedia: Walchenseekraftwerk",
+   "url": "https://de.wikipedia.org/wiki/Walchenseekraftwerk"
   },
   "segmente": [
    {
     "k": "t",
-    "t": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles.",
-    "s": "Das Bayern-Rätsel der Woche: Schloss Herrenchiemsee. Ein König baut sich sein Versailles."
+    "t": "Das Bayern-Rätsel der Woche: Das Walchenseekraftwerk. Wie ein See zum Stromspeicher wurde."
    },
    {
     "k": "t",
-    "t": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig II. 1878 wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist.",
-    "s": "Stell dir vor, du fährst mit dem Schiff über den Chiemsee. Vor dir liegt die Herreninsel, und mittendrin ein Prachtbau, der so gar nicht nach Bayern aussieht. Der Bauherr war König Ludwig der Zweite. Achtzehnhundertachtundsiebzig wurde der Grundstein gelegt. Ludwig wollte ein Schloss, das einem berühmten Vorbild im Ausland nachempfunden ist."
+    "t": "Wir sind am Walchensee in Oberbayern. Das Wasser ist türkisblau, die Berge ringsum sind hoch. Nur 200 Meter tiefer liegt der Kochelsee. Ein Ingenieur namens Oskar von Miller sah das und hatte eine Idee: Man könnte das Wasser vom einen See zum anderen stürzen lassen und damit Strom erzeugen. Im Juni 1918 beschloss der bayerische Landtag den Bau. Im November ging es los.",
+    "s": "Wir sind am Walchensee in Oberbayern. Das Wasser ist türkisblau, die Berge ringsum sind hoch. Nur zweihundert Meter tiefer liegt der Kochelsee. Ein Ingenieur namens Oskar von Miller sah das und hatte eine Idee: Man könnte das Wasser vom einen See zum anderen stürzen lassen und damit Strom erzeugen. Im Juni neunzehnhundertachtzehn beschloss der bayerische Landtag den Bau. Im November ging es los."
    },
    {
     "k": "f",
-    "t": "Erste Frage: Welches berühmte Schloss stand Pate? Was glaubst du, wo steht das Original? Denk kurz nach.",
-    "pause": 8
-   },
-   {
-    "k": "a",
-    "t": "Die Antwort: Schloss Versailles bei Paris. Ludwig bewunderte den französischen Sonnenkönig und wollte ihm in Bayern ein Denkmal setzen."
-   },
-   {
-    "k": "t",
-    "t": "Ein Prunkstück ist die Spiegelgalerie. Sie ist 75 Meter lang, mit 17 großen Spiegeln, 33 Deckenlüstern und 44 Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei 5,7 Millionen Mark.",
-    "s": "Ein Prunkstück ist die Spiegelgalerie. Sie ist fünfundsiebzig Meter lang, mit siebzehn großen Spiegeln, dreiunddreißig Deckenlüstern und vierundvierzig Standleuchtern. Gebaut wurde über Jahre. Der Kostenvoranschlag lag bei fünf Komma sieben Millionen Mark."
-   },
-   {
-    "k": "f",
-    "t": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa 8 Millionen, 16,6 Millionen oder 30 Millionen Mark? Denk kurz nach.",
+    "t": "Erste Frage: Wie groß ist der Höhenunterschied, den das Wasser auf dem Weg zum Kochelsee hinabstürzt? Etwa 20, 200 oder 2000 Meter? Denk kurz nach.",
     "pause": 8,
-    "s": "Zweite Frage: Was hat das Schloss bis zum Tod des Königs tatsächlich gekostet? Etwa acht Millionen, sechzehn Komma sechs Millionen oder dreißig Millionen Mark? Denk kurz nach."
+    "s": "Erste Frage: Wie groß ist der Höhenunterschied, den das Wasser auf dem Weg zum Kochelsee hinabstürzt? Etwa zwanzig, zweihundert oder zweitausend Meter? Denk kurz nach."
    },
    {
     "k": "a",
-    "t": "Die Antwort: 16,6 Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht.",
-    "s": "Die Antwort: sechzehn Komma sechs Millionen Mark, fast dreimal so viel wie geplant. Fertig war das Schloss damit trotzdem nicht."
+    "t": "Die Antwort: 201 Meter. Der Walchensee liegt auf 801 Metern, der Kochelsee auf 600 Metern. Dieses Gefälle treibt die Turbinen an.",
+    "pause": null,
+    "s": "Die Antwort: zweihunderteins Meter. Der Walchensee liegt auf achthunderteins Metern, der Kochelsee auf sechshundert Metern. Dieses Gefälle treibt die Turbinen an."
    },
    {
     "k": "t",
-    "t": "Von der geplanten Anlage entstand nur ein Teil. Der nördliche Seitenflügel wurde später sogar abgerissen, vom südlichen gab es nur die Fundamente. Teile des Erdgeschosses blieben im Rohbau. Und der König selbst? Er kam in das fertige Prunkschlafzimmer und ins Schloss, aber nur ganz kurz."
+    "t": "Doch der Walchensee allein liefert nicht genug Wasser. Also holte man sich Verstärkung. Bei Krün wird die Isar aufgestaut und fast vollständig in einen Stollen zum See geleitet. Dazu kommt noch der Rißbach.",
+    "pause": null
    },
    {
     "k": "f",
-    "t": "Dritte Frage: Wie lange hat Ludwig II. in seinem Schloss gewohnt? Neun Tage, neun Wochen oder neun Monate? Denk kurz nach.",
-    "pause": 8
-   },
-   {
-    "k": "a",
-    "t": "Die Antwort: neun Tage, vom 7. bis 16. September 1885. Danach kam er nie wieder.",
-    "s": "Die Antwort: neun Tage, vom siebten bis sechzehnten September achtzehnhundertfünfundachtzig. Danach kam er nie wieder."
-   },
-   {
-    "k": "t",
-    "t": "Heute kannst du das Schloss besichtigen. 2019 kamen rund 357.000 Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
-    "s": "Heute kannst du das Schloss besichtigen. Zweitausendneunzehn kamen rund dreihundertsiebenundfünfzigtausend Besucher. Man erreicht die Insel mit dem Schiff, die Spiegelgalerie ist das Highlight. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
-   }
-  ]
- },
- {
-  "id": "partnachklamm",
-  "date": "2026-12-28",
-  "titel": "Der Bach, der den Fels zersägt",
-  "teaser": "Warum die Partnach bei Garmisch durch einen engen Spalt muss, und was dort früher alles durchschwamm.",
-  "ort": "Garmisch-Partenkirchen, Oberbayern",
-  "quelle": {
-   "titel": "Wikipedia: Partnachklamm",
-   "url": "https://de.wikipedia.org/wiki/Partnachklamm"
-  },
-  "segmente": [
-   {
-    "k": "t",
-    "t": "Das Bayern-Rätsel der Woche: Die Partnachklamm. Wo sich ein Bach durch den Fels sägt."
-   },
-   {
-    "k": "t",
-    "t": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, 700 Meter lang und stellenweise über 80 Meter tief. Der Fels ist rund 240 Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit.",
-    "s": "Wir sind in Garmisch-Partenkirchen, im Tal der Partnach. Der Wildbach kommt vom Schneeferner herunter, oben auf dem Zugspitzplatt. Gleich wird es dunkel, kühl und laut: Der Bach verschwindet zwischen zwei Felswänden, siebenhundert Meter lang und stellenweise über achtzig Meter tief. Der Fels ist rund zweihundertvierzig Millionen Jahre alt. Damals war hier Meeresgrund, und im Gestein findet man noch heute Spuren der Meeresbewohner. Neben dieser harten Schicht liegt weicheres Gestein. Dort ist das Tal schön breit."
-   },
-   {
-    "k": "f",
-    "t": "Erste Frage: Was glaubst du, warum ist die Partnach ausgerechnet in der Klamm so eng eingezwängt? Denk kurz nach.",
-    "pause": 8
-   },
-   {
-    "k": "a",
-    "t": "Die Antwort: Weil der Fels dort so hart ist. Weiches Gestein räumt der Bach großzügig zur Seite. Im harten Muschelkalk schafft er nur einen schmalen Schnitt, und der wird mit der Zeit immer tiefer."
-   },
-   {
-    "k": "t",
-    "t": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im 18. Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander.",
-    "s": "Lange bevor die Ausflügler kamen, war die Klamm ein Arbeitsplatz. Schon im achtzehnten Jahrhundert schickten die Einheimischen ihr Brennholz auf dem Wasser nach Partenkirchen. Im Frühjahr schwammen die Stämme durch die Schlucht zu Tal. Das nennt man Holztrift. Verkeilten sich die Stämme, mussten Männer sie lösen, und das war lebensgefährlich. Praktisch war die Sache trotzdem, nur hatte sie einen Haken: Das Holz gehörte verschiedenen Leuten, und im Wasser schwamm alles durcheinander."
-   },
-   {
-    "k": "f",
-    "t": "Zweite Frage: Woher wusste man unten im Tal, wem welcher Stamm gehört? Du hast ein paar Sekunden.",
-    "pause": 8
-   },
-   {
-    "k": "a",
-    "t": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die 1960er Jahre.",
-    "s": "Die Antwort: Jeder Stamm trug ein Zeichen, den Hausmarch seines Besitzers. Das war sozusagen das Namensschild fürs Holz. Getriftet wurde hier noch bis in die neunzehnhundertsechziger Jahre."
-   },
-   {
-    "k": "t",
-    "t": "Im Jahr 1912 wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am 1. Juni 1991 brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben.",
-    "s": "Im Jahr neunzehnhundertzwölf wurde die Klamm für Besucher erschlossen und zum Naturdenkmal erklärt. Fertig ist die Natur mit ihr aber noch lange nicht. Am ersten Juni neunzehnhunderteinundneunzig brach am südlichen Ende ein Stück aus der Felswand. Die Brocken versperrten den Weg und den Bach, und dahinter staute sich ein kleiner See auf. Zum Glück kam niemand ums Leben."
-   },
-   {
-    "k": "f",
-    "t": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa 50, 500 oder 5000 Kubikmeter? Schätze mal.",
+    "t": "Zweite Frage: Wie viel Wasser kann die Isar höchstens pro Sekunde zum See schicken? Zwei, 25 oder 250 Kubikmeter? Das sind Badewannen voll, und zwar viele. Schätze mal.",
     "pause": 8,
-    "s": "Dritte Frage: Wie viel Gestein kam da herunter? Etwa fünfzig, fünfhundert oder fünftausend Kubikmeter? Schätze mal."
+    "s": "Zweite Frage: Wie viel Wasser kann die Isar höchstens pro Sekunde zum See schicken? Zwei, fünfundzwanzig oder zweihundertfünfzig Kubikmeter? Das sind Badewannen voll, und zwar viele. Schätze mal."
    },
    {
     "k": "a",
-    "t": "Die Antwort: etwa 5000 Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, 108 Meter lang. Es gibt ihn seit 1992, und er hat sogar Fenster zum Hinausschauen.",
-    "s": "Die Antwort: etwa fünftausend Kubikmeter. Der Weg führt seitdem daran vorbei: Man sprengte einen Stollen in den Fels, einhundertacht Meter lang. Es gibt ihn seit neunzehnhundertzweiundneunzig, und er hat sogar Fenster zum Hinausschauen."
+    "t": "Die Antwort: höchstens 25 Kubikmeter pro Sekunde. Seit 1990 muss allerdings eine Mindestmenge in der Isar bleiben, damit der Fluss nicht ausgetrocknet wird.",
+    "pause": null,
+    "s": "Die Antwort: höchstens fünfundzwanzig Kubikmeter pro Sekunde. Seit neunzehnhundertneunzig muss allerdings eine Mindestmenge in der Isar bleiben, damit der Fluss nicht ausgetrocknet wird."
    },
    {
     "k": "t",
-    "t": "Und heute? Die Partnachklamm gehört zu den meistbesuchten Klammen Deutschlands und trägt das Gütesiegel „Bayerns schönste Geotope“. Man kann das ganze Jahr über hindurchgehen, gegen Eintritt und fast ohne Steigung. Nur bei Schneeschmelze oder nach Unwettern ist manchmal zu, also vorher kurz nachschauen. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
+    "t": "Der Bau war eine Riesenaufgabe, mitten in der Notzeit nach dem Ersten Weltkrieg. Die Zahl der Arbeiter wuchs von 120 im Januar 1919 immer weiter. Am 24. Januar 1924 lieferte die erste Turbine Strom, die anderen folgten in den Monaten danach.",
+    "s": "Der Bau war eine Riesenaufgabe, mitten in der Notzeit nach dem Ersten Weltkrieg. Die Zahl der Arbeiter wuchs von einhundertzwanzig im Januar neunzehnhundertneunzehn immer weiter. Am vierundzwanzigsten Januar neunzehnhundertvierundzwanzig lieferte die erste Turbine Strom, die anderen folgten in den Monaten danach."
+   },
+   {
+    "k": "f",
+    "t": "Dritte Frage: Wie viele Menschen arbeiteten zur Spitze auf der Baustelle? Etwa 200, 2000 oder 20000? Schätze mal.",
+    "pause": 8,
+    "s": "Dritte Frage: Wie viele Menschen arbeiteten zur Spitze auf der Baustelle? Etwa zweihundert, zweitausend oder zwanzigtausend? Schätze mal."
+   },
+   {
+    "k": "a",
+    "t": "Die Antwort: rund 2000. Im November 1923 waren es sogar 2100. Leider kamen beim Bau 17 Arbeiter ums Leben.",
+    "pause": null,
+    "s": "Die Antwort: rund zweitausend. Im November neunzehnhundertdreiundzwanzig waren es sogar zweitausendeinhundert. Leider kamen beim Bau siebzehn Arbeiter ums Leben."
+   },
+   {
+    "k": "t",
+    "t": "Und heute? Das Kraftwerk läuft noch immer und leistet 124 Megawatt. Ein Teil davon ist Bahnstrom, der die Züge antreibt. Seit 1983 steht es unter Denkmalschutz. Im Besucherzentrum kann man sich alles ansehen, es kommen knapp 100.000 Gäste im Jahr. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!",
+    "s": "Und heute? Das Kraftwerk läuft noch immer und leistet einhundertvierundzwanzig Megawatt. Ein Teil davon ist Bahnstrom, der die Züge antreibt. Seit neunzehnhundertdreiundachtzig steht es unter Denkmalschutz. Im Besucherzentrum kann man sich alles ansehen, es kommen knapp einhunderttausend Gäste im Jahr. Das war das Bayern-Rätsel der Woche. Bis nächsten Montag!"
    }
   ]
  }

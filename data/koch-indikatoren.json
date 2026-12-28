@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-28",
  "schwellen": {
   "bestaetigt": 3,
   "beobachtet": 2
@@ -8,9 +8,9 @@
   {
    "kategorie": "Marktbreite & Sektoren",
    "status": "bestaetigt",
-   "tage_anzahl": 44,
+   "tage_anzahl": 45,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-28",
    "name": "Marktbreite (S&P 500 vs. Equal Weight)",
    "namen": [
     "Marktbreite (S&P 500 vs. Equal Weight)",
@@ -20,7 +20,7 @@
     "Sektorale Kapitalallokation & CapEx-Konzentration",
     "Sektorrotation in Value- und Standardwerte"
    ],
-   "rolle": "Die verhaltene Entwicklung der Finanz- und Konsumwerte signalisiert anhaltende Vorsicht im breiten Markt.",
+   "rolle": "Ein besser als erwartet verlaufenes Weihnachtsgeschäft belegt die anhaltende Kaufkraft der US-Verbraucher.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -338,15 +338,22 @@
       "Marktbreite (S&P 500 vs. Equal Weight)"
      ],
      "rolle": "Die verhaltene Entwicklung der Finanz- und Konsumwerte signalisiert anhaltende Vorsicht im breiten Markt."
+    },
+    "2026-12-28": {
+     "p": 1,
+     "namen": [
+      "US-Einzelhandel & Konsumwerte"
+     ],
+     "rolle": "Ein besser als erwartet verlaufenes Weihnachtsgeschäft belegt die anhaltende Kaufkraft der US-Verbraucher."
     }
    }
   },
   {
    "kategorie": "Stimmung & Volatilität",
    "status": "bestaetigt",
-   "tage_anzahl": 40,
+   "tage_anzahl": 41,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-28",
    "name": "Marktpositionierung und Hebel",
    "namen": [
     "Marktpositionierung und Hebel",
@@ -356,7 +363,7 @@
     "Anlegerstimmung & Depotrealität",
     "MOVE-Index"
    ],
-   "rolle": "Das Ausbleiben von Kaufdruck verdeutlicht die Zurückhaltung vieler Marktteilnehmer vor den Feiertagen.",
+   "rolle": "Der Rückfall des Angstbarometers liefert der Wall Street im Tagesverlauf Rückenwind und signalisiert Entspannung.",
    "tage": {
     "2026-10-01": {
      "p": 1,
@@ -652,6 +659,14 @@
       "Marktpositionierung und Hebel"
      ],
      "rolle": "Das Ausbleiben von Kaufdruck verdeutlicht die Zurückhaltung vieler Marktteilnehmer vor den Feiertagen."
+    },
+    "2026-12-28": {
+     "p": 0,
+     "namen": [
+      "VIX (Volatilitätsindex)",
+      "CBOE Volatilitätsindex (VIX)"
+     ],
+     "rolle": "Der Rückfall des Angstbarometers liefert der Wall Street im Tagesverlauf Rückenwind und signalisiert Entspannung."
     }
    }
   },
@@ -931,9 +946,9 @@
   {
    "kategorie": "Öl & Rohstoffe",
    "status": "bestaetigt",
-   "tage_anzahl": 36,
+   "tage_anzahl": 37,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-17",
+   "zuletzt": "2026-12-28",
    "name": "Öl- und Dieselpreise",
    "namen": [
     "Öl- und Dieselpreise",
@@ -942,7 +957,7 @@
     "Kupferpreise",
     "Rohstoff- und Kupferpreise"
    ],
-   "rolle": "Höhere Energiepreise nähren Inflationssorgen und belasten Konjunktur sowie Verbraucher.",
+   "rolle": "Ausbleibende Preissprünge bei Energierohstoffen nehmen Inflationssorgen und entlasten die Aktienmärkte.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -1196,22 +1211,29 @@
       "Öl- und Dieselpreise"
      ],
      "rolle": "Höhere Energiepreise nähren Inflationssorgen und belasten Konjunktur sowie Verbraucher."
+    },
+    "2026-12-28": {
+     "p": 1,
+     "namen": [
+      "Öl- und Dieselpreise"
+     ],
+     "rolle": "Ausbleibende Preissprünge bei Energierohstoffen nehmen Inflationssorgen und entlasten die Aktienmärkte."
     }
    }
   },
   {
    "kategorie": "Zinsen & Notenbank",
    "status": "bestaetigt",
-   "tage_anzahl": 31,
+   "tage_anzahl": 32,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-21",
+   "zuletzt": "2026-12-28",
    "name": "Fed-Zinserwartungen",
    "namen": [
     "Fed-Zinserwartungen",
     "Globale Notenbankpolitik (EZB & BoJ)",
     "Financial Conditions Index"
    ],
-   "rolle": "Die Markterwartung, dass die Fed ihren geldpolitischen Straffungsgipfel erreicht hat, stützt tendenziell die Bewertungen an der Wall Street.",
+   "rolle": "Koch verweist darauf, dass Zinssenkungen historisch keineswegs zwingend fallende Renditen am langen Ende garantieren.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -1431,6 +1453,489 @@
       "Fed-Zinserwartungen"
      ],
      "rolle": "Die Markterwartung, dass die Fed ihren geldpolitischen Straffungsgipfel erreicht hat, stützt tendenziell die Bewertungen an der Wall Street."
+    },
+    "2026-12-28": {
+     "p": -1,
+     "namen": [
+      "Fed-Zinserwartungen"
+     ],
+     "rolle": "Koch verweist darauf, dass Zinssenkungen historisch keineswegs zwingend fallende Renditen am langen Ende garantieren."
+    }
+   }
+  },
+  {
+   "kategorie": "Saisonalität & Chart",
+   "status": "bestaetigt",
+   "tage_anzahl": 31,
+   "erstmals": "2026-10-02",
+   "zuletzt": "2026-12-28",
+   "name": "Q4-Saisonalität & Positionierung",
+   "namen": [
+    "Q4-Saisonalität & Positionierung",
+    "September-Indexentwicklung",
+    "Halbleiter-Index (SOX) 200-Tage-Linie",
+    "Charttechnik (200-Tage-Linie S&P 500)",
+    "Technische Überverkauftheit",
+    "200-Tage-Linie im S&P 500"
+   ],
+   "rolle": "Die typische Ruhe vor dem Jahreswechsel begünstigt gewöhnlich freundliche Tendenzen am Aktienmarkt.",
+   "tage": {
+    "2026-10-02": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historisch bietet das vierte Quartal nach bereinigten CTA-Positionen Rückenwind für Aktien."
+    },
+    "2026-10-05": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er sieht in der historischen Q4-Saisonalität ein starkes Argument für eine anstehende Erholungsphase am Aktienmarkt."
+    },
+    "2026-10-06": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "September-Indexentwicklung"
+     ],
+     "rolle": "Dient als oberflächlicher Benchmark, der über die Schwäche vieler Einzelwerte hinwegtäuscht."
+    },
+    "2026-10-07": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Muster deuten kurzfristig auf Rückschlagpotenzial von 3 bis 10 Prozent hin."
+    },
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Kombination aus bereinigter Markttechnik und historisch bullischem Schlussquartal begünstigt eine Erholung."
+    },
+    "2026-10-19": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Aus charttechnischer und historischer Sicht folgten auf derart ausgeprägte Abwärtsstrecken meist deutliche Gegenbewegungen."
+    },
+    "2026-10-23": {
+     "p": -1,
+     "namen": [
+      "Halbleiter-Index (SOX) 200-Tage-Linie"
+     ],
+     "rolle": "Ein Bruch dieser Schlüsselmarke würde das technische Bild für den gesamten Technologiesektor weiter eintrüben."
+    },
+    "2026-10-26": {
+     "p": -1,
+     "namen": [
+      "Charttechnik (200-Tage-Linie S&P 500)"
+     ],
+     "rolle": "Analystenhäuser wie BTIG und Morgan Stanley sehen charttechnisch weiteres Abwärtspotenzial auf die Sommertiefs, bevor eine Erholung einsetzen kann."
+    },
+    "2026-10-30": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Kombination aus überverkauften Chartmarken und saisonalem Rückenwind nach den Zwischenwahlen bietet eine Basis für eine Erholung."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Daten zeigen nach einem Machtwechsel im Kongress sechs bis zwölf Monate später durchweg Kursgewinne für den S&P 500."
+    },
+    "2026-11-05": {
+     "p": 1,
+     "namen": [
+      "Technische Überverkauftheit"
+     ],
+     "rolle": "Das extreme Ausmaß des Rückschlags eröffnet zumindest charttechnisch die Chance auf eine kurzfristige Gegenbewegung."
+    },
+    "2026-11-09": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die saisonal typische Stärke zum Jahresende treibt die Erwartung einer fortgesetzten Jahresendrallye an."
+    },
+    "2026-11-11": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Das historisch vorteilhafte saisonale Umfeld begünstigt Kursgewinne bis zum Jahresende."
+    },
+    "2026-11-12": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er geht trotz kurzfristiger Hürden weiterhin von einer Fortsetzung des Aufwärtstrends bis Jahresende aus."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "200-Tage-Linie im S&P 500"
+     ],
+     "rolle": "Das Erreichen technischer Kernunterstützungen nährt die Hoffnung auf eine Stabilisierung des Marktes."
+    },
+    "2026-11-19": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "Optionsverfall (OPEX)"
+     ],
+     "rolle": "Das immense Volumen vor dem Wochenende treibt kurzfristig die Kursschwankungen und Unsicherheit."
+    },
+    "2026-11-20": {
+     "p": -1,
+     "namen": [
+      "Optionsverfall & Negativ-Gamma",
+      "2018-Analogie & Korrekturtiefe"
+     ],
+     "rolle": "Historisch stoppten Korrekturen oft nahe der 20-Prozent-Marke, doch der Vergleich mit dem Spätjahr 2018 zeigt das Risiko einer längeren Schwächephase."
+    },
+    "2026-11-23": {
+     "p": 2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die Feiertagswoche zeichnet sich historisch betrachtet typischerweise durch freundliche Kurse aus."
+    },
+    "2026-11-24": {
+     "p": -1,
+     "namen": [
+      "Historische Folgetage nach starken Rally-Tagen"
+     ],
+     "rolle": "Er hebt hervor, dass auf extreme Kursexplosionen wie am Vortag statistisch fast immer Ernüchterung und Kursverluste folgen."
+    },
+    "2026-11-25": {
+     "p": 0,
+     "namen": [
+      "Q4-Saisonalität & Positionierung",
+      "Charttechnik: Test der bisherigen Tiefs"
+     ],
+     "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung."
+    },
+    "2026-11-30": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
+    },
+    "2026-12-02": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
+    },
+    "2026-12-03": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
+    },
+    "2026-12-04": {
+     "p": -1,
+     "namen": [
+      "Dezember-Saisonalität & Risiken"
+     ],
+     "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
+    },
+    "2026-12-10": {
+     "p": -2,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
+    },
+    "2026-12-14": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
+    },
+    "2026-12-16": {
+     "p": 0,
+     "namen": [
+      "Chartmuster 1998 & November-Tiefs"
+     ],
+     "rolle": "Er sieht frappierende Parallelen zum Jahr 1998, wo auf einen Re-Test der Tiefs eine kräftige Rallye folgte."
+    },
+    "2026-12-18": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Das Ende des Optionsverfalls und saisonale Stärke könnten dem Markt wieder mehr Aufwärtsspielraum verschaffen."
+    },
+    "2026-12-21": {
+     "p": 1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Die historisch freundliche Saisonalität zum Jahresende stützt die Kurse bei dünnen Umsätzen, auch wenn der Index charttechnisch noch knapp unter der 200-Tage-Linie verharrt."
+    },
+    "2026-12-22": {
+     "p": -1,
+     "namen": [
+      "Q4-Saisonalität & Positionierung"
+     ],
+     "rolle": "Charttechniker warnen vor einem Abrutschen unter die 200-Tage-Linie, falls das Aufwärtsmomentum ausbleibt."
+    },
+    "2026-12-28": {
+     "p": 1,
+     "namen": [
+      "Jahresend-Rallye & Saisonalität"
+     ],
+     "rolle": "Die typische Ruhe vor dem Jahreswechsel begünstigt gewöhnlich freundliche Tendenzen am Aktienmarkt."
+    }
+   }
+  },
+  {
+   "kategorie": "Sonstiges",
+   "status": "bestaetigt",
+   "tage_anzahl": 31,
+   "erstmals": "2026-10-08",
+   "zuletzt": "2026-12-28",
+   "name": "Tech-Investitionszyklus (CapEx)",
+   "namen": [
+    "Tech-Investitionszyklus (CapEx)",
+    "Aktienüberangebot durch Kapitalerhöhungen & IPOs",
+    "Aktienrückkäufe",
+    "US-Infrastrukturausfälle (IT Outages)"
+   ],
+   "rolle": "Stagnierende Umsatzerlöse und sinkende Tokenpreise wecken Zweifel an den enormen KI-Bewertungen.",
+   "tage": {
+    "2026-10-08": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die massiven Unternehmensausgaben treiben das Wachstum der führenden Tech-Konzerne an."
+    },
+    "2026-10-12": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Zweifel an der Tragfähigkeit der massiven Investitionen belasten das gesamte Marktumfeld im Technologiesektor."
+    },
+    "2026-10-13": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Befürchtungen über nachlassende Investitionsdynamik und teure Kreditfinanzierungen im Halbleiterbereich belasten das Sentiment."
+    },
+    "2026-10-15": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Wachsende Skepsis bei KI-Investitionen gefährdet die Fortsetzung der Rallye bei Halbleitern und Tech-Schwergewichten."
+    },
+    "2026-10-19": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Analystenberichte zu überzogenen KI-Ausgaben und sinkenden Token-Preisen schüren Skepsis gegenüber der Rentabilität der Branche."
+    },
+    "2026-10-20": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Furcht vor Überinvestitionen und sinkenden Preisen bremst die Leitbranche des bisherigen Bullenmarkts aus."
+    },
+    "2026-10-21": {
+     "p": 2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Anhaltend hohe Investitionsausgaben untermauern den KI-Trend und treiben verwandte Sektoren an."
+    },
+    "2026-10-23": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Aggressive Kapazitätsausweitungen drohen die Margen der Technologiekonzerne zukünftig merklich zu belasten."
+    },
+    "2026-10-26": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)",
+      "Aktienüberangebot durch Kapitalerhöhungen & IPOs"
+     ],
+     "rolle": "Der dramatische Wandel von Aktienrückkäufen hin zu einer Flut an Neuemissionen und Kapitalerhöhungen belastet die Kapitalströme an der Wall Street."
+    },
+    "2026-10-28": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sollten die Hyperscaler ihre massiven Investitionen zurückfahren, droht dem gesamten KI-getriebenen Aufwärtstrend der Nährboden entzogen zu werden."
+    },
+    "2026-10-29": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Frage nach der Nachhaltigkeit der massiven KI- und Infrastrukturinvestitionen verunsichert den Markt."
+    },
+    "2026-10-30": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Gedämpfte Investitionsausgaben der Tech-Giganten bedrohen das Fundament des gesamten KI-Booms und belasten Halbleiter- sowie Infrastrukturwerte."
+    },
+    "2026-11-03": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Das massive Angebot an neuen Papieren saugt Liquidität ab und belastet die Multiples im Technologiesektor."
+    },
+    "2026-11-04": {
+     "p": 1,
+     "namen": [
+      "Aktienrückkäufe"
+     ],
+     "rolle": "Wieder einsetzende Unternehmensrückkäufe erzeugen erhebliche zusätzliche Nachfrage am Markt."
+    },
+    "2026-11-05": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sorgen um Finanzierungsengpässe und verlangsamten Ausbau treffen das Kernnarrativ der KI-Rallye."
+    },
+    "2026-11-09": {
+     "p": 2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Stabile Investitionserwartungen stützen das Vertrauen in den KI-Sektor nach den jüngsten Kursrückschlägen."
+    },
+    "2026-11-11": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Hohe geplante Ausgaben für Rechenzentren und unersättliche Chip-Nachfrage beruhigen den Technologiesektor."
+    },
+    "2026-11-12": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die fundamental starke Nachfrage im Cloud- und KI-Sektor bildet das Fundament für die Ertragsstärke der führenden Tech-Konzerne."
+    },
+    "2026-11-16": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Kürzungen bei den Investitionserwartungen schüren Wachstumsängste und belasten die Schwergewichte im Technologiesektor."
+    },
+    "2026-11-17": {
+     "p": 1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die ungebrochene Dynamik bei KI-Investitionen sichert das übergeordnete Marktwachstum im Halbleiterbereich ab."
+    },
+    "2026-11-18": {
+     "p": 0,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)",
+      "US-Infrastrukturausfälle (IT Outages)"
+     ],
+     "rolle": "Unerklärte Systemunterbrechungen verunsichern Anleger und erweisen sich als spürbarer Belastungsfaktor für den Gesamthandel."
+    },
+    "2026-11-19": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Eine Verlangsamung der KI-Investitionen trifft den Kern des bisherigen Markt- und Tech-Aufschwungs."
+    },
+    "2026-11-24": {
+     "p": -2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Die Sorge vor einem bevorstehenden Zenit bei KI-Investitionen belastet die Kernstütze der bisherigen Börsenrally."
+    },
+    "2026-11-25": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally."
+    },
+    "2026-11-30": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
+    },
+    "2026-12-01": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte."
+    },
+    "2026-12-09": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor."
+    },
+    "2026-12-10": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer."
+    },
+    "2026-12-11": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate."
+    },
+    "2026-12-16": {
+     "p": 2,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Gute fundamentale Meldungen und charttechnische Rebounds im Technologiesektor stützen die großen Indizes spürbar."
+    },
+    "2026-12-28": {
+     "p": -1,
+     "namen": [
+      "Tech-Investitionszyklus (CapEx)"
+     ],
+     "rolle": "Stagnierende Umsatzerlöse und sinkende Tokenpreise wecken Zweifel an den enormen KI-Bewertungen."
     }
    }
   },
@@ -1664,480 +2169,19 @@
    }
   },
   {
-   "kategorie": "Saisonalität & Chart",
-   "status": "bestaetigt",
-   "tage_anzahl": 30,
-   "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-22",
-   "name": "Q4-Saisonalität & Positionierung",
-   "namen": [
-    "Q4-Saisonalität & Positionierung",
-    "September-Indexentwicklung",
-    "Halbleiter-Index (SOX) 200-Tage-Linie",
-    "Charttechnik (200-Tage-Linie S&P 500)",
-    "Technische Überverkauftheit",
-    "200-Tage-Linie im S&P 500"
-   ],
-   "rolle": "Charttechniker warnen vor einem Abrutschen unter die 200-Tage-Linie, falls das Aufwärtsmomentum ausbleibt.",
-   "tage": {
-    "2026-10-02": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historisch bietet das vierte Quartal nach bereinigten CTA-Positionen Rückenwind für Aktien."
-    },
-    "2026-10-05": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er sieht in der historischen Q4-Saisonalität ein starkes Argument für eine anstehende Erholungsphase am Aktienmarkt."
-    },
-    "2026-10-06": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "September-Indexentwicklung"
-     ],
-     "rolle": "Dient als oberflächlicher Benchmark, der über die Schwäche vieler Einzelwerte hinwegtäuscht."
-    },
-    "2026-10-07": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Muster deuten kurzfristig auf Rückschlagpotenzial von 3 bis 10 Prozent hin."
-    },
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Kombination aus bereinigter Markttechnik und historisch bullischem Schlussquartal begünstigt eine Erholung."
-    },
-    "2026-10-19": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Aus charttechnischer und historischer Sicht folgten auf derart ausgeprägte Abwärtsstrecken meist deutliche Gegenbewegungen."
-    },
-    "2026-10-23": {
-     "p": -1,
-     "namen": [
-      "Halbleiter-Index (SOX) 200-Tage-Linie"
-     ],
-     "rolle": "Ein Bruch dieser Schlüsselmarke würde das technische Bild für den gesamten Technologiesektor weiter eintrüben."
-    },
-    "2026-10-26": {
-     "p": -1,
-     "namen": [
-      "Charttechnik (200-Tage-Linie S&P 500)"
-     ],
-     "rolle": "Analystenhäuser wie BTIG und Morgan Stanley sehen charttechnisch weiteres Abwärtspotenzial auf die Sommertiefs, bevor eine Erholung einsetzen kann."
-    },
-    "2026-10-30": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Kombination aus überverkauften Chartmarken und saisonalem Rückenwind nach den Zwischenwahlen bietet eine Basis für eine Erholung."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Daten zeigen nach einem Machtwechsel im Kongress sechs bis zwölf Monate später durchweg Kursgewinne für den S&P 500."
-    },
-    "2026-11-05": {
-     "p": 1,
-     "namen": [
-      "Technische Überverkauftheit"
-     ],
-     "rolle": "Das extreme Ausmaß des Rückschlags eröffnet zumindest charttechnisch die Chance auf eine kurzfristige Gegenbewegung."
-    },
-    "2026-11-09": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die saisonal typische Stärke zum Jahresende treibt die Erwartung einer fortgesetzten Jahresendrallye an."
-    },
-    "2026-11-11": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Das historisch vorteilhafte saisonale Umfeld begünstigt Kursgewinne bis zum Jahresende."
-    },
-    "2026-11-12": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er geht trotz kurzfristiger Hürden weiterhin von einer Fortsetzung des Aufwärtstrends bis Jahresende aus."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "200-Tage-Linie im S&P 500"
-     ],
-     "rolle": "Das Erreichen technischer Kernunterstützungen nährt die Hoffnung auf eine Stabilisierung des Marktes."
-    },
-    "2026-11-19": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "Optionsverfall (OPEX)"
-     ],
-     "rolle": "Das immense Volumen vor dem Wochenende treibt kurzfristig die Kursschwankungen und Unsicherheit."
-    },
-    "2026-11-20": {
-     "p": -1,
-     "namen": [
-      "Optionsverfall & Negativ-Gamma",
-      "2018-Analogie & Korrekturtiefe"
-     ],
-     "rolle": "Historisch stoppten Korrekturen oft nahe der 20-Prozent-Marke, doch der Vergleich mit dem Spätjahr 2018 zeigt das Risiko einer längeren Schwächephase."
-    },
-    "2026-11-23": {
-     "p": 2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die Feiertagswoche zeichnet sich historisch betrachtet typischerweise durch freundliche Kurse aus."
-    },
-    "2026-11-24": {
-     "p": -1,
-     "namen": [
-      "Historische Folgetage nach starken Rally-Tagen"
-     ],
-     "rolle": "Er hebt hervor, dass auf extreme Kursexplosionen wie am Vortag statistisch fast immer Ernüchterung und Kursverluste folgen."
-    },
-    "2026-11-25": {
-     "p": 0,
-     "namen": [
-      "Q4-Saisonalität & Positionierung",
-      "Charttechnik: Test der bisherigen Tiefs"
-     ],
-     "rolle": "Das Halten dieser Schlüsselmarken wertet er als wichtiges technisches Signal für eine Bodenbildung."
-    },
-    "2026-11-30": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die technische Wende vor Thanksgiving nährt die Hoffnung auf eine Fortsetzung des positiven Momentums bis zum Jahresende."
-    },
-    "2026-12-02": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Er verweist auf das Risiko, dass der jüngste Bounce ähnlich wie 2018 rasch wieder verpuffen könnte."
-    },
-    "2026-12-03": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Das historische Vorbild mahnt zur Vorsicht vor erneuten Abverkäufen zum Jahresausklang."
-    },
-    "2026-12-04": {
-     "p": -1,
-     "namen": [
-      "Dezember-Saisonalität & Risiken"
-     ],
-     "rolle": "Kurz vor Jahresende zögern Marktteilnehmer, Performance zu riskieren, was den Markt anfälliger für Abverkäufe macht."
-    },
-    "2026-12-10": {
-     "p": -2,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Historische Vergleiche untermauern das Risiko, dass der Markt seine bisherigen Jahrestiefs nochmals testen muss."
-    },
-    "2026-12-14": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Vier Verlustmonate in Folge von September bis Dezember gab es in der Historie noch nie."
-    },
-    "2026-12-16": {
-     "p": 0,
-     "namen": [
-      "Chartmuster 1998 & November-Tiefs"
-     ],
-     "rolle": "Er sieht frappierende Parallelen zum Jahr 1998, wo auf einen Re-Test der Tiefs eine kräftige Rallye folgte."
-    },
-    "2026-12-18": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Das Ende des Optionsverfalls und saisonale Stärke könnten dem Markt wieder mehr Aufwärtsspielraum verschaffen."
-    },
-    "2026-12-21": {
-     "p": 1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Die historisch freundliche Saisonalität zum Jahresende stützt die Kurse bei dünnen Umsätzen, auch wenn der Index charttechnisch noch knapp unter der 200-Tage-Linie verharrt."
-    },
-    "2026-12-22": {
-     "p": -1,
-     "namen": [
-      "Q4-Saisonalität & Positionierung"
-     ],
-     "rolle": "Charttechniker warnen vor einem Abrutschen unter die 200-Tage-Linie, falls das Aufwärtsmomentum ausbleibt."
-    }
-   }
-  },
-  {
-   "kategorie": "Sonstiges",
-   "status": "bestaetigt",
-   "tage_anzahl": 30,
-   "erstmals": "2026-10-08",
-   "zuletzt": "2026-12-16",
-   "name": "Tech-Investitionszyklus (CapEx)",
-   "namen": [
-    "Tech-Investitionszyklus (CapEx)",
-    "Aktienüberangebot durch Kapitalerhöhungen & IPOs",
-    "Aktienrückkäufe",
-    "US-Infrastrukturausfälle (IT Outages)"
-   ],
-   "rolle": "Gute fundamentale Meldungen und charttechnische Rebounds im Technologiesektor stützen die großen Indizes spürbar.",
-   "tage": {
-    "2026-10-08": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die massiven Unternehmensausgaben treiben das Wachstum der führenden Tech-Konzerne an."
-    },
-    "2026-10-12": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Zweifel an der Tragfähigkeit der massiven Investitionen belasten das gesamte Marktumfeld im Technologiesektor."
-    },
-    "2026-10-13": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Befürchtungen über nachlassende Investitionsdynamik und teure Kreditfinanzierungen im Halbleiterbereich belasten das Sentiment."
-    },
-    "2026-10-15": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Wachsende Skepsis bei KI-Investitionen gefährdet die Fortsetzung der Rallye bei Halbleitern und Tech-Schwergewichten."
-    },
-    "2026-10-19": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Analystenberichte zu überzogenen KI-Ausgaben und sinkenden Token-Preisen schüren Skepsis gegenüber der Rentabilität der Branche."
-    },
-    "2026-10-20": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Furcht vor Überinvestitionen und sinkenden Preisen bremst die Leitbranche des bisherigen Bullenmarkts aus."
-    },
-    "2026-10-21": {
-     "p": 2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Anhaltend hohe Investitionsausgaben untermauern den KI-Trend und treiben verwandte Sektoren an."
-    },
-    "2026-10-23": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Aggressive Kapazitätsausweitungen drohen die Margen der Technologiekonzerne zukünftig merklich zu belasten."
-    },
-    "2026-10-26": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)",
-      "Aktienüberangebot durch Kapitalerhöhungen & IPOs"
-     ],
-     "rolle": "Der dramatische Wandel von Aktienrückkäufen hin zu einer Flut an Neuemissionen und Kapitalerhöhungen belastet die Kapitalströme an der Wall Street."
-    },
-    "2026-10-28": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sollten die Hyperscaler ihre massiven Investitionen zurückfahren, droht dem gesamten KI-getriebenen Aufwärtstrend der Nährboden entzogen zu werden."
-    },
-    "2026-10-29": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Frage nach der Nachhaltigkeit der massiven KI- und Infrastrukturinvestitionen verunsichert den Markt."
-    },
-    "2026-10-30": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Gedämpfte Investitionsausgaben der Tech-Giganten bedrohen das Fundament des gesamten KI-Booms und belasten Halbleiter- sowie Infrastrukturwerte."
-    },
-    "2026-11-03": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Das massive Angebot an neuen Papieren saugt Liquidität ab und belastet die Multiples im Technologiesektor."
-    },
-    "2026-11-04": {
-     "p": 1,
-     "namen": [
-      "Aktienrückkäufe"
-     ],
-     "rolle": "Wieder einsetzende Unternehmensrückkäufe erzeugen erhebliche zusätzliche Nachfrage am Markt."
-    },
-    "2026-11-05": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sorgen um Finanzierungsengpässe und verlangsamten Ausbau treffen das Kernnarrativ der KI-Rallye."
-    },
-    "2026-11-09": {
-     "p": 2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Stabile Investitionserwartungen stützen das Vertrauen in den KI-Sektor nach den jüngsten Kursrückschlägen."
-    },
-    "2026-11-11": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Hohe geplante Ausgaben für Rechenzentren und unersättliche Chip-Nachfrage beruhigen den Technologiesektor."
-    },
-    "2026-11-12": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die fundamental starke Nachfrage im Cloud- und KI-Sektor bildet das Fundament für die Ertragsstärke der führenden Tech-Konzerne."
-    },
-    "2026-11-16": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Kürzungen bei den Investitionserwartungen schüren Wachstumsängste und belasten die Schwergewichte im Technologiesektor."
-    },
-    "2026-11-17": {
-     "p": 1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die ungebrochene Dynamik bei KI-Investitionen sichert das übergeordnete Marktwachstum im Halbleiterbereich ab."
-    },
-    "2026-11-18": {
-     "p": 0,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)",
-      "US-Infrastrukturausfälle (IT Outages)"
-     ],
-     "rolle": "Unerklärte Systemunterbrechungen verunsichern Anleger und erweisen sich als spürbarer Belastungsfaktor für den Gesamthandel."
-    },
-    "2026-11-19": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Eine Verlangsamung der KI-Investitionen trifft den Kern des bisherigen Markt- und Tech-Aufschwungs."
-    },
-    "2026-11-24": {
-     "p": -2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Die Sorge vor einem bevorstehenden Zenit bei KI-Investitionen belastet die Kernstütze der bisherigen Börsenrally."
-    },
-    "2026-11-25": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Sorgen vor nachlassenden Investitionsausgaben der Tech-Giganten belasten die Kernstütze der bisherigen Rally."
-    },
-    "2026-11-30": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Ein Nachlassen der Hyperscaler-Ausgaben bedroht die hohen Gewinnerwartungen und Margen im Halbleitersektor."
-    },
-    "2026-12-01": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Ein mögliches Abflachen des Investitionstempos bei Datenzentren belastet insbesondere Halbleiter- und Infrastrukturwerte."
-    },
-    "2026-12-09": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Hohe Zinsen belasten die kapitalintensiven KI-Investitionen und dämpfen die Begeisterung im Technologiesektor."
-    },
-    "2026-12-10": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Befürchtete Kürzungen bei den Investitionen belasten Zulieferer und Infrastrukturwerte schwer."
-    },
-    "2026-12-11": {
-     "p": -1,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Verzögerungen bei Großprojekten wie Nscale und politische Anhörungen belasten den zentralen Kurstreiber der letzten Monate."
-    },
-    "2026-12-16": {
-     "p": 2,
-     "namen": [
-      "Tech-Investitionszyklus (CapEx)"
-     ],
-     "rolle": "Gute fundamentale Meldungen und charttechnische Rebounds im Technologiesektor stützen die großen Indizes spürbar."
-    }
-   }
-  },
-  {
    "kategorie": "Geopolitik",
    "status": "bestaetigt",
-   "tage_anzahl": 28,
+   "tage_anzahl": 29,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-22",
+   "zuletzt": "2026-12-28",
    "name": "Nahost & Ukraine-Krieg",
    "namen": [
     "Nahost & Ukraine-Krieg",
     "US-Ermittlungen zu Chip-Exporten nach China",
-    "Handelskonflikt USA-China"
+    "Handelskonflikt USA-China",
+    "Kuba-Konflikt & US-Militärschläge"
    ],
-   "rolle": "Ein Wiederaufflammen des Handelskonflikts bedroht globale Lieferketten der Technologie- und Autoindustrie.",
+   "rolle": "Solange keine breite Eskalation droht, verpufft der negative Schock an den Finanzmärkten rasch.",
    "tage": {
     "2026-10-02": {
      "p": -1,
@@ -2334,15 +2378,23 @@
       "Handelskonflikt USA-China"
      ],
      "rolle": "Ein Wiederaufflammen des Handelskonflikts bedroht globale Lieferketten der Technologie- und Autoindustrie."
+    },
+    "2026-12-28": {
+     "p": 0,
+     "namen": [
+      "Nahost & Ukraine-Krieg",
+      "Kuba-Konflikt & US-Militärschläge"
+     ],
+     "rolle": "Solange keine breite Eskalation droht, verpufft der negative Schock an den Finanzmärkten rasch."
     }
    }
   },
   {
    "kategorie": "Politik & Zölle",
    "status": "bestaetigt",
-   "tage_anzahl": 25,
+   "tage_anzahl": 26,
    "erstmals": "2026-10-07",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-28",
    "name": "US-Zollpolitik & Schuldenpläne",
    "namen": [
     "US-Zollpolitik & Schuldenpläne",
@@ -2352,7 +2404,7 @@
     "US-Wahlen / Midterms",
     "US-Wahlergebnis & Machtverhältnisse"
    ],
-   "rolle": "Die eskalierenden Handelsrestriktionen belasten vor allem den Technologiesektor und internationale Lieferketten.",
+   "rolle": "Staatliche Handelsbeschränkungen und Zölle erhöhen Kosten und treiben die Inflationsrisiken.",
    "tage": {
     "2026-10-07": {
      "p": -1,
@@ -2533,6 +2585,13 @@
       "US-Zollpolitik & Schuldenpläne"
      ],
      "rolle": "Die eskalierenden Handelsrestriktionen belasten vor allem den Technologiesektor und internationale Lieferketten."
+    },
+    "2026-12-28": {
+     "p": -1,
+     "namen": [
+      "US-Zollpolitik & Schuldenpläne"
+     ],
+     "rolle": "Staatliche Handelsbeschränkungen und Zölle erhöhen Kosten und treiben die Inflationsrisiken."
     }
    }
   },
@@ -2732,15 +2791,15 @@
   {
    "kategorie": "Inflation",
    "status": "bestaetigt",
-   "tage_anzahl": 21,
+   "tage_anzahl": 22,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-28",
    "name": "Inflationsdynamik",
    "namen": [
     "Inflationsdynamik",
     "Bevorstehende Inflationsdaten (CPI)"
    ],
-   "rolle": "Die Zähigkeit des Preisdrucks signalisiert, dass die Fed ihren restriktiven Kurs länger beibehalten muss.",
+   "rolle": "Anhaltender Preisdruck gefährdet geldpolitische Lockerungen und schürt die Sorge vor weiteren Zinsschritten.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -2888,6 +2947,13 @@
       "Inflationsdynamik"
      ],
      "rolle": "Die Zähigkeit des Preisdrucks signalisiert, dass die Fed ihren restriktiven Kurs länger beibehalten muss."
+    },
+    "2026-12-28": {
+     "p": -1,
+     "namen": [
+      "Inflationsdynamik"
+     ],
+     "rolle": "Anhaltender Preisdruck gefährdet geldpolitische Lockerungen und schürt die Sorge vor weiteren Zinsschritten."
     }
    }
   },

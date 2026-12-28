@@ -1,6 +1,132 @@
 {
  "beitraege": [
   {
+   "id": "yR7-VPsPXN8",
+   "titel": "Closing über Tagestief | VIX kühlt ab | Chipaktien zumeist schwächer (Stream ab 22:20 Uhr)",
+   "datum": "2026-12-28",
+   "zeit": "2026-12-28T21:46:47+00:00",
+   "art": "closing",
+   "score": 25,
+   "pfeil": "hoch",
+   "thema": "Die Wall Street erholt sich nach anfänglichen Verlusten infolge von US-Militärschlägen in Kuba und schließt dank kollabierender Volatilität und robuster Konsumwerte nahezu unverändert.",
+   "gesamtstimmung": "Die Marktstimmung zeigt sich trotz geopolitischer Schlagzeilen und politischer Angriffe auf die Notenbank erstaunlich widerstandsfähig. Der Markt schüttelt die anfänglichen Verluste im Tagesverlauf weitgehend ab und profitiert von einer Beruhigung bei der Volatilität sowie saisonaler Unterstützung.",
+   "begruendung": "Markus Koch betont mehrfach, dass der Handelstag trotz negativer Vorzeichen glimpflich verlaufen ist und die Indizes sich deutlich von den Tagestiefs nach oben gekämpft haben. Zudem signalisieren der rasche Rückgang des VIX, schwächere Ölpreise und ein solides Weihnachtsgeschäft im Einzelhandel eine grundlegende Marktstabilität.",
+   "indikatoren": [
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "CBOE Volatilitätsindex (VIX)",
+     "lage": "Nach anfänglichem Kurssprung um 17 % fällt die Volatilität wieder unter 16 zurüc",
+     "pfeil": "hoch",
+     "rolle": "Der Rückfall des Angstbarometers liefert der Wall Street im Tagesverlauf Rückenwind und signalisiert Entspannung."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Jahresend-Rallye & Saisonalität",
+     "lage": "Dünnes Handelsvolumen zwischen den Jahren stützt traditionell den Markt.",
+     "pfeil": "hoch",
+     "rolle": "Die typische Ruhe vor dem Jahreswechsel begünstigt gewöhnlich freundliche Tendenzen am Aktienmarkt."
+    },
+    {
+     "kategorie": "Öl & Rohstoffe",
+     "name": "Öl- und Dieselpreise",
+     "lage": "WTI-Öl tendiert trotz geopolitischer Spannungen schwächer.",
+     "pfeil": "hoch",
+     "rolle": "Ausbleibende Preissprünge bei Energierohstoffen nehmen Inflationssorgen und entlasten die Aktienmärkte."
+    },
+    {
+     "kategorie": "Geopolitik",
+     "name": "Kuba-Konflikt & US-Militärschläge",
+     "lage": "Gezielte militärische Eingriffe werden von der Börse als begrenzt und nicht mark",
+     "pfeil": "seitwaerts",
+     "rolle": "Solange keine breite Eskalation droht, verpufft der negative Schock an den Finanzmärkten rasch."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "US-Einzelhandel & Konsumwerte",
+     "lage": "Starke Umsätze bei Basiskonsum und diskretionären Konsumgütern führen die Gewinn",
+     "pfeil": "hoch",
+     "rolle": "Ein besser als erwartet verlaufenes Weihnachtsgeschäft belegt die anhaltende Kaufkraft der US-Verbraucher."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Trump kritisiert die Fed scharf und fordert Senkungen, während der Anleihemarkt ",
+     "pfeil": "seitwaerts",
+     "rolle": "Koch verweist darauf, dass Zinssenkungen historisch keineswegs zwingend fallende Renditen am langen Ende garantieren."
+    }
+   ],
+   "zitate": [
+    "war doch gar nicht so schlimm heute",
+    "der Markt drückt langsam nach oben"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 122374
+  },
+  {
+   "id": "Bl0xNU32GV8",
+   "titel": "KUBA-ANGRIFF. OPENAI und ANTHROPIC sehen Wachstumsabkühlung.",
+   "datum": "2026-12-28",
+   "zeit": "2026-12-28T14:38:14+00:00",
+   "art": "opening",
+   "score": -45,
+   "pfeil": "runter",
+   "thema": "Vorbörslicher Abgabedruck durch strengere US-Chiprestriktionen, nachlassende KI-Dynamik, hartnäckige Inflationssorgen und Trumps Notenbankkritik.",
+   "gesamtstimmung": "Markus Koch beschreibt einen schwachen Wochenauftakt mit vorbörslichem Abgabedruck und anziehender Volatilität. Belastend wirken vor allem neue Handels- und Chiprestriktionen, eine abkühlende Wachstumsdynamik führender KI-Unternehmen sowie Befürchtungen einer hartnäckigen Inflation.",
+   "begruendung": "Die Mischung aus geopolitischen Spannungen, drohenden Zöllen und klebriger Inflation dämpft die Zuversicht und lässt Zinssorgen wieder aufflammen. Hinzu kommt eine spürbare Ernüchterung im Technologiesektor rund um KI-Monetarisierung und Handelsbeschränkungen.",
+   "indikatoren": [
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "VIX (Volatilitätsindex)",
+     "lage": "steigt vorbörslich um 15 % auf 17 Punkte",
+     "pfeil": "runter",
+     "rolle": "Der sprunghafte Anstieg der Volatilität signalisiert zunehmende Nervosität unter den Marktteilnehmern."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "bleibt klebrig und schwerer zu bekämpfen",
+     "pfeil": "runter",
+     "rolle": "Anhaltender Preisdruck gefährdet geldpolitische Lockerungen und schürt die Sorge vor weiteren Zinsschritten."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Zollpolitik & Schuldenpläne",
+     "lage": "Chip-Exportrestriktionen und hohe Zollbelastungen belasten",
+     "pfeil": "runter",
+     "rolle": "Staatliche Handelsbeschränkungen und Zölle erhöhen Kosten und treiben die Inflationsrisiken."
+    },
+    {
+     "kategorie": "Sonstiges",
+     "name": "Tech-Investitionszyklus (CapEx)",
+     "lage": "Wachstum bei führenden KI-Anbietern verliert an Dynamik",
+     "pfeil": "runter",
+     "rolle": "Stagnierende Umsatzerlöse und sinkende Tokenpreise wecken Zweifel an den enormen KI-Bewertungen."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "weitere Zinserhöhung möglich, Trump attackiert Fed",
+     "pfeil": "runter",
+     "rolle": "Mögliche Zinsschritte der Notenbank belasten die Bewertungsmultiplikatoren von Aktien."
+    },
+    {
+     "kategorie": "Geopolitik",
+     "name": "Nahost & Ukraine-Krieg",
+     "lage": "US-Militärschläge gegen Kuba sorgen für Unruhe",
+     "pfeil": "seitwaerts",
+     "rolle": "Die geopolitischen Aktionen dominieren die Schlagzeilen, spielen für die Wall Street laut Koch aber eine zweitrangige Rolle."
+    }
+   ],
+   "zitate": [
+    "sie beginnt vorbörslich mit Abgabedruck",
+    "dass die Inflation wesentlich klebriger geworden ist"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 131612
+  },
+  {
    "id": "iRyn4-TeO6Q",
    "titel": "SpaceX schreibt Geschichte! Inflation bremst Wall Street.",
    "datum": "2026-12-23",
@@ -6032,9 +6158,11 @@
   "uC1q7kSbDUA",
   "9-PHdABzzok",
   "A5mvs1NeTmQ",
-  "iRyn4-TeO6Q"
+  "iRyn4-TeO6Q",
+  "yR7-VPsPXN8",
+  "Bl0xNU32GV8"
  ],
- "stand": "2026-12-23T20:04Z",
+ "stand": "2026-12-28T23:57Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
