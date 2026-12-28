@@ -1700,116 +1700,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-the-friend",
-  "rubrik": "stream",
-  "titel": "The Friend",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine New Yorker Autorin erbt nach dem Tod ihres Freundes dessen riesige Dogge. Mit Naomi Watts und Bill Murray, neu ab 28. Dezember.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Komödie"
-  ],
-  "quelle": "Serienjunkies: Prime Video im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-28",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-stasikomoedie",
-  "rubrik": "stream",
-  "titel": "Stasikomödie",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein junger Stasi-Spitzel soll die Boheme am Prenzlauer Berg ausspähen und findet Gefallen am wilden Leben.",
-  "tags": [
-   "Film",
-   "Komödie",
-   "Historie"
-  ],
-  "quelle": "JustWatch: Neu bei Netflix",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-28",
-  "thema": "Netflix"
- },
- {
-  "id": "stream-love-lies-bleeding",
-  "rubrik": "stream",
-  "titel": "Love Lies Bleeding",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Fitnessstudio-Betreiberin verliebt sich in eine Bodybuilderin, dann zieht die kriminelle Familie beide in die Gewalt. Bis 14. Januar.",
-  "tags": [
-   "Film",
-   "Thriller",
-   "Krimi"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-28",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-kings-land",
-  "rubrik": "stream",
-  "titel": "King’s Land",
-  "ort": "3sat Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Jütland im 18. Jahrhundert: Ein verarmter Hauptmann will die Heide urbar machen und gerät an einen brutalen Gutsherrn. Bis 9. Januar.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-28",
-  "thema": "3sat Mediathek"
- },
- {
-  "id": "stream-lust-auf-anderes",
-  "rubrik": "stream",
-  "titel": "Lust auf Anderes",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein kulturferner Unternehmer verguckt sich in eine Schauspielerin und stolpert in ihre Künstlerwelt. Kluge Komödie von Agnès Jaoui. Bis 9. März.",
-  "tags": [
-   "Film",
-   "Komödie",
-   "Drama"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-28",
-  "thema": "ARTE Mediathek"
- },
- {
   "id": "stream-der-doktor-und-das-liebe-vieh-7",
   "rubrik": "stream",
   "titel": "Der Doktor und das liebe Vieh (Staffel 7)",
@@ -1830,6 +1720,50 @@
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-28",
   "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-eine-nacht-in-idaho-2",
+  "rubrik": "stream",
+  "titel": "Eine Nacht in Idaho: Die College-Morde (Staffel 2)",
+  "ort": "Amazon Prime",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "True-Crime-Dokuserie über den Mord an vier Studierenden in Idaho, zweite Staffel ab 28. Dezember.",
+  "tags": [
+   "Serie",
+   "Doku",
+   "Krimi"
+  ],
+  "quelle": "Serienjunkies: Prime Video im Dezember 2026",
+  "url": "https://www.primevideo.com",
+  "stand": "2026-12-28",
+  "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-emily-in-paris-6",
+  "rubrik": "stream",
+  "titel": "Emily in Paris (Staffel 6)",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Finale Staffel: Emily muss sich zwischen Karriere, Liebe und ihrem Leben in Paris entscheiden. Mode und Schauplätze inklusive.",
+  "tags": [
+   "Serie",
+   "Komödie",
+   "Drama"
+  ],
+  "quelle": "JustWatch: Neu bei Netflix",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-28",
+  "thema": "Netflix"
  },
  {
   "id": "stream-evil-2023",
@@ -1876,9 +1810,75 @@
   "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-emily-in-paris-6",
+  "id": "stream-kings-land",
   "rubrik": "stream",
-  "titel": "Emily in Paris (Staffel 6)",
+  "titel": "King’s Land",
+  "ort": "3sat Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Jütland im 18. Jahrhundert: Ein verarmter Hauptmann will die Heide urbar machen und gerät an einen brutalen Gutsherrn. Bis 9. Januar.",
+  "tags": [
+   "Film",
+   "Drama",
+   "Historie"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.3sat.de/mediathek",
+  "stand": "2026-12-28",
+  "thema": "3sat Mediathek"
+ },
+ {
+  "id": "stream-love-lies-bleeding",
+  "rubrik": "stream",
+  "titel": "Love Lies Bleeding",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Fitnessstudio-Betreiberin verliebt sich in eine Bodybuilderin, dann zieht die kriminelle Familie beide in die Gewalt. Bis 14. Januar.",
+  "tags": [
+   "Film",
+   "Thriller",
+   "Krimi"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-28",
+  "thema": "ZDF Mediathek"
+ },
+ {
+  "id": "stream-lust-auf-anderes",
+  "rubrik": "stream",
+  "titel": "Lust auf Anderes",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein kulturferner Unternehmer verguckt sich in eine Schauspielerin und stolpert in ihre Künstlerwelt. Kluge Komödie von Agnès Jaoui. Bis 9. März.",
+  "tags": [
+   "Film",
+   "Komödie",
+   "Drama"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-28",
+  "thema": "ARTE Mediathek"
+ },
+ {
+  "id": "stream-stasikomoedie",
+  "rubrik": "stream",
+  "titel": "Stasikomödie",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -1886,11 +1886,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Finale Staffel: Emily muss sich zwischen Karriere, Liebe und ihrem Leben in Paris entscheiden. Mode und Schauplätze inklusive.",
+  "kurz": "Ein junger Stasi-Spitzel soll die Boheme am Prenzlauer Berg ausspähen und findet Gefallen am wilden Leben.",
   "tags": [
-   "Serie",
+   "Film",
    "Komödie",
-   "Drama"
+   "Historie"
   ],
   "quelle": "JustWatch: Neu bei Netflix",
   "url": "https://www.netflix.com/de",
@@ -1898,9 +1898,9 @@
   "thema": "Netflix"
  },
  {
-  "id": "stream-eine-nacht-in-idaho-2",
+  "id": "stream-the-friend",
   "rubrik": "stream",
-  "titel": "Eine Nacht in Idaho: Die College-Morde (Staffel 2)",
+  "titel": "The Friend",
   "ort": "Amazon Prime",
   "adresse": "",
   "datum": "",
@@ -1908,11 +1908,11 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "True-Crime-Dokuserie über den Mord an vier Studierenden in Idaho, zweite Staffel ab 28. Dezember.",
+  "kurz": "Eine New Yorker Autorin erbt nach dem Tod ihres Freundes dessen riesige Dogge. Mit Naomi Watts und Bill Murray, neu ab 28. Dezember.",
   "tags": [
-   "Serie",
-   "Doku",
-   "Krimi"
+   "Film",
+   "Drama",
+   "Komödie"
   ],
   "quelle": "Serienjunkies: Prime Video im Dezember 2026",
   "url": "https://www.primevideo.com",
