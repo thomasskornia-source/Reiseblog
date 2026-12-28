@@ -976,5 +976,14 @@
   "info": "Neuheiten-Liste (Quelle für Stream-Tipps)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-kino-prime-dez3",
+  "rubrik": "stream",
+  "name": "kino.de: Prime Video Dezember 2026 (Tagesliste)",
+  "url": "https://www.kino.de/streaming/neu-auf-amazon-prime-filme-und-serien-im-dezember-2026--01MA4MA0J0Q2R6S385HZ2ME2BT",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
