@@ -1,4 +1,5 @@
 Feed: 15 Videos
+   IooYW6moQBQ 2026-12-28 None Min #160: Gold-Puts verkaufen 2027: So handle ich Rohstoffoptionen
    wuKjTFVxwf0 2026-12-27 None Min Mein Wunschzettel für 2027: Auf diese 5 Aktien will ich Puts verkaufen
    8c0Uf516vqs 2026-12-27 None Min Unglücklich im Job? Change it, leave it, love it
    A-9EvMfccjw 2026-12-24 None Min +625% und -$4.000: Unsere besten und schlechtesten Trades 2026
@@ -6,10 +7,7 @@ Feed: 15 Videos
    fKsgE-pFzIM 2026-12-22 None Min S&P 500 oder Nasdaq Sparplan? Fast egal
    3pBIrBDlO2Q 2026-12-21 None Min #159: Alle Jahre wieder: Kann man vom Optionshandel leben?
    zc0Vv5m8JJs 2026-12-20 None Min Calendar Spread: Warum wir hier bewusst keinen Stop setzen
-   MMDxr7wM-rg 2026-12-18 None Min MicroStrategy: Wer zahlt für die Vorzugsaktie?
-Werte aus: wuKjTFVxwf0 Mein Wunschzettel für 2027: Auf diese 5 Aktien will ich Puts verkaufen 2026-12-27
-  3 Regeln, 2 Indikatoren (37601 Tokens)
-Werte aus: 8c0Uf516vqs Unglücklich im Job? Change it, leave it, love it 2026-12-27
+Werte aus: IooYW6moQBQ #160: Gold-Puts verkaufen 2027: So handle ich Rohstoffoptionen 2026-12-28
 gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -34,4 +32,32 @@ gemini-3.7-flash: HTTP 503 {
   }
 }
 
-  kein Optionen-/Marktinhalt, übersprungen
+gemini-3.7-flash: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "s
