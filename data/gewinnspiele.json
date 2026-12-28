@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "eintraege": [
   {
    "id": "autobild-markencheck-2027",
@@ -48,19 +48,6 @@
    "neu": "2026-11-29"
   },
   {
-   "id": "advent-holidaycheck",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Malediven-Reise, Bergurlaub und Mietwagen-Gutscheine",
-   "veranstalter": "HolidayCheck",
-   "wert": 5000,
-   "start": "2026-12-01",
-   "bis": "2026-12-27",
-   "url": "https://www.holidaycheck.de/adventskalender",
-   "hinweis": "27 Türchen.",
-   "neu": "2026-11-29"
-  },
-  {
    "id": "promobil-frankia-lesertest",
    "art": "reise",
    "titel": "2 Wochen im Frankia-Premium-Wohnmobil inkl. Woche Campingplatz Čikat (Kroatien)",
@@ -95,19 +82,6 @@
    "bis": "2026-12-31",
    "url": "https://www.alternate.de/adventskalender",
    "hinweis": "31 Türchen. Formular mit Name, Adresse, Geburtsdatum, E-Mail, kein Konto.",
-   "neu": "2026-12-04"
-  },
-  {
-   "id": "advent-sz",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Reisen, Technik und tägliche Preise (SZ-Adventsquiz)",
-   "veranstalter": "Süddeutsche Zeitung",
-   "wert": 5000,
-   "start": "2026-12-01",
-   "bis": "2026-12-27",
-   "url": "https://adventskalender.sueddeutsche.de/",
-   "hinweis": "Einmal auf SZ.de registrieren, täglich 3 Quizfragen. Wer alle 24 löst, kommt in den Hauptpreis-Topf (bis 27.12., 10 Uhr).",
    "neu": "2026-12-04"
   },
   {
@@ -180,17 +154,6 @@
    "url": "https://de.eoft.eu/en/wikinger",
    "hinweis": "Bewerbung mit Jury, 5 Plätze; Kandidaten der Vorauswahl schicken Video/Fotos. Flüge, Transfers, Unterkunft, Verpflegung inklusive. Wert nicht angegeben (geschätzt). Kein Kauf nötig, Wanderkondition Stufe 2–3.",
    "neu": "2026-12-12"
-  },
-  {
-   "id": "ferrero-rewe-troc",
-   "art": "auto",
-   "titel": "VW T-Roc R-Line 1.5 + 6.500 Schokopakete",
-   "veranstalter": "Ferrero und REWE",
-   "wert": 35000,
-   "bis": "2026-12-27",
-   "url": "https://www.doppelte-freude-rewe.de/",
-   "hinweis": "Nur E-Mail-Adresse (bestätigen), dann tägliches Klickspiel; einmal pro Tag, ab 18, Wohnsitz Deutschland. Kein Kauf nötig. Wert geschätzt.",
-   "neu": "2026-12-13"
   },
   {
    "id": "wicklein-nuernberg",
@@ -369,6 +332,120 @@
    "url": "https://www.bmw.de/de/mehr-bmw/landingpage/bmw-basketball-special-2026.html",
    "hinweis": "Nutzung für 6 Monate inkl. Versicherung und 12.000 km (Nutzungsvertrag), kein Eigentum; volljährig, Wohnsitz in Deutschland, Führerschein Klasse B",
    "neu": "2026-12-27"
+  },
+  {
+   "id": "hyundai-ioniq3",
+   "art": "auto",
+   "titel": "Hyundai IONIQ 3 für 6 Monate",
+   "veranstalter": "Hyundai",
+   "wert": 2000,
+   "bis": "2027-01-11",
+   "url": "https://www.hyundai.com/de/de/hyundai-welt/sponsoring-und-events/fussball-sponsoring/ioniq-3-gewinnspiel.html",
+   "hinweis": "Nutzung für 6 Monate inkl. Versicherung und Wartung, kein Eigentum; Strom zahlt man selbst. Übergabe durch Robin Koch (Eintracht Frankfurt). Name, E-Mail, PLZ und Ort; ab 18, Führerschein Klasse B. Wert geschätzt.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "meinschiff-rainbow-2027",
+   "art": "reise",
+   "titel": "5 Nächte Rainbow Cruise auf der Mein Schiff 2 für 2 (Balkonkabine, ab/bis Palma)",
+   "veranstalter": "TUI Cruises",
+   "wert": 2000,
+   "bis": "2026-12-31",
+   "url": "https://www.meinschiff.com/de/gewinnspiel-rainbow-festival-2026",
+   "hinweis": "Reise 28.09.–03.10.2027, Anreise nach Verfügbarkeit inklusive. Name und E-Mail; Teilnahme nur mit Newsletter-Anmeldung (widerrufbar). Ab 18, kein Kauf nötig. Wert geschätzt.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "zuhausewohnen-viva-flusskreuzfahrt",
+   "art": "reise",
+   "titel": "4 Nächte Wellness-Flusskreuzfahrt auf der VIVA ONE für 2 (995 € p. P.)",
+   "veranstalter": "zuhause wohnen / VIVA Cruises",
+   "wert": 1990,
+   "bis": "2027-02-04",
+   "url": "https://zuhausewohnen.de/gewinnspiele/gewinnspiel-wellness-flusskreuzfahrt-mit-viva-cruises",
+   "hinweis": "Ab/bis Düsseldorf zwischen 20.02. und 28.03.2027, eigene Anreise. Name und E-Mail. Kein Kauf nötig.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "schweizer-kaese-reise",
+   "art": "reise",
+   "titel": "Schweiz-Reise für 2 mit Käserei-Besuch (2 Nächte, Halbpension, Anreise inklusive)",
+   "veranstalter": "Schweizer Käse",
+   "wert": 1000,
+   "bis": "2027-01-15",
+   "url": "https://www.schweizerkaese.de/storyroom/gewinnspiele/danke-schweizer-kaese-2610",
+   "hinweis": "Bei „Konsumenten“ mitmachen: Name, Adresse, E-Mail; Newsletter freiwillig. Dazu 49 Käsekörbe. Wert der Reise geschätzt.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "tvmovie-europapark",
+   "art": "hotel",
+   "titel": "2 Nächte Europa-Park-Erlebnishotel für 4 mit Eintritt Europa-Park und Rulantica",
+   "veranstalter": "TV Movie",
+   "wert": 1650,
+   "bis": "2027-02-04",
+   "url": "https://www.tvmovie.de/gewinnspiele/gewinne-aufenthalt-im-europa-park-erlebnis-resort",
+   "hinweis": "Formular mit E-Mail-Adresse, ab 18, Wohnsitz Deutschland. Anreise nicht inklusive, Termin legt der Reisepartner fest. Kein Kauf nötig.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "tvmovie-lindenwirt",
+   "art": "hotel",
+   "titel": "3 Nächte für 2 im Wellnesshotel Lindenwirt, Bayerischer Wald (3/4-Pension)",
+   "veranstalter": "TV Movie",
+   "wert": 1360,
+   "bis": "2027-01-30",
+   "url": "https://www.tvmovie.de/gewinnspiele/ein-ort-zum-durchatmen-und-krafttanken",
+   "hinweis": "Formular mit E-Mail-Adresse, ab 18, Wohnsitz Deutschland. Anreise nicht inklusive, Termin legt der Reisepartner fest. Kein Kauf nötig.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "tvmovie-ifenblick",
+   "art": "hotel",
+   "titel": "3 Nächte für 2 im Bio-Berghotel Ifenblick, Allgäu (All-inclusive light)",
+   "veranstalter": "TV Movie",
+   "wert": 1350,
+   "bis": "2027-02-03",
+   "url": "https://www.tvmovie.de/gewinnspiele/eine-auszeit-im-allgau",
+   "hinweis": "Formular mit E-Mail-Adresse, ab 18, Wohnsitz Deutschland. Anreise nicht inklusive, Termin legt der Reisepartner fest. Kein Kauf nötig.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "bio-seehotel-chalet",
+   "art": "hotel",
+   "titel": "3 Nächte für 2 im Bio-Seehotel Chalet am Zeulenrodaer Meer (Thüringen)",
+   "veranstalter": "Bio-Seehotel Chalets",
+   "wert": 500,
+   "bis": "2027-03-07",
+   "url": "https://www.urlaub-tipps.reise/gewinnspiele/bio-seehotel-chalets-12-26/",
+   "frage": "Wie viele Bio-Seehotel Chalets stehen am Zeulenrodaer Meer?",
+   "loesung": "21",
+   "hinweis": "Barrierefreies Chalet mit Seeblick, Gutschein 3 Jahre gültig. Frage und Kontaktdaten; Newsletter freiwillig, ab 18, Wohnsitz Deutschland. Wert geschätzt.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "goebel-rodenberg-familie",
+   "art": "hotel",
+   "titel": "2 Nächte mit Frühstück für 2 Erwachsene + bis zu 3 Kinder in Göbel’s Hotel Rodenberg",
+   "veranstalter": "Göbel Hotels",
+   "wert": 400,
+   "bis": "2027-03-07",
+   "url": "https://www.urlaub-tipps.reise/gewinnspiele/goebel-hotels-12-26/",
+   "frage": "Wie heißt das Maskottchen der familienfreundlichen Göbel Hotels?",
+   "loesung": "Göbi",
+   "hinweis": "Rotenburg a. d. Fulda, einlösbar bis 30.04.2028. Frage und Kontaktdaten; Newsletter freiwillig, ab 18, Wohnsitz Deutschland. Wert geschätzt.",
+   "neu": "2026-12-28"
+  },
+  {
+   "id": "interliving-10000",
+   "art": "geld",
+   "titel": "Einkaufsgutschein über 10.000 € + monatlich 1.000-€-Gutscheine",
+   "veranstalter": "Interliving",
+   "wert": 10000,
+   "bis": "2027-05-28",
+   "url": "https://www.interliving.com/gewinnspiel",
+   "hinweis": "Möbelgutscheine, kein Bargeld. Einmal registrieren, nimmt an allen weiteren Monatsziehungen teil. Ab 18, Wohnsitz DE/AT/CH. Newsletter freiwillig, kein Kauf nötig.",
+   "neu": "2026-12-28"
   }
  ]
 }
