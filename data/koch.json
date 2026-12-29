@@ -1,8 +1,92 @@
 {
  "beitraege": [
   {
+   "id": "sIF6Vj4JTXE",
+   "titel": "Trump & Taiwan: Grünes Licht für China?",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T14:47:35+00:00",
+   "art": "opening",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Geopolitische Verunsicherung an der Wall Street durch Äußerungen von Donald Trump zum Status Taiwans.",
+   "gesamtstimmung": "Trumps Rhetorik bezüglich Taiwans Zugehörigkeit zu China sorgt für spürbare Nervosität an der Wall Street. Historische Parallelen wecken Sorgen vor fatalen geopolitischen Fehlinterpretationen durch Peking.",
+   "begruendung": "Koch verweist auf die Beunruhigung an den US-Märkten angesichts möglicher Signale an China. Der gezogene Vergleich zum Vorfeld des Koreakriegs unterstreicht das geopolitische Risiko für Märkte und globale Halbleiterketten.",
+   "indikatoren": [
+    {
+     "kategorie": "Geopolitik",
+     "name": "Geopolitische Spannungen (Taiwan & China)",
+     "lage": "Trumps Äußerungen stellen Taiwans Schutz infrage",
+     "pfeil": "runter",
+     "rolle": "Taiwan ist das weltweite Zentrum der Chipproduktion, weshalb jede Unsicherheit die Märkte belastet."
+    },
+    {
+     "kategorie": "Politik & Zölle",
+     "name": "US-Außen- und Geopolitik unter Trump",
+     "lage": "Potenziell missverständliche Signale Richtung Peking",
+     "pfeil": "runter",
+     "rolle": "Unklare Verteidigungslinien bergen das Risiko geopolitischer Fehlkalkulationen."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Nervosität und Verunsicherung an der Wall Street",
+     "pfeil": "runter",
+     "rolle": "Unerwartete geopolitische Signale dämpfen die Risikobereitschaft der Anleger."
+    }
+   ],
+   "zitate": [
+    "da schlucken dann doch einige [...] ganz sicher auch an der Wall Street",
+    "diese Rhetorik, die hat Xi sicherlich ganz gerne gehört"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 7564
+  },
+  {
+   "id": "adYhvxlqHnE",
+   "titel": "S&P 500: Ein einziger Wochentag rettet das Börsenjahr!",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T03:03:38+00:00",
+   "art": "opening",
+   "score": 15,
+   "pfeil": "hoch",
+   "thema": "Statistische Analyse des ungewöhnlich starken Montagseffekts im S&P 500 im laufenden Börsenjahr.",
+   "gesamtstimmung": "Markus Koch stellt eine statistische Besonderheit von Bespoke Investment vor, wonach der S&P 500 ohne die Montagsgewinne im Jahresverlauf im Minus läge. Die Einordnung erfolgt gelassen und mit einem Augenzwinkern als interessantes Markt-Schmankerl ohne fundamentale Trendwende.",
+   "begruendung": "Der Beitrag bewertet ein rein statistisches Phänomen der Tagesrenditen, das die bisherige Gesamtjahresperformance stützt. Da der aktuelle Montag zwar schwächer notiert, die Gesamttendenz des Jahres aber positiv bleibt, ergibt sich eine leicht positive, weitgehend neutrale Grundhaltung.",
+   "indikatoren": [
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Wochentagseffekte (Montagsrenditen)",
+     "lage": "überdurchschnittlich stark mit rund +0,28 % Kursgewinn im Schnitt",
+     "pfeil": "hoch",
+     "rolle": "Die Montage haben die gesamte Jahresperformance des S&P 500 im Wesentlichen getragen."
+    },
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "S&P 500 Jahresperformance",
+     "lage": "rund 8 Prozent im Plus seit Jahresbeginn",
+     "pfeil": "hoch",
+     "rolle": "Dient als Benchmark für die Stärke des Gesamtmarktes im laufenden Jahr."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Tagesstimmung an der Wall Street",
+     "lage": "aktueller Montag im Minus",
+     "pfeil": "seitwaerts",
+     "rolle": "Zeigt, dass kurzfristige Rücksetzer den übergeordneten statistischen Trend nicht sofort aufheben."
+    }
+   ],
+   "zitate": [
+    "Ohne die Montage würde der Index [...] etwa fünf Prozent im Minus liegen.",
+    "Nicht, dass die Statistik jetzt euer Leben verändern wird"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-flash-latest",
+   "tokens": 7615
+  },
+  {
    "id": "yR7-VPsPXN8",
-   "titel": "Closing über Tagestief | VIX kühlt ab | Chipaktien zumeist schwächer (Stream ab 22:20 Uhr)",
+   "titel": "Trump: Die Fed ist der Feind! Wall Street kämpft sich zurück.",
    "datum": "2026-12-28",
    "zeit": "2026-12-28T21:46:47+00:00",
    "art": "closing",
@@ -6160,9 +6244,11 @@
   "A5mvs1NeTmQ",
   "iRyn4-TeO6Q",
   "yR7-VPsPXN8",
-  "Bl0xNU32GV8"
+  "Bl0xNU32GV8",
+  "sIF6Vj4JTXE",
+  "adYhvxlqHnE"
  ],
- "stand": "2026-12-28T23:57Z",
+ "stand": "2026-12-29T21:33Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
