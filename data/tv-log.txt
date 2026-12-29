@@ -3,6 +3,6 @@ Quelle ok 7000 Zeichen mit 20:15 https://www.tv-programmheute.de/
 Quelle ok 7000 Zeichen mit 20:15 https://www.hoerzu.de/tv-programm/jetzt/
 Quelle fehlt https://www.tv.de/programm/ HTTP Error 403: Forbidden
 Quelle ok 7000 Zeichen mit 20:15 https://programm.ard.de/TV/Programm/Alle-Sender/
-Quelle ok 2813 Zeichen mit 20:15 https://www.ndr.de/fernsehen/programm/index.html
-1 Sendungen für heute
-Sender heute: ['NDR'] | fehlend: ['3sat', 'ARTE', 'BR', 'Das Erste', 'SWR', 'WDR', 'ZDF', 'hr']
+Quelle ok 2850 Zeichen mit 20:15 https://www.ndr.de/fernsehen/programm/index.html
+10 Sendungen für heute
+Sender heute: ['ARTE', 'Das Erste', 'NDR', 'ZDF'] | fehlend: ['3sat', 'BR', 'SWR', 'WDR', 'hr']

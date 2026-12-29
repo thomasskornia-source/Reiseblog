@@ -1918,6 +1918,126 @@
   "thema": "Netflix"
  },
  {
+  "id": "tv-0a067b0e3a",
+  "rubrik": "tv",
+  "titel": "Schön gespritzt? Botox für alle",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über den Trend zu Botox und Schönheitsbehandlungen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-5dca5c8a73",
+  "rubrik": "tv",
+  "titel": "Flow",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Filmprogramm auf ARTE. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-282f3f3cec",
+  "rubrik": "tv",
+  "titel": "Weihnachten der Tiere",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:35",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielfilm am späteren Abend. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-48eb3c17dd",
+  "rubrik": "tv",
+  "titel": "Wissen vor acht - Natur",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurzes Wissensmagazin rund um Naturthemen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-6a3558b5e9",
+  "rubrik": "tv",
+  "titel": "Harter Brocken: Die Entführung",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Spieldauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-3f882248c2",
+  "rubrik": "tv",
+  "titel": "Der Nachname",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Komödie. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
+ },
+ {
   "id": "tv-b8b042f846",
   "rubrik": "tv",
   "titel": "Hätten Sie's gewusst? - 75 Jahre Fernsehquiz",
@@ -1928,7 +2048,7 @@
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Quizshow zum 75-jährigen Jubiläum des Fernsehquiz mit einer Sendedauer von zwei Stunden. Programm kann sich ändern.",
+  "kurz": "Große Quizshow anlässlich des 75-jährigen Jubiläums des Fernsehquiz, Dauer 120 Minuten. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
@@ -1936,5 +2056,65 @@
   "url": "https://www.ndr.de/fernsehen/",
   "stand": "2026-12-29",
   "thema": "NDR"
+ },
+ {
+  "id": "tv-086012348d",
+  "rubrik": "tv",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Drama mit einer Episodenzuglänge von 45 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-29",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-b982faa97e",
+  "rubrik": "tv",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:00",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Fortsetzung des Dramas. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-29",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-c00fd3dca6",
+  "rubrik": "tv",
+  "titel": "Die falsche Tochter",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Weitere Episode der Dramaserie. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-29",
+  "thema": "ZDF"
  }
 ]
