@@ -1,6 +1,127 @@
 {
  "beitraege": [
   {
+   "id": "9cQtFyxW9NA",
+   "titel": "Gold im Minus: Verkaufen startet die Jahresfrist neu",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T13:00:20+00:00",
+   "thema": "Steuerliche Überlegungen und Zeithorizonte beim Schließen oder Halten von Positionen in physischem Gold bei Verlusten oder Gewinnen.",
+   "marktlage": "",
+   "regeln": [
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Physisches Gold mit Gewinn mindestens ein Jahr lang halten, um den Verkauf steuerfrei zu vereinnahmen.",
+     "zahl": "1 Jahr",
+     "begruendung": "Vor Ablauf der Einjahresfrist unterliegen Gewinne nach Ausschöpfung des geringen Freibetrags der Einkommensteuer.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Verluste aus physischem Gold vor Ablauf des ersten Jahres realisieren, wenn ein steuerlicher Verlust in der Anlage SO geltend gemacht werden soll.",
+     "zahl": "1 Jahr",
+     "begruendung": "Nur innerhalb der Spekulationsfrist von einem Jahr können Verluste steuerlich festgesetzt und verrechnet werden.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "COT-Daten",
+     "art": "Datenquelle",
+     "wozu": "Wird genutzt, um Rohstoffbewegungen wie bei Gold einzuschätzen und das Timing abzustimmen.",
+     "lage": ""
+    }
+   ],
+   "quellen": [],
+   "zitate": [
+    "kann man es ein bisschen mit COT-Daten einstellen"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 7113
+  },
+  {
+   "id": "IooYW6moQBQ",
+   "titel": "#160: Gold-Puts verkaufen 2027: So handle ich Rohstoffoptionen",
+   "datum": "2026-12-28",
+   "zeit": "2026-12-28T11:00:07+00:00",
+   "thema": "Vorstellung verschiedener Instrumente zum Handeln und Absichern von Gold sowie deren steuerliche Behandlung und Stillhalter-Möglichkeiten.",
+   "marktlage": "Nach vorherigen starken Aufwärts- und Abwärtsbewegungen könnte Gold für längerfristige Long-Trades wieder attraktiv sein.",
+   "regeln": [
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Physisches Gold sowie ETCs mit Auslieferungsanspruch (wie Xetra-Gold oder Euwax Gold II) privat mindestens ein Jahr halten.",
+     "zahl": "1 Jahr",
+     "begruendung": "Nach Ablauf der einjährigen Spekulationsfrist nach § 23 EStG sind die realisierten Kursgewinne im Privatvermögen steuerfrei.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "Beim US-amerikanischen GLD-ETF im Privatvermögen nicht mit einer Steuerfreiheit nach einem Jahr kalkulieren.",
+     "zahl": "100.000 Anteile",
+     "begruendung": "Der physische Auslieferungsanspruch greift erst ab extrem hohen Stückzahlen und es fehlen entsprechende Gerichtsurteile für Steuerfreiheit.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Positionsgröße & Risiko",
+     "regel": "Für kleinere Konten den Micro-Gold-Future (MGC) anstelle des Standard-Gold-Futures (GC) handeln.",
+     "zahl": "10 Unzen",
+     "begruendung": "Der Micro-Future hat mit 10 Unzen Multiplikator einen deutlich geringeren Kontraktwert als der Standard-Future mit 100 Unzen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Rollen & Reparatur",
+     "regel": "Gold-Futures bei längeren Haltedauern rechtzeitig vor dem Last Trading Day in den Folgemonat rollen.",
+     "zahl": "",
+     "begruendung": "Futures haben ein Verfallsdatum und müssen aktiv verlängert werden, um physische Andienungen oder Zwangsschließungen zu vermeiden.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Steuern & Broker",
+     "regel": "In einer GmbH bevorzugt Goldminenaktien anstelle von physischem Gold oder Futures für Kursgewinne nutzen.",
+     "zahl": "ca. 1,5 %",
+     "begruendung": "Gewinne aus Aktienverkäufen sind in der vermögensverwaltenden GmbH zu 95 % steuerbefreit, während Termingeschäfte und Rohstoffe voll besteuert werden.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Titelauswahl",
+     "regel": "Für Stillhalter-Strategien auf Gold bevorzugt hochliquide Instrumente wie GLD oder GDX mit Optionen nutzen.",
+     "zahl": "",
+     "begruendung": "Diese Produkte bieten enge Spreads und liquide Optionsketten für Cash-Secured Puts und Covered Calls.",
+     "art": "gewohnheit"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "GVZ",
+     "art": "Index",
+     "wozu": "Misst die 30-Tage-implizite Volatilität von Gold über die Optionen des GLD-ETFs.",
+     "lage": ""
+    },
+    {
+     "name": "COT-Daten",
+     "art": "Datenquelle",
+     "wozu": "Wird zur Ermittlung der Marktstimmung und der Himmelsrichtung von Rohstoffen wie Gold herangezogen.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Trader Workstation (TWS)",
+     "wozu": "Handelsplattform für ETCs, Aktien, Optionen und Futures auf Gold."
+    },
+    {
+     "name": "CapTrader",
+     "wozu": "Broker und Sponsor des Podcasts für die Abwicklung der Trades."
+    }
+   ],
+   "zitate": [
+    "Multiplikator ist mal 100"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.7-flash",
+   "tokens": 139913
+  },
+  {
    "id": "wuKjTFVxwf0",
    "titel": "Mein Wunschzettel für 2027: Auf diese 5 Aktien will ich Puts verkaufen",
    "datum": "2026-12-27",
@@ -2751,7 +2872,9 @@
   "3pBIrBDlO2Q",
   "A-9EvMfccjw",
   "wuKjTFVxwf0",
-  "8c0Uf516vqs"
+  "8c0Uf516vqs",
+  "IooYW6moQBQ",
+  "9cQtFyxW9NA"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2768,5 +2891,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-27T12:05Z"
+ "stand": "2026-12-29T13:50Z"
 }
