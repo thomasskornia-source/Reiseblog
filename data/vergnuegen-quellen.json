@@ -985,5 +985,14 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-news-zdf-dez",
+  "rubrik": "stream",
+  "name": "news.de: Neue Serien in der ZDF Mediathek (Dezember 2026)",
+  "url": "https://www.news.de/film/859134631/zdf-mediathek-neue-serien-ab-heute-neuheiten-im-dezember-2026/1/",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
