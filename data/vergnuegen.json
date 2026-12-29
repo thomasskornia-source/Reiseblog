@@ -1918,86 +1918,6 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-5dca5c8a73",
-  "rubrik": "tv",
-  "titel": "Flow",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Filmprogramm auf ARTE. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-29",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-0a067b0e3a",
-  "rubrik": "tv",
-  "titel": "Schön gespritzt? Botox für alle",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "19:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über den Trend zu Botox und Schönheitsbehandlungen. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-29",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-282f3f3cec",
-  "rubrik": "tv",
-  "titel": "Weihnachten der Tiere",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "21:35",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Spielfilm am späteren Abend. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-29",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-6a3558b5e9",
-  "rubrik": "tv",
-  "titel": "Harter Brocken: Die Entführung",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-29",
-  "thema": "Das Erste"
- },
- {
   "id": "tv-3f882248c2",
   "rubrik": "tv",
   "titel": "Der Nachname",
@@ -2016,26 +1936,6 @@
   "url": "https://www.daserste.de/",
   "stand": "2026-12-29",
   "thema": "Das Erste"
- },
- {
-  "id": "tv-b8b042f846",
-  "rubrik": "tv",
-  "titel": "Hätten Sie's gewusst? - 75 Jahre Fernsehquiz",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokumentation über 75 Jahre Geschichte des Fernsehquiz mit einer Sendedauer von zwei Stunden. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-29",
-  "thema": "NDR"
  },
  {
   "id": "tv-086012348d",
@@ -2096,5 +1996,105 @@
   "url": "https://www.zdf.de/",
   "stand": "2026-12-29",
   "thema": "ZDF"
+ },
+ {
+  "id": "tv-5dca5c8a73",
+  "rubrik": "tv",
+  "titel": "Flow",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Filmprogramm auf ARTE. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-6a3558b5e9",
+  "rubrik": "tv",
+  "titel": "Harter Brocken: Die Entführung",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-b8b042f846",
+  "rubrik": "tv",
+  "titel": "Hätten Sie's gewusst? - 75 Jahre Fernsehquiz",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über 75 Jahre Geschichte des Fernsehquiz mit einer Sendedauer von zwei Stunden. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-29",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-0a067b0e3a",
+  "rubrik": "tv",
+  "titel": "Schön gespritzt? Botox für alle",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über den Trend zu Botox und Schönheitsbehandlungen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-282f3f3cec",
+  "rubrik": "tv",
+  "titel": "Weihnachten der Tiere",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:35",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielfilm am späteren Abend. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
  }
 ]
