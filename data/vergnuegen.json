@@ -1700,50 +1700,6 @@
   "stand": "2026-10-18"
  },
  {
-  "id": "stream-on-swift-horses",
-  "rubrik": "stream",
-  "titel": "On Swift Horses",
-  "ort": "Amazon Prime",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kalifornien, 1950er: Eine frisch Verheiratete wettet heimlich auf Pferde und verliert ihr Herz an die Falschen. Neu ab 29. Dezember.",
-  "tags": [
-   "Film",
-   "Drama",
-   "Historie"
-  ],
-  "quelle": "Serienjunkies: Prime Video im Dezember 2026",
-  "url": "https://www.primevideo.com",
-  "stand": "2026-12-29",
-  "thema": "Amazon Prime"
- },
- {
-  "id": "stream-top-gun-maverick",
-  "rubrik": "stream",
-  "titel": "Top Gun: Maverick",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Nach über 30 Jahren bildet Maverick junge Kampfpiloten für einen fast unmöglichen Einsatz aus. Tom Cruise, laut und schnell.",
-  "tags": [
-   "Film",
-   "Action",
-   "Abenteuer"
-  ],
-  "quelle": "JustWatch: Neu bei Netflix",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-29",
-  "thema": "Netflix"
- },
- {
   "id": "stream-der-hauptmann-von-koepenick",
   "rubrik": "stream",
   "titel": "Der Hauptmann von Köpenick",
@@ -1766,28 +1722,6 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-santosh",
-  "rubrik": "stream",
-  "titel": "Santosh",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine indische Witwe übernimmt den Polizeiposten ihres Mannes und ermittelt nach dem Mord an einem Mädchen. Bis 10. März.",
-  "tags": [
-   "Film",
-   "Krimi",
-   "Drama"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-29",
-  "thema": "ZDF Mediathek"
- },
- {
   "id": "stream-die-moellner-briefe",
   "rubrik": "stream",
   "titel": "Die Möllner Briefe",
@@ -1808,70 +1742,6 @@
   "url": "https://www.3sat.de/mediathek",
   "stand": "2026-12-29",
   "thema": "3sat Mediathek"
- },
- {
-  "id": "stream-mix-tape",
-  "rubrik": "stream",
-  "titel": "Mix Tape",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zwei Jugendlieben aus Sheffield finden nach über 20 Jahren über alte Songs wieder zueinander. Bis 14. Juni.",
-  "tags": [
-   "Serie",
-   "Drama"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-29",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-schnee",
-  "rubrik": "stream",
-  "titel": "Schnee",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Eine Ärztin zieht mit Familie in ein Südtiroler Bergdorf, wo der schmelzende Gletscher Unheimliches freigibt. Bis 13. November.",
-  "tags": [
-   "Serie",
-   "Thriller",
-   "Drama"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-29",
-  "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-loriot",
-  "rubrik": "stream",
-  "titel": "Loriot",
-  "ort": "ARD Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Die Sketch-Klassiker der 1970er vom grünen Sofa: feine Herrschaften, die an Kleinigkeiten grandios scheitern. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Komödie"
-  ],
-  "quelle": "fernsehserien.de: Neu in der ARD Mediathek",
-  "url": "https://www.ardmediathek.de",
-  "stand": "2026-12-29",
-  "thema": "ARD Mediathek"
  },
  {
   "id": "stream-die-schwarzwaldklinik-3",
@@ -1918,104 +1788,134 @@
   "thema": "Netflix"
  },
  {
-  "id": "tv-0a067b0e3a",
-  "rubrik": "tv",
-  "titel": "Schön gespritzt? Botox für alle",
-  "ort": "ARTE",
+  "id": "stream-loriot",
+  "rubrik": "stream",
+  "titel": "Loriot",
+  "ort": "ARD Mediathek",
   "adresse": "",
-  "datum": "2026-12-29",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "19:40",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Dokumentation über den Trend zu Botox und Schönheitsbehandlungen. Programm kann sich ändern.",
+  "kurz": "Die Sketch-Klassiker der 1970er vom grünen Sofa: feine Herrschaften, die an Kleinigkeiten grandios scheitern. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Doku"
+   "Serie",
+   "Komödie"
   ],
-  "quelle": "hoerzu.de",
+  "quelle": "fernsehserien.de: Neu in der ARD Mediathek",
+  "url": "https://www.ardmediathek.de",
+  "stand": "2026-12-29",
+  "thema": "ARD Mediathek"
+ },
+ {
+  "id": "stream-mix-tape",
+  "rubrik": "stream",
+  "titel": "Mix Tape",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zwei Jugendlieben aus Sheffield finden nach über 20 Jahren über alte Songs wieder zueinander. Bis 14. Juni.",
+  "tags": [
+   "Serie",
+   "Drama"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-29",
-  "thema": "ARTE"
+  "thema": "ARTE Mediathek"
  },
  {
-  "id": "tv-5dca5c8a73",
-  "rubrik": "tv",
-  "titel": "Flow",
-  "ort": "ARTE",
+  "id": "stream-on-swift-horses",
+  "rubrik": "stream",
+  "titel": "On Swift Horses",
+  "ort": "Amazon Prime",
   "adresse": "",
-  "datum": "2026-12-29",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Filmprogramm auf ARTE. Programm kann sich ändern.",
+  "kurz": "Kalifornien, 1950er: Eine frisch Verheiratete wettet heimlich auf Pferde und verliert ihr Herz an die Falschen. Neu ab 29. Dezember.",
   "tags": [
-   "Film"
+   "Film",
+   "Drama",
+   "Historie"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
+  "quelle": "Serienjunkies: Prime Video im Dezember 2026",
+  "url": "https://www.primevideo.com",
   "stand": "2026-12-29",
-  "thema": "ARTE"
+  "thema": "Amazon Prime"
  },
  {
-  "id": "tv-282f3f3cec",
-  "rubrik": "tv",
-  "titel": "Weihnachten der Tiere",
-  "ort": "ARTE",
+  "id": "stream-santosh",
+  "rubrik": "stream",
+  "titel": "Santosh",
+  "ort": "ZDF Mediathek",
   "adresse": "",
-  "datum": "2026-12-29",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "21:35",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Spielfilm am späteren Abend. Programm kann sich ändern.",
+  "kurz": "Eine indische Witwe übernimmt den Polizeiposten ihres Mannes und ermittelt nach dem Mord an einem Mädchen. Bis 10. März.",
   "tags": [
-   "Film"
+   "Film",
+   "Krimi",
+   "Drama"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.zdf.de",
   "stand": "2026-12-29",
-  "thema": "ARTE"
+  "thema": "ZDF Mediathek"
  },
  {
-  "id": "tv-48eb3c17dd",
-  "rubrik": "tv",
-  "titel": "Wissen vor acht - Natur",
-  "ort": "Das Erste",
+  "id": "stream-schnee",
+  "rubrik": "stream",
+  "titel": "Schnee",
+  "ort": "ARD Mediathek",
   "adresse": "",
-  "datum": "2026-12-29",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "19:45",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Kurzes Wissensmagazin rund um Naturthemen. Programm kann sich ändern.",
+  "kurz": "Eine Ärztin zieht mit Familie in ein Südtiroler Bergdorf, wo der schmelzende Gletscher Unheimliches freigibt. Bis 13. November.",
   "tags": [
-   "Doku"
+   "Serie",
+   "Thriller",
+   "Drama"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.ardmediathek.de",
   "stand": "2026-12-29",
-  "thema": "Das Erste"
+  "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-6a3558b5e9",
-  "rubrik": "tv",
-  "titel": "Harter Brocken: Die Entführung",
-  "ort": "Das Erste",
+  "id": "stream-top-gun-maverick",
+  "rubrik": "stream",
+  "titel": "Top Gun: Maverick",
+  "ort": "Netflix",
   "adresse": "",
-  "datum": "2026-12-29",
+  "datum": "",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimi mit einer Spieldauer von 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Nach über 30 Jahren bildet Maverick junge Kampfpiloten für einen fast unmöglichen Einsatz aus. Tom Cruise, laut und schnell.",
   "tags": [
-   "Film"
+   "Film",
+   "Action",
+   "Abenteuer"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
+  "quelle": "JustWatch: Neu bei Netflix",
+  "url": "https://www.netflix.com/de",
   "stand": "2026-12-29",
-  "thema": "Das Erste"
+  "thema": "Netflix"
  },
  {
   "id": "tv-3f882248c2",
@@ -2036,26 +1936,6 @@
   "url": "https://www.daserste.de/",
   "stand": "2026-12-29",
   "thema": "Das Erste"
- },
- {
-  "id": "tv-b8b042f846",
-  "rubrik": "tv",
-  "titel": "Hätten Sie's gewusst? - 75 Jahre Fernsehquiz",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-29",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Große Quizshow anlässlich des 75-jährigen Jubiläums des Fernsehquiz, Dauer 120 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-29",
-  "thema": "NDR"
  },
  {
   "id": "tv-086012348d",
@@ -2116,5 +1996,125 @@
   "url": "https://www.zdf.de/",
   "stand": "2026-12-29",
   "thema": "ZDF"
+ },
+ {
+  "id": "tv-5dca5c8a73",
+  "rubrik": "tv",
+  "titel": "Flow",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Filmprogramm auf ARTE. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-6a3558b5e9",
+  "rubrik": "tv",
+  "titel": "Harter Brocken: Die Entführung",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Spieldauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-b8b042f846",
+  "rubrik": "tv",
+  "titel": "Hätten Sie's gewusst? - 75 Jahre Fernsehquiz",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Große Quizshow anlässlich des 75-jährigen Jubiläums des Fernsehquiz, Dauer 120 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-29",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-0a067b0e3a",
+  "rubrik": "tv",
+  "titel": "Schön gespritzt? Botox für alle",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentation über den Trend zu Botox und Schönheitsbehandlungen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-282f3f3cec",
+  "rubrik": "tv",
+  "titel": "Weihnachten der Tiere",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "21:35",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielfilm am späteren Abend. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-29",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-48eb3c17dd",
+  "rubrik": "tv",
+  "titel": "Wissen vor acht - Natur",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-29",
+  "datum_bis": "",
+  "zeit": "19:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Kurzes Wissensmagazin rund um Naturthemen. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-29",
+  "thema": "Das Erste"
  }
 ]
