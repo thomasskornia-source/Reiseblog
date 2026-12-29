@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "eintraege": [
   {
    "id": "autobild-markencheck-2027",
@@ -118,19 +118,6 @@
    "url": "https://tourispo.de/gewinnspiel/skiurlaub-im-ski-juwel-alpbachtal-wildschoenau.htm",
    "frage": "Drei Quizfragen zum Skigebiet (Pistenkilometer, Nachtskilauf, höchster Aussichtspunkt)",
    "hinweis": "Name, Adresse, E-Mail, Land. Newsletter freiwillig. Wert vom Veranstalter nicht genannt (grob geschätzt). Kein Kauf nötig.",
-   "neu": "2026-12-05"
-  },
-  {
-   "id": "advent-rewe-reisen",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "Reiseangebote + Chance auf 1.000 € Reisegutschein",
-   "veranstalter": "REWE Reisen",
-   "wert": 1000,
-   "start": "2026-12-01",
-   "bis": "2026-12-28",
-   "url": "https://www.rewe-reisen.de/adventskalender",
-   "hinweis": "28 Türchen, meist Rabatte; Gewinnspiele hinter einzelnen Türchen (laut Seite v. a. 3, 6, 10, 24). Bedingungen beim jeweiligen Türchen prüfen.",
    "neu": "2026-12-05"
   },
   {
@@ -446,6 +433,143 @@
    "url": "https://www.interliving.com/gewinnspiel",
    "hinweis": "Möbelgutscheine, kein Bargeld. Einmal registrieren, nimmt an allen weiteren Monatsziehungen teil. Ab 18, Wohnsitz DE/AT/CH. Newsletter freiwillig, kein Kauf nötig.",
    "neu": "2026-12-28"
+  },
+  {
+   "id": "caravaning-forster-wohnmobil",
+   "art": "auto",
+   "titel": "Wohnmobil Forster T 699 EB (über 69.580 €)",
+   "veranstalter": "Caravaning Informations GmbH",
+   "wert": 69580,
+   "bis": "2027-09-05",
+   "url": "https://www.caravaning.info/das-ist-caravaning/gewinnspiele/caravaning-gewinnspiel",
+   "frage": "Welches Gericht wird im Video von den Freunden zubereitet und gegessen?",
+   "hinweis": "Video bis zum Ende ansehen, Frage beantworten, Formular ausfüllen. Ab 18, Wohnsitz Deutschland, Newsletter freiwillig. Zulassung, Steuer, Versicherung und Überführung zahlt der Gewinner.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "katlenburger-berge-meer",
+   "art": "reise",
+   "titel": "Reisegutschein über 5.000 € von Berge & Meer",
+   "veranstalter": "Katlenburger Kellerei",
+   "wert": 5000,
+   "bis": "2027-02-01",
+   "url": "https://katlenburger.de/glueh-dich-in-den-urlaub/",
+   "hinweis": "Formular mit Name, Geburtsdatum, E-Mail und Lieblings-Glühwein. Ab 18, Wohnsitz Deutschland. Gutschein gültig bis 31.12.2030.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "wetteronline-winter",
+   "art": "reise",
+   "titel": "3 alltours-Reisegutscheine über je 5.000 € + 6 iPhones",
+   "veranstalter": "WetterOnline",
+   "wert": 5000,
+   "bis": "2027-02-28",
+   "url": "https://www.wetteronline.de/wetterticker/filmreife-momente-gesucht-mach-mit-beim-wintergewinnspiel--6c64021b-b8d9-4c45-9eb8-44676bd46621",
+   "hinweis": "App nötig: Wintermoment in der WetterOnline-App filmen und einsenden. Jedes Video zählt als Teilnahme. Ab 18, Wohnsitz Deutschland, kein Kauf nötig.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "ski-kanada-heliski",
+   "art": "reise",
+   "titel": "1 Woche Heliskiing in British Columbia + KLM-Flugticket + 500-€-Reisegutschein",
+   "veranstalter": "Ski Kanada",
+   "wert": 8000,
+   "bis": "2027-04-15",
+   "url": "https://www.ski-kanada.net/gewinnspiel-traumreise-kanada",
+   "frage": "Wo in British Columbia liegt White Wilderness Heliskiing?",
+   "loesung": "Nördlich von Vancouver",
+   "hinweis": "Drei getrennte Preise, Heliski-Woche für 1 Person. Name und E-Mail, Newsletter freiwillig. Wert geschätzt.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "skagen-ferienhaus",
+   "art": "reise",
+   "titel": "Ferienhaus-Gutschein über 5.000 DKK (ca. 670 €) für Skagen",
+   "veranstalter": "Visit Vendsyssel (Dänemark)",
+   "wert": 670,
+   "bis": "2027-01-10",
+   "url": "https://visitvendsyssel.dk/de/vinterbader-spil/",
+   "hinweis": "Vier kurze Auswahlfragen zur Winterwoche, die Antworten beeinflussen die Chance nicht. Seite auf Deutsch.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "ostsee-winterauszeit",
+   "art": "reise",
+   "titel": "500-€-Gutschein für eine Winterauszeit an der Ostsee (Kraushaar Ferienwohnungen)",
+   "veranstalter": "Ostsee-Holstein-Tourismus",
+   "wert": 500,
+   "bis": "2027-02-28",
+   "url": "https://wintermagazin.ostsee-sh.de/de/2026-2027/gewinnspiel",
+   "hinweis": "Kurze Bewertung des Wintermagazins und Kontaktdaten. Ab 18, Wohnsitz Deutschland. Formular erscheint erst nach der Cookie-Auswahl.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "schoenerlesen-familienurlaub",
+   "art": "reise",
+   "titel": "5 Nächte Familienurlaub auf dem Ferienhof Waldblick im Fränkischen Seenland",
+   "veranstalter": "schönerlesen",
+   "wert": 600,
+   "bis": "2027-02-15",
+   "url": "https://www.schoenerlesen.de/gewinnspiel/",
+   "hinweis": "Kreuzworträtsel (PDF auf der Seite) lösen, Lösungssatz an gewinnspiel@schoenerlesen.de. Für 2 Erwachsene + 2 Kinder bis 14, nicht in Hochsaison und an Feiertagen. Ab 18. Wert geschätzt.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "foodandtravel-schindelbruch",
+   "art": "hotel",
+   "titel": "3 Nächte für 2 im Naturresort & Spa Schindelbruch (Harz) mit Gourmet-Abendessen",
+   "veranstalter": "Food and Travel",
+   "wert": 900,
+   "bis": "2026-12-31",
+   "url": "https://www.foodandtravelgermany.de/gewinnspiele/competition/gewinnen-sie-drei-uebernachtungen-im-naturresort-spa-schindelbruch",
+   "hinweis": "Name und E-Mail; Newsletter vermutlich Pflicht (abbestellbar). Wert geschätzt.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "europapark-umfrage",
+   "art": "hotel",
+   "titel": "Übernachtung für 4 im Europa-Park-Hotel mit Frühstück und Tagestickets",
+   "veranstalter": "Europa-Park",
+   "wert": 700,
+   "bis": "2027-01-19",
+   "url": "https://www.europapark.de/de/freizeitpark/europa-park-umfrage",
+   "hinweis": "Umfrage ausfüllen, Name und E-Mail. Endet am 19.1. um 14 Uhr. Kein Newsletter, kein Kauf. Wert geschätzt.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "kirchham-haslinger-hof",
+   "art": "hotel",
+   "titel": "Wellnesswochenende für 2 im Haslinger Hof + Europa Therme Bad Füssing",
+   "veranstalter": "Gästeinformation Kirchham",
+   "wert": 400,
+   "bis": "2027-01-17",
+   "url": "https://www.urlaub-tipps.reise/gewinnspiele/kirchham-10-26/",
+   "frage": "Welcher Ort im niederbayerischen Bäderdreieck, direkt neben Bad Füssing, ist gesucht?",
+   "loesung": "Kirchham",
+   "hinweis": "Frage und Kontaktdaten; Newsletter freiwillig, ab 18, Wohnsitz Deutschland. Einlösbar bis Dezember 2027. Wert geschätzt.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "whosperfect-eataly",
+   "art": "geld",
+   "titel": "Designermöbel-Gutscheine über je 1.000 €",
+   "veranstalter": "Who’s Perfect",
+   "wert": 1000,
+   "bis": "2027-02-15",
+   "url": "https://www.whos-perfect.de/gewinnspiel-eataly",
+   "hinweis": "Noch zwei Ziehungen: 15.1. und 15.2. Vorname, E-Mail, PLZ, Bestätigungslink. Kein Bargeld, Gutschein 6 Monate gültig. Newsletter freiwillig.",
+   "neu": "2026-12-29"
+  },
+  {
+   "id": "kaufland-silvester",
+   "art": "geld",
+   "titel": "100 Kaufland-Geschenkkarten über je 200 €",
+   "veranstalter": "Kaufland",
+   "wert": 200,
+   "bis": "2027-01-10",
+   "url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
+   "hinweis": "Registrierung bei Kaufland Card XTRA nötig (kostenlos), kein Kauf. Ab 18. Nur in Filialen einlösbar.",
+   "neu": "2026-12-29"
   }
  ]
 }
