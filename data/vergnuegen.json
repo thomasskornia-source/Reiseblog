@@ -801,30 +801,6 @@
   "stand": "2026-12-12"
  },
  {
-  "id": "events-feb51df6f4",
-  "lat": 48.1369,
-  "lon": 11.56204,
-  "rubrik": "events",
-  "titel": "Die Päpstin",
-  "ort": "Deutsches Theater",
-  "adresse": "",
-  "datum": "2026-12-16",
-  "datum_bis": "2026-12-27",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bühnenadaption des bekannten historischen Romans um die legendäre Päpstin Johanna.",
-  "tags": [
-   "Kultur",
-   "Musik",
-   "Abends"
-  ],
-  "thema": "Kabarett & Theater",
-  "quelle": "muenchen.de – Wochenende",
-  "url": "https://www.muenchen.de/veranstaltungen/event/wochenende",
-  "stand": "2026-12-16"
- },
- {
   "id": "events-c5e8bb2b3a",
   "lat": 48.14694,
   "lon": 11.5635,
@@ -1723,9 +1699,9 @@
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-jack-ryan-shadow-recruit",
+  "id": "stream-chasing-shadows",
   "rubrik": "stream",
-  "titel": "Jack Ryan: Shadow Recruit",
+  "titel": "Chasing Shadows",
   "ort": "Netflix",
   "adresse": "",
   "datum": "",
@@ -1733,81 +1709,16 @@
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Ein junger CIA-Analyst stößt in Moskau auf einen Plan, die US-Wirtschaft zu ruinieren. Mit Chris Pine und Kevin Costner.",
+  "kurz": "Thriller aus Kuwait: Hochstapler Habib lebt von falschen Identitäten, bis zwei Ermittler ihm näherkommen. Neu seit 18. Dezember.",
   "tags": [
-   "Film",
-   "Action",
-   "Thriller"
+   "Serie",
+   "Thriller",
+   "Krimi"
   ],
   "quelle": "JustWatch: Neu bei Netflix",
   "url": "https://www.netflix.com/de",
   "stand": "2026-12-30",
   "thema": "Netflix"
- },
- {
-  "id": "stream-rosalinde",
-  "rubrik": "stream",
-  "titel": "Rosalinde",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Romeo und Julia frech erzählt: Romeos sitzengelassene Ex will ihn zurück und sabotiert das berühmteste Liebespaar der Welt. Bis 16. Januar.",
-  "tags": [
-   "Film",
-   "Komödie",
-   "Historie"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-30",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-mord-im-fahrpreis-inbegriffen",
-  "rubrik": "stream",
-  "titel": "Mord im Fahrpreis inbegriffen",
-  "ort": "ARTE Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Tote im Schlafwagen nach Paris, dann sterben nacheinander die Mitreisenden. Flotter Krimi von Costa-Gavras, 1965. Bis 31. März.",
-  "tags": [
-   "Film",
-   "Krimi",
-   "Thriller"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-30",
-  "thema": "ARTE Mediathek"
- },
- {
-  "id": "stream-rotzbub",
-  "rubrik": "stream",
-  "titel": "Rotzbub",
-  "ort": "3sat Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Ein Bub mit Zeichentalent entlarvt in den 1960ern die Spießer seines Dorfs. Derber Trickfilm nach Manfred Deix. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Film",
-   "Komödie"
-  ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.3sat.de/mediathek",
-  "stand": "2026-12-30",
-  "thema": "3sat Mediathek"
  },
  {
   "id": "stream-irgendwie-und-sowieso",
@@ -1832,6 +1743,50 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "stream-jack-ryan-shadow-recruit",
+  "rubrik": "stream",
+  "titel": "Jack Ryan: Shadow Recruit",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein junger CIA-Analyst stößt in Moskau auf einen Plan, die US-Wirtschaft zu ruinieren. Mit Chris Pine und Kevin Costner.",
+  "tags": [
+   "Film",
+   "Action",
+   "Thriller"
+  ],
+  "quelle": "JustWatch: Neu bei Netflix",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-30",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-mord-im-fahrpreis-inbegriffen",
+  "rubrik": "stream",
+  "titel": "Mord im Fahrpreis inbegriffen",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Tote im Schlafwagen nach Paris, dann sterben nacheinander die Mitreisenden. Flotter Krimi von Costa-Gavras, 1965. Bis 31. März.",
+  "tags": [
+   "Film",
+   "Krimi",
+   "Thriller"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-30",
+  "thema": "ARTE Mediathek"
+ },
+ {
   "id": "stream-ottilie-von-faber-castell",
   "rubrik": "stream",
   "titel": "Ottilie von Faber-Castell – Eine mutige Frau",
@@ -1854,48 +1809,47 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "stream-versteckt-im-hohen-gras",
+  "id": "stream-rosalinde",
   "rubrik": "stream",
-  "titel": "Versteckt im hohen Gras",
-  "ort": "ARTE Mediathek",
+  "titel": "Rosalinde",
+  "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Dreiteilige französische Miniserie: Hinter der Idylle eines Dorfes kommen nach und nach dunkle Geheimnisse ans Licht. Bis 10. März.",
+  "kurz": "Romeo und Julia frech erzählt: Romeos sitzengelassene Ex will ihn zurück und sabotiert das berühmteste Liebespaar der Welt. Bis 16. Januar.",
   "tags": [
-   "Serie",
-   "Krimi",
-   "Drama"
+   "Film",
+   "Komödie",
+   "Historie"
   ],
   "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.arte.tv/de/",
+  "url": "https://www.zdf.de",
   "stand": "2026-12-30",
-  "thema": "ARTE Mediathek"
+  "thema": "ZDF Mediathek"
  },
  {
-  "id": "stream-chasing-shadows",
+  "id": "stream-rotzbub",
   "rubrik": "stream",
-  "titel": "Chasing Shadows",
-  "ort": "Netflix",
+  "titel": "Rotzbub",
+  "ort": "3sat Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Thriller aus Kuwait: Hochstapler Habib lebt von falschen Identitäten, bis zwei Ermittler ihm näherkommen. Neu seit 18. Dezember.",
+  "kurz": "Ein Bub mit Zeichentalent entlarvt in den 1960ern die Spießer seines Dorfs. Derber Trickfilm nach Manfred Deix. Verfügbarkeit bitte prüfen.",
   "tags": [
-   "Serie",
-   "Thriller",
-   "Krimi"
+   "Film",
+   "Komödie"
   ],
-  "quelle": "JustWatch: Neu bei Netflix",
-  "url": "https://www.netflix.com/de",
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.3sat.de/mediathek",
   "stand": "2026-12-30",
-  "thema": "Netflix"
+  "thema": "3sat Mediathek"
  },
  {
   "id": "stream-tiere-bis-unters-dach",
@@ -1918,6 +1872,28 @@
   "url": "https://www.primevideo.com",
   "stand": "2026-12-30",
   "thema": "Amazon Prime"
+ },
+ {
+  "id": "stream-versteckt-im-hohen-gras",
+  "rubrik": "stream",
+  "titel": "Versteckt im hohen Gras",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dreiteilige französische Miniserie: Hinter der Idylle eines Dorfes kommen nach und nach dunkle Geheimnisse ans Licht. Bis 10. März.",
+  "tags": [
+   "Serie",
+   "Krimi",
+   "Drama"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-30",
+  "thema": "ARTE Mediathek"
  },
  {
   "id": "tv-3f882248c2",
