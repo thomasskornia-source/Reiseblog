@@ -1,6 +1,76 @@
 {
  "beitraege": [
   {
+   "id": "f603uhbzfAc",
+   "titel": "Microsofts KI-Chef schlägt Alarm.  Was uns 2027 bevorsteht!",
+   "datum": "2026-12-30",
+   "zeit": "2026-12-30T14:30:19+00:00",
+   "art": "opening",
+   "score": -15,
+   "pfeil": "runter",
+   "thema": "Zum Jahresausklang stehen KI-Regulierungsdebatten und warnende Konjunktursignale für die US-Wirtschaft im Mittelpunkt.",
+   "gesamtstimmung": "Die Marktstimmung zum Jahresende ist verhalten und von Sorgen über eine spürbare Wachstumsabkühlung sowie anhaltende Inflationsrisiken geprägt. Zwar zeigt sich der Tech-Sektor kurzfristig stabil, doch trüben sich die makroökonomischen Vorboten und die Erwartungen an die Bankengewinne spürbar ein.",
+   "begruendung": "Der GDPNow-Indikator signalisiert ein abkühlendes US-Wachstum und der Citi Economic Surprise Index ist stark eingebrochen. Zudem dämpfen hartnäckige Inflationsrisiken und Unsicherheiten vor der anstehenden Berichtssaison die Stimmung.",
+   "indikatoren": [
+    {
+     "kategorie": "Konjunktur",
+     "name": "US-Wirtschaftswachstum (GDPNow)",
+     "lage": "kühlt deutlich auf nur noch 0,8 % annualisiertes Wachstum ab",
+     "pfeil": "runter",
+     "rolle": "Die deutliche Verlangsamung der US-Konjunktur weckt am Markt Sorgen vor einer härteren Landung."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Citi Economic Surprise Index",
+     "lage": "drastisch gefallen von 70 auf 21 Punkte",
+     "pfeil": "runter",
+     "rolle": "Der Einbruch unterstreicht, dass die US-Wirtschaftsdaten zuletzt deutlich hinter den Erwartungen zurückblieben."
+    },
+    {
+     "kategorie": "Inflation",
+     "name": "Inflationsdynamik",
+     "lage": "bleibt hartnäckig klebrig mit Aufwärtsdruck durch Zölle",
+     "pfeil": "runter",
+     "rolle": "Hartnäckige Teuerung schränkt den Handlungsspielraum der Notenbank empfindlich ein."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "nervöse Erwartungshaltung mit hoher Wahrscheinlichkeit für Zinsanhebung",
+     "pfeil": "runter",
+     "rolle": "Die Unsicherheit über den weiteren Zinspfad der Fed belastet die Bewertungsmultiplikatoren."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "10-jährige Renditen verharren auf erhöhtem Niveau um 5,08 %",
+     "pfeil": "seitwaerts",
+     "rolle": "Das anhaltend hohe Renditeniveau begrenzt das Kurspotenzial von Aktien."
+    },
+    {
+     "kategorie": "Arbeitsmarkt",
+     "name": "US-Arbeitsmarktdaten",
+     "lage": "Vormonate schwach, anstehender Bericht mit Spannung erwartet",
+     "pfeil": "seitwaerts",
+     "rolle": "Ein schwächelnder Arbeitsmarkt könnte die Konsumstütze der US-Wirtschaft gefährden."
+    },
+    {
+     "kategorie": "Gewinnsaison",
+     "name": "Banken-Berichtssaison (Q4)",
+     "lage": "Erwartungshaltung im Vorfeld spürbar gedämpft",
+     "pfeil": "runter",
+     "rolle": "Das abkühlende Investmentbanking und die flache Zinskurve drohen die Quartalszahlen der Großbanken zu belasten."
+    }
+   ],
+   "zitate": [
+    "Wir sehen eine rasante Abkühlung des Wachstums in den Vereinigten Staaten.",
+    "Everything sucks, muss man sagen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 134647
+  },
+  {
    "id": "W35xJDkmSuA",
    "titel": "Renditen rauf. Wachstum runter. Macht die FED einen Fehler?",
    "datum": "2026-12-29",
@@ -50,6 +120,69 @@
    "tokens": 7820
   },
   {
+   "id": "-DP1-_8Veic",
+   "titel": "Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen!",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T21:55:18+00:00",
+   "art": "closing",
+   "score": -25,
+   "pfeil": "runter",
+   "thema": "Zum Jahresausklang dämpfen schwindende Wachstumserwartungen, anhaltende Zinssorgen und dünne Handelsvolumina die Stimmung an den US-Märkten.",
+   "gesamtstimmung": "Die Marktstimmung ist verhalten bis leicht depressiv, da die traditionelle Weihnachtsrallye ausbleibt und die Indizes in dünnem Feiertagshandel lustlos nach unten driften. Zwar signalisiert ein niedriger VIX keine Panik, doch die spürbare Abkühlung der Konjunkturdaten bei gleichzeitig anhaltend restriktiven Zinserwartungen verunsichert die Anleger.",
+   "begruendung": "Der Sprecher hebt hervor, dass wichtige Konjunkturindikatoren wie das Atlanta-Fed-BIP-Modell und der Citi Economic Surprise Index drastisch nach unten zeigen. Zudem belasten leicht anziehende Anleiherenditen und die Erwartung weiterer Zinsschritte die Risikobereitschaft zum Jahresende.",
+   "indikatoren": [
+    {
+     "kategorie": "Saisonalität & Chart",
+     "name": "Q4-Saisonalität & Positionierung",
+     "lage": "Weihnachtsrallye bleibt weitgehend aus, Kurse plätschern lustlos abwärts",
+     "pfeil": "runter",
+     "rolle": "Das Ausbleiben der typisch starken saisonalen Phase vor dem Jahresende dämpft die Zuversicht der Marktteilnehmer spürbar."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "Zehnjährige Renditen ziehen leicht an und notieren über 5,07 Prozent",
+     "pfeil": "runter",
+     "rolle": "Steigende Renditen setzen vor allem zinssensitive Wachstums- und Tech-Titel unter Bewertungsdruck."
+    },
+    {
+     "kategorie": "Zinsen & Notenbank",
+     "name": "Fed-Zinserwartungen",
+     "lage": "Markt preist 80 % Wahrscheinlichkeit für Zinserhöhung im Januar ein, insgesamt z",
+     "pfeil": "runter",
+     "rolle": "Eine anhaltend straffe Zinspolitik schürt Befürchtungen einer Nachfragedestruktion in einer sich abkühlenden Wirtschaft."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Industrie- und Exportdaten (Asien & USA)",
+     "lage": "Atlanta Fed GDPNow sinkt auf annualisiert 0,8 %; Citi Surprise Index stürzt ab",
+     "pfeil": "runter",
+     "rolle": "Die deutliche Eintrübung der Wirtschaftsindikatoren wirft Fragen nach der Tragfähigkeit künftigen Gewinnwachstums auf."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Marktpositionierung und Hebel",
+     "lage": "Extrem dünne Handelsvolumina und VIX mit 15,51 auf unaufgeregtem Niveau",
+     "pfeil": "seitwaerts",
+     "rolle": "Das Fehlen von echtem Verkaufsdruck bei geringer Liquidität deutet eher auf Feiertagsapathie als auf einen Panikmodus hin."
+    },
+    {
+     "kategorie": "Marktbreite & Sektoren",
+     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
+     "lage": "Halbleiter- und Chipausrüster schwächeln zyklisch; defensive Werte und Cybersecu",
+     "pfeil": "runter",
+     "rolle": "Schwäche in führenden Leitsektoren wie den Halbleitern untergräbt das Vertrauen in die Marktbreite."
+    }
+   ],
+   "zitate": [
+    "sinkt wie ein Stein",
+    "keiner hat mehr Bock jetzt vor Jahresende reinzuspringen"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 143924
+  },
+  {
    "id": "sIF6Vj4JTXE",
    "titel": "Trump & Taiwan: Grünes Licht für China?",
    "datum": "2026-12-29",
@@ -90,6 +223,55 @@
    "sicherheit": "hoch",
    "modell": "gemini-3.8-flash",
    "tokens": 7564
+  },
+  {
+   "id": "pz_5fUvuw3o",
+   "titel": "Trump: Taiwan ist Teil Chinas! Was heißt das für Tech?",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T14:28:07+00:00",
+   "art": "opening",
+   "score": -15,
+   "pfeil": "runter",
+   "thema": "Markus Koch blickt auf den ruhigen Jahresausklang an der Wall Street und analysiert geopolitische Spannungen rund um Trumps Aussagen zu Taiwan sowie hohe Zinsen.",
+   "gesamtstimmung": "Die Wall Street zeigt sich zum Jahresende bei dünnen Handelsvolumen vergleichsweise ruhig und erholte sich von den Tagestiefs. Dennoch überwiegen abseits des ruhigen Handelsverlaufs geopolitische und innenpolitische Unsicherheiten sowie anhaltender Gegenwind durch historisch hohe Hypothekenzinsen.",
+   "begruendung": "Koch betont die zunehmende Sorglosigkeit des Marktes angesichts ungelöster Konflikte in Nahost, der Ukraine und neuer diplomatischer Verwerfungen bezüglich Taiwan und Kuba. Hinzu kommt die Belastung für den Immobilienmarkt durch 30-jährige Hypothekenzinsen über der 7-Prozent-Marke.",
+   "indikatoren": [
+    {
+     "kategorie": "Geopolitik",
+     "name": "US-China-Spannungen & Taiwan",
+     "lage": "belastet durch Trumps Äußerungen, Taiwan sei Teil Chinas",
+     "pfeil": "runter",
+     "rolle": "Die veränderte US-Rhetorik birgt erhebliche strategische und handelspolitische Risiken für die Märkte."
+    },
+    {
+     "kategorie": "Geopolitik",
+     "name": "Nahost & Ukraine-Krieg",
+     "lage": "festgefahren und ungelöst trotz gegenteiliger Versprechen",
+     "pfeil": "runter",
+     "rolle": "Die anhaltenden Konflikte bleiben ein permanenter Unsicherheitsfaktor, den der Markt zunehmend ignoriert."
+    },
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Hypothekenzinsen",
+     "lage": "steigen auf 7,12 %, höchstes Niveau seit 1999",
+     "pfeil": "runter",
+     "rolle": "Das hohe Zinsniveau belastet die Erschwinglichkeit auf dem US-Immobilienmarkt massiv."
+    },
+    {
+     "kategorie": "Stimmung & Volatilität",
+     "name": "Handelsvolumen zum Jahresende",
+     "lage": "sehr dünn und ruhig",
+     "pfeil": "seitwaerts",
+     "rolle": "Geringe Umsätze dämpfen vor dem Jahreswechsel größere Kursausschläge und verzerren das tatsächliche Marktbild."
+    }
+   ],
+   "zitate": [
+    "von wirklich Verkaufsdruck konnte man nicht sprechen",
+    "die Situation ist wahnsinnig festgefahren"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 85050
   },
   {
    "id": "adYhvxlqHnE",
@@ -6296,9 +6478,13 @@
   "Bl0xNU32GV8",
   "sIF6Vj4JTXE",
   "adYhvxlqHnE",
-  "W35xJDkmSuA"
+  "W35xJDkmSuA",
+  "-DP1-_8Veic",
+  "pz_5fUvuw3o",
+  "F51X5Lh6Jg8",
+  "f603uhbzfAc"
  ],
- "stand": "2026-12-30T01:44Z",
+ "stand": "2026-12-30T20:56Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
