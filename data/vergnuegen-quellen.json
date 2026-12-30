@@ -994,5 +994,14 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-sj-netflix-jan",
+  "rubrik": "stream",
+  "name": "Serienjunkies: Netflix Januar 2027",
+  "url": "https://www.serienjunkies.de/buzz/netflix-serien-filme-januar-2027-128586.html",
+  "info": "Lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
