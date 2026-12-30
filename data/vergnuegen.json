@@ -1896,24 +1896,44 @@
   "thema": "ARTE Mediathek"
  },
  {
-  "id": "tv-fe6e240841",
+  "id": "tv-e20d0501f7",
   "rubrik": "tv",
-  "titel": "Urban Priol: TILT 2026 - Der Jahresrückblick",
-  "ort": "3sat",
+  "titel": "2026 - Das Quiz",
+  "ort": "Das Erste",
   "adresse": "",
   "datum": "2026-12-30",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Kabarettistischer Jahresrückblick von und mit Urban Priol auf das Jahr 2026. Programm kann sich ändern.",
+  "kurz": "Kai Pflaume präsentiert den Rateshow-Klassiker mit Günther Jauch, Barbara Schöneberger, Florian Silbereisen und Jan Josef Liefers. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
   "stand": "2026-12-30",
-  "thema": "3sat"
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-c848c9b5c0",
+  "rubrik": "tv",
+  "titel": "Der Kommissar und der See - Spätlese",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-30",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "In den Weinbergen am Bodensee wird eine junge Frau ermordet; die Eltern verdächtigen einen Landstreicher, der jedoch schweigt. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-30",
+  "thema": "ZDF"
  },
  {
   "id": "tv-5936cd2c8b",
@@ -1934,6 +1954,26 @@
   "url": "https://www.3sat.de/",
   "stand": "2026-12-30",
   "thema": "3sat"
+ },
+ {
+  "id": "tv-60810e4fd1",
+  "rubrik": "tv",
+  "titel": "Die Seenotretter",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2026-12-30",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Großeinsatz vor Juist: Eine Schwimmerin gerät in eine lebensgefährliche Strömung und muss von den Seenotrettern gerettet werden. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-30",
+  "thema": "NDR"
  },
  {
   "id": "tv-d12e7f24ed",
@@ -1976,46 +2016,6 @@
   "thema": "BR"
  },
  {
-  "id": "tv-e20d0501f7",
-  "rubrik": "tv",
-  "titel": "2026 - Das Quiz",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kai Pflaume präsentiert den Rateshow-Klassiker mit Günther Jauch, Barbara Schöneberger, Florian Silbereisen und Jan Josef Liefers. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-30",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-60810e4fd1",
-  "rubrik": "tv",
-  "titel": "Die Seenotretter",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Großeinsatz vor Juist: Eine Schwimmerin gerät in eine lebensgefährliche Strömung und muss von den Seenotrettern gerettet werden. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-30",
-  "thema": "NDR"
- },
- {
   "id": "tv-5b03b461c1",
   "rubrik": "tv",
   "titel": "Quarks",
@@ -2056,23 +2056,23 @@
   "thema": "WDR"
  },
  {
-  "id": "tv-c848c9b5c0",
+  "id": "tv-fe6e240841",
   "rubrik": "tv",
-  "titel": "Der Kommissar und der See - Spätlese",
-  "ort": "ZDF",
+  "titel": "Urban Priol: TILT 2026 - Der Jahresrückblick",
+  "ort": "3sat",
   "adresse": "",
   "datum": "2026-12-30",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "In den Weinbergen am Bodensee wird eine junge Frau ermordet; die Eltern verdächtigen einen Landstreicher, der jedoch schweigt. Programm kann sich ändern.",
+  "kurz": "Kabarettistischer Jahresrückblick von und mit Urban Priol auf das Jahr 2026. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Show"
   ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.3sat.de/",
   "stand": "2026-12-30",
-  "thema": "ZDF"
+  "thema": "3sat"
  }
 ]
