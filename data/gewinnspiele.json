@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "eintraege": [
   {
    "id": "autobild-markencheck-2027",
@@ -570,6 +570,140 @@
    "url": "https://filiale.kaufland.de/highlights/gewinnspiele/silvester.html",
    "hinweis": "Registrierung bei Kaufland Card XTRA nötig (kostenlos), kein Kauf. Ab 18. Nur in Filialen einlösbar.",
    "neu": "2026-12-29"
+  },
+  {
+   "id": "homecompany-sevilla",
+   "art": "reise",
+   "titel": "Städtereise nach Sevilla für 2 (4.000 €) + Möbel-, EDEKA- und Tankgutscheine",
+   "veranstalter": "Home Company (Europa Möbel-Verbund)",
+   "wert": 4000,
+   "bis": "2027-03-26",
+   "url": "https://gewinnspiel.homecompany-moebel.com/",
+   "hinweis": "Erst ein Möbelhaus auswählen (z. B. Penzberg), dann Name, Adresse, E-Mail. Ab 18, kein Kauf nötig, Newsletter freiwillig. Weitere Preise: 3.000 € Möbel, 2.000 € EDEKA, 1.000 € Aral.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "havila-norwegen",
+   "art": "reise",
+   "titel": "4 Norwegen-Seereisen Bergen–Kirkenes für je 2 (ca. 3.300–5.000 €)",
+   "veranstalter": "Havila Voyages",
+   "wert": 4000,
+   "bis": "2026-12-31",
+   "url": "https://www.havilavoyages.com/de/adventskalender",
+   "hinweis": "Frage im Formular beantworten; Newsletter-Anmeldung ist Pflicht (abbestellbar). Vollpension an Bord, Anreise zum Hafen nicht inklusive. Ab 18, eine Anmeldung gilt für alle vier Reisen.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "heine-hotel-deimann",
+   "art": "hotel",
+   "titel": "5 Nächte für 2 im 5-Sterne-Superior-Hotel Deimann, Sauerland (ca. 4.000 €)",
+   "veranstalter": "heine",
+   "wert": 4000,
+   "bis": "2027-01-10",
+   "url": "https://www.heine.de/content/wellness-gewinnspiel",
+   "hinweis": "Juniorsuite mit Halbpension und Spa, Anreise nicht inklusive. Name und E-Mail; Werbung per E-Mail ist Pflicht (abbestellbar). Ab 18, Wohnsitz Deutschland, kein Kauf nötig.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "condor-sansibar",
+   "art": "reise",
+   "titel": "5 Nächte all-inclusive auf Sansibar für 2 mit Flug (ca. 2.900 €)",
+   "veranstalter": "Condor Holidays",
+   "wert": 2878,
+   "bis": "2027-01-10",
+   "url": "https://www.condorholidays.com/de/gewinnspiel-sansibar",
+   "hinweis": "Teilnahme über die Newsletter-Anmeldung, nur E-Mail, Bestätigungslink. Ab 18, Wohnsitz Deutschland, kein Kauf nötig.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "thomann-montreux",
+   "art": "reise",
+   "titel": "VIP-Reise zum Montreux Jazz Festival 2027 für 2 (ca. 3.000 €)",
+   "veranstalter": "Thomann / Shure",
+   "wert": 3000,
+   "bis": "2027-01-04",
+   "url": "https://www.thomann.de/blog/inspire/shure-und-thomann-verlosen-einen-vip-trip-zum-montreux-jazz-festival/",
+   "hinweis": "Festivaltickets für 2 Tage, Reise, Unterkunft und Backstage-Tour. Newsletter-Abo ist Pflicht (abbestellbar). Endet am 4.1. um 10 Uhr.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "meinschiff-jeckliner-2027",
+   "art": "reise",
+   "titel": "4 Nächte „Jeckliner im Sunnesching“ auf der Mein Schiff 2 für 2 (Balkonkabine)",
+   "veranstalter": "TUI Cruises",
+   "wert": 2698,
+   "bis": "2027-01-03",
+   "url": "https://www.meinschiff.com/de/gewinnspiel-jeckliner-im-sunnesching",
+   "hinweis": "Karnevals-Kreuzfahrt 24.–28.09.2027 ab/bis Palma. Name und E-Mail; Newsletter-Anmeldung gehört zur Teilnahme (widerrufbar). Ab 18, kein Kauf nötig. Wert geschätzt.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "flachau-winterurlaub",
+   "art": "reise",
+   "titel": "Skiurlaub in Flachau (1.000 €) mit zwei 3-Tages-Skipässen",
+   "veranstalter": "Flachau Tourismus",
+   "wert": 1000,
+   "bis": "2027-01-10",
+   "url": "https://www.flachau.com/de/gewinnt-euren-winterurlaub-in-flachau.html",
+   "hinweis": "Formular mit Name, Geburtsdatum, E-Mail. Ab 18, Newsletter freiwillig, kein Kauf nötig.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "cleverreisen-duisburg",
+   "art": "reise",
+   "titel": "5 Reisepakete Duisburg für 2 mit Hotel und IGA-2027-Eintritt (je ca. 250 €)",
+   "veranstalter": "Clever reisen!",
+   "wert": 250,
+   "bis": "2027-03-15",
+   "url": "https://cleverreisen.club/2026/12/18/duisburg-gewinnen/",
+   "hinweis": "1 Nacht im 4-Sterne-Hotel, dazu Museum und Hafenrundfahrt, eigene Anreise. Name und E-Mail, Newsletter freiwillig. Ab 18, Wohnsitz Deutschland.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "haribo-harry-potter",
+   "art": "reise",
+   "titel": "Hollywood-Reise für 4 + 10 London-Reisen für 2",
+   "veranstalter": "HARIBO",
+   "wert": 10000,
+   "bis": "2027-06-30",
+   "url": "https://www.harrypotter.haribo.com/",
+   "hinweis": "Kauf nötig: Code aus der Harry-Potter-Aktionstüte eingeben, E-Mail bestätigen. Ab 18, Wohnsitz DE/AT/CH. Wert geschätzt.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "wellness-heaven-riedlberg",
+   "art": "hotel",
+   "titel": "2 Nächte für 2 im Wellnesshotel Riedlberg, Bayerischer Wald (Gutschein 1.200 €)",
+   "veranstalter": "Wellness Heaven",
+   "wert": 1200,
+   "bis": "2027-04-01",
+   "url": "https://www.wellness-heaven.de/wellness/wellness-gewinnspiel/",
+   "hinweis": "Name, Anschrift, E-Mail, Bestätigungslink; Newsletter gehört offenbar dazu (abbestellbar). Ab 18, kein Kauf nötig.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "rossmann-centaur-dez26",
+   "art": "hotel",
+   "titel": "5 Nächte für 2 im Hotel Das Mühlbach, Bad Füssing (Halbpension)",
+   "veranstalter": "Rossmann",
+   "wert": 1500,
+   "bis": "2026-12-31",
+   "url": "https://www.rossmann.de/cms/gewinnspiele/centaur-raetsel-202612.html",
+   "hinweis": "Lösungswort aus dem Rätsel im Kundenmagazin Centaur nötig (Dezember-Ausgabe, S. 89). Name, Adresse, Geburtstag, E-Mail; Newsletter freiwillig. Wert geschätzt.",
+   "neu": "2026-12-30"
+  },
+  {
+   "id": "harenberg-1000",
+   "art": "geld",
+   "titel": "1.000 € für einen persönlichen Wunsch",
+   "veranstalter": "Harenberg Kalender",
+   "wert": 1000,
+   "bis": "2027-03-31",
+   "url": "https://harenberg-kalender.de/gewinnspiel/",
+   "frage": "Wann ist das nächste Schaltjahr?",
+   "loesung": "2028",
+   "hinweis": "Name, Adresse, Geburtsdatum, E-Mail; Newsletter freiwillig, ab 18. Dazu Kalender und Gutscheine.",
+   "neu": "2026-12-30"
   }
  ]
 }
