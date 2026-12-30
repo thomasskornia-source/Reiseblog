@@ -1,15 +1,15 @@
 Feed: 15 Videos
+   f603uhbzfAc 2026-12-30 Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen!
+   W35xJDkmSuA 2026-12-29 Renditen rauf. Wachstum runter. Macht die FED einen Fehler?
+   -DP1-_8Veic 2026-12-29 Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen!
    sIF6Vj4JTXE 2026-12-29 Trump & Taiwan: Grünes Licht für China?
    pz_5fUvuw3o 2026-12-29 Trump: Taiwan ist Teil Chinas! Was heißt das für Tech?
    adYhvxlqHnE 2026-12-29 S&P 500: Ein einziger Wochentag rettet das Börsenjahr!
    yR7-VPsPXN8 2026-12-28 Trump: Die Fed ist der Feind! Wall Street kämpft sich zurück.
    Bl0xNU32GV8 2026-12-28 KUBA-ANGRIFF. OPENAI und ANTHROPIC sehen Wachstumsabkühlung.
-   iRyn4-TeO6Q 2026-12-23 SpaceX schreibt Geschichte! Inflation bremst Wall Street.
-   A5mvs1NeTmQ 2026-12-22 Chip-Schock aus Washington! Nvidia, AMD und Micron unter Druck.
-   9-PHdABzzok 2026-12-21 Weihnachtsrally oder Bullenfalle? | Folgt Anthropic dem SpaceX-Strickm
-Werte aus: sIF6Vj4JTXE Trump & Taiwan: Grünes Licht für China? 2026-12-29 opening
-  Score -25 Pfeil runter (7564 Tokens)
-Werte aus: pz_5fUvuw3o Trump: Taiwan ist Teil Chinas! Was heißt das für Tech? 2026-12-29 opening
+Werte aus: W35xJDkmSuA Renditen rauf. Wachstum runter. Macht die FED einen Fehler? 2026-12-29 closing
+  Score -50 Pfeil runter (7820 Tokens)
+Werte aus: -DP1-_8Veic Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen! 2026-12-29 closing
 gemini-3.8-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -18,22 +18,14 @@ gemini-3.8-flash: HTTP 503 {
   }
 }
 
-gemini-3.8-flash: HTTP 503 {
+gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.7-flash: HTTP 503 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.7-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
 gemini-3.7-flash: HTTP 503 {
   "error": {
     "code": 503,
@@ -63,33 +55,61 @@ gemini-flash-latest: HTTP 503 {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "s
-Werte aus: adYhvxlqHnE S&P 500: Ein einziger Wochentag rettet das Börsenjahr! 2026-12-29 opening
-gemini-3.8-flash: HTTP 503 {
+Werte aus: pz_5fUvuw3o Trump: Taiwan ist Teil Chinas! Was heißt das für Tech? 2026-12-29 opening
+gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-gemini-3.8-flash: HTTP 503 {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.8-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
 gemini-3.7-flash: HTTP 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
-gemini-3.7-flash: HTTP 503 {
+gemini-3.7-flash: HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Score 15 Pfeil hoch (7615 Tokens)
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+Werte aus: f603uhbzfAc Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen! 2026-12-30 opening
+gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.8-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-3.7-flash: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* 
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 

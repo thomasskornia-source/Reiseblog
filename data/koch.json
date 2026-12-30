@@ -1,6 +1,55 @@
 {
  "beitraege": [
   {
+   "id": "W35xJDkmSuA",
+   "titel": "Renditen rauf. Wachstum runter. Macht die FED einen Fehler?",
+   "datum": "2026-12-29",
+   "zeit": "2026-12-29T22:43:49+00:00",
+   "art": "closing",
+   "score": -50,
+   "pfeil": "runter",
+   "thema": "Steigende Renditen bei US-Staatsanleihen treffen auf eine drastische Eintrübung der Konjunkturerwartungen.",
+   "gesamtstimmung": "Markus Koch blickt besorgt auf die Kombination aus anziehenden Renditen und abklingendem Wirtschaftswachstum. Dieses Auseinanderdriften schürt die Furcht vor einer markanten Abkühlung und macht den Markt nervös.",
+   "begruendung": "Der GDPNow-Indikator der Atlanta Fed zeigt einen abrupten Einbruch des US-Wachstums auf nur noch 0,8 Prozent, während wichtige Frühindikatoren enttäuschen. Da zeitgleich die zehnjährigen Anleiherenditen anziehen, verschärft sich das stagflationäre Szenario für den Aktienmarkt.",
+   "indikatoren": [
+    {
+     "kategorie": "Anleihen & Renditen",
+     "name": "US-Staatsanleiherenditen",
+     "lage": "angezogen auf über 5,07 Prozent",
+     "pfeil": "runter",
+     "rolle": "Höhere Renditen erhöhen den Zinsdruck und belasten die Bewertung von Aktien."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Atlanta Fed GDPNow",
+     "lage": "drastisch nach unten revidiert auf 0,8 Prozent",
+     "pfeil": "runter",
+     "rolle": "Der Indikator verdeutlicht das rapide abkühlende Wirtschaftswachstum im vierten Quartal."
+    },
+    {
+     "kategorie": "Arbeitsmarkt",
+     "name": "US-Arbeitsmarktdaten",
+     "lage": "Oktober und November unter den Erwartungen",
+     "pfeil": "runter",
+     "rolle": "Schwächelnde Beschäftigungsdaten untermauern das Bild einer nachlassenden Konjunkturdynamik."
+    },
+    {
+     "kategorie": "Konjunktur",
+     "name": "Einkaufsmanagerindex (PMI)",
+     "lage": "Industrie und Dienstleister schwächer als erwartet",
+     "pfeil": "runter",
+     "rolle": "Die verfehlten Werte signalisieren eine breitbeinige Verlangsamung der wirtschaftlichen Aktivität."
+    }
+   ],
+   "zitate": [
+    "Renditen rauf, Wachstum runter",
+    "eine ziemlich merkliche Abkühlung"
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 7820
+  },
+  {
    "id": "sIF6Vj4JTXE",
    "titel": "Trump & Taiwan: Grünes Licht für China?",
    "datum": "2026-12-29",
@@ -6246,9 +6295,10 @@
   "yR7-VPsPXN8",
   "Bl0xNU32GV8",
   "sIF6Vj4JTXE",
-  "adYhvxlqHnE"
+  "adYhvxlqHnE",
+  "W35xJDkmSuA"
  ],
- "stand": "2026-12-29T21:33Z",
+ "stand": "2026-12-30T01:44Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",

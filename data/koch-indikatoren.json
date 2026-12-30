@@ -681,14 +681,14 @@
   {
    "kategorie": "Anleihen & Renditen",
    "status": "bestaetigt",
-   "tage_anzahl": 37,
+   "tage_anzahl": 38,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-29",
    "name": "US-Staatsanleiherenditen",
    "namen": [
     "US-Staatsanleiherenditen"
    ],
-   "rolle": "Hohe Langfristrenditen setzen die Aktienbewertungen unter Druck und verhindern einen dynamischeren Jahresendspurt.",
+   "rolle": "Höhere Renditen erhöhen den Zinsdruck und belasten die Bewertung von Aktien.",
    "tage": {
     "2026-10-01": {
      "p": -1,
@@ -948,6 +948,13 @@
       "US-Staatsanleiherenditen"
      ],
      "rolle": "Hohe Langfristrenditen setzen die Aktienbewertungen unter Druck und verhindern einen dynamischeren Jahresendspurt."
+    },
+    "2026-12-29": {
+     "p": -1,
+     "namen": [
+      "US-Staatsanleiherenditen"
+     ],
+     "rolle": "Höhere Renditen erhöhen den Zinsdruck und belasten die Bewertung von Aktien."
     }
    }
   },
@@ -2629,9 +2636,9 @@
   {
    "kategorie": "Konjunktur",
    "status": "bestaetigt",
-   "tage_anzahl": 24,
+   "tage_anzahl": 25,
    "erstmals": "2026-10-01",
-   "zuletzt": "2026-12-23",
+   "zuletzt": "2026-12-29",
    "name": "Industrie- und Exportdaten (Asien & USA)",
    "namen": [
     "Industrie- und Exportdaten (Asien & USA)",
@@ -2641,7 +2648,7 @@
     "Atlanta-Fed-GDPNow-Schätzung",
     "Konjunktur & Kapitalverfügbarkeit"
    ],
-   "rolle": "Der überraschend starke Einbruch verstärkt die Sorgen vor einer spürbaren Abkühlung der Wirtschaft.",
+   "rolle": "Die verfehlten Werte signalisieren eine breitbeinige Verlangsamung der wirtschaftlichen Aktivität.",
    "tage": {
     "2026-10-01": {
      "p": 0,
@@ -2816,6 +2823,14 @@
       "Industrie- und Exportdaten (Asien & USA)"
      ],
      "rolle": "Der überraschend starke Einbruch verstärkt die Sorgen vor einer spürbaren Abkühlung der Wirtschaft."
+    },
+    "2026-12-29": {
+     "p": -2,
+     "namen": [
+      "Atlanta Fed GDPNow",
+      "Einkaufsmanagerindex (PMI)"
+     ],
+     "rolle": "Die verfehlten Werte signalisieren eine breitbeinige Verlangsamung der wirtschaftlichen Aktivität."
     }
    }
   },
@@ -2991,14 +3006,14 @@
   {
    "kategorie": "Arbeitsmarkt",
    "status": "bestaetigt",
-   "tage_anzahl": 10,
+   "tage_anzahl": 11,
    "erstmals": "2026-10-02",
-   "zuletzt": "2026-12-18",
+   "zuletzt": "2026-12-29",
    "name": "US-Arbeitsmarktdaten",
    "namen": [
     "US-Arbeitsmarktdaten"
    ],
-   "rolle": "Der spürbar abkühlende Arbeitsmarkt deutet auf zunehmende Belastungen der US-Wirtschaft hin.",
+   "rolle": "Schwächelnde Beschäftigungsdaten untermauern das Bild einer nachlassenden Konjunkturdynamik.",
    "tage": {
     "2026-10-02": {
      "p": 1,
@@ -3069,6 +3084,13 @@
       "US-Arbeitsmarktdaten"
      ],
      "rolle": "Der spürbar abkühlende Arbeitsmarkt deutet auf zunehmende Belastungen der US-Wirtschaft hin."
+    },
+    "2026-12-29": {
+     "p": -1,
+     "namen": [
+      "US-Arbeitsmarktdaten"
+     ],
+     "rolle": "Schwächelnde Beschäftigungsdaten untermauern das Bild einer nachlassenden Konjunkturdynamik."
     }
    }
   },
