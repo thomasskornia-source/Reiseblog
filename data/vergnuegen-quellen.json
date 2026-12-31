@@ -1003,5 +1003,14 @@
   "info": "Lesbar (Quelle für Claudes Auswahl)",
   "abruf": false,
   "status": "behalten"
+ },
+ {
+  "id": "stream-fs-zdf",
+  "rubrik": "stream",
+  "name": "fernsehserien.de: Neu in der ZDF Mediathek",
+  "url": "https://www.fernsehserien.de/streaming/zdf-mediathek/neu-in-der-zdf-mediathek",
+  "info": "Täglich aktuell, lesbar (Quelle für Claudes Auswahl)",
+  "abruf": false,
+  "status": "behalten"
  }
 ]
