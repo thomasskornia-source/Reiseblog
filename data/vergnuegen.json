@@ -1893,44 +1893,44 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-094a70167c",
+  "id": "tv-f6346684f2",
   "rubrik": "tv",
-  "titel": "Queen: Rock Montreal",
-  "ort": "3sat",
+  "titel": "100 Silvester-Kracher - Die Countdown-Show 2026",
+  "ort": "WDR",
   "adresse": "",
   "datum": "2026-12-31",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Legendärer Konzertmitschnitt der britischen Band Queen aus Montreal von 1981 in Original-Viererbesetzung. Programm kann sich ändern.",
+  "kurz": "Musikalische Countdown-Show zur Einstimmung auf den bevorstehenden Jahreswechsel. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.3sat.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
   "stand": "2026-12-31",
-  "thema": "3sat"
+  "thema": "WDR"
  },
  {
-  "id": "tv-ed16e2d2ec",
+  "id": "tv-550dae1601",
   "rubrik": "tv",
-  "titel": "The Rolling Stones: Live at the Max",
-  "ort": "3sat",
+  "titel": "Der Quiz-Champion - Das Silvester-Special",
+  "ort": "ZDF",
   "adresse": "",
   "datum": "2026-12-31",
   "datum_bis": "",
-  "zeit": "21:45",
+  "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Konzertmitschnitt der Rolling Stones während ihrer Urban-Jungle-Europatournee 1990 im IMAX-Großformat. Programm kann sich ändern.",
+  "kurz": "Johannes B. Kerner gibt früher knapp gescheiterten Kandidaten die Chance auf den Sieg und 100.000 Euro. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tvinfo.de",
-  "url": "https://www.3sat.de/",
+  "url": "https://www.zdf.de/",
   "stand": "2026-12-31",
-  "thema": "3sat"
+  "thema": "ZDF"
  },
  {
   "id": "tv-560e76c4c9",
@@ -1951,26 +1951,6 @@
   "url": "https://www.arte.tv/de/",
   "stand": "2026-12-31",
   "thema": "ARTE"
- },
- {
-  "id": "tv-6b1287040c",
-  "rubrik": "tv",
-  "titel": "Silvester-Schlagerbooom 2027 live - Die Wunderlichtershow!",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Florian Silbereisen feiert mit vielen Stars den Jahresausklang in einer großen Eurovisions-Party live aus München. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2026-12-31",
-  "thema": "Das Erste"
  },
  {
   "id": "tv-ddbd301f2f",
@@ -2013,43 +1993,63 @@
   "thema": "NDR"
  },
  {
-  "id": "tv-f6346684f2",
+  "id": "tv-094a70167c",
   "rubrik": "tv",
-  "titel": "100 Silvester-Kracher - Die Countdown-Show 2026",
-  "ort": "WDR",
+  "titel": "Queen: Rock Montreal",
+  "ort": "3sat",
   "adresse": "",
   "datum": "2026-12-31",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Musikalische Countdown-Show zur Einstimmung auf den bevorstehenden Jahreswechsel. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-31",
-  "thema": "WDR"
- },
- {
-  "id": "tv-550dae1601",
-  "rubrik": "tv",
-  "titel": "Der Quiz-Champion - Das Silvester-Special",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Johannes B. Kerner gibt früher knapp gescheiterten Kandidaten die Chance auf den Sieg und 100.000 Euro. Programm kann sich ändern.",
+  "kurz": "Legendärer Konzertmitschnitt der britischen Band Queen aus Montreal von 1981 in Original-Viererbesetzung. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
+  "url": "https://www.3sat.de/",
   "stand": "2026-12-31",
-  "thema": "ZDF"
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-6b1287040c",
+  "rubrik": "tv",
+  "titel": "Silvester-Schlagerbooom 2027 live - Die Wunderlichtershow!",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Florian Silbereisen feiert mit vielen Stars den Jahresausklang in einer großen Eurovisions-Party live aus München. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2026-12-31",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-ed16e2d2ec",
+  "rubrik": "tv",
+  "titel": "The Rolling Stones: Live at the Max",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Konzertmitschnitt der Rolling Stones während ihrer Urban-Jungle-Europatournee 1990 im IMAX-Großformat. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-31",
+  "thema": "3sat"
  }
 ]
