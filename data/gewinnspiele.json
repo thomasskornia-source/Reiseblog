@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "eintraege": [
   {
    "id": "autobild-markencheck-2027",
@@ -35,19 +35,6 @@
    "neu": "2026-12-04"
   },
   {
-   "id": "advent-aida",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "AIDA-Gutscheine: 3.000 € + 34 × 1.000 €",
-   "veranstalter": "AIDA Cruises",
-   "wert": 3000,
-   "start": "2026-12-01",
-   "bis": "2026-12-30",
-   "url": "https://aida.de/buchung/aktionen/adventskalender",
-   "hinweis": "30 Türchen. Wer alle öffnet, kommt in den Topf für 3.000 €.",
-   "neu": "2026-11-29"
-  },
-  {
    "id": "promobil-frankia-lesertest",
    "art": "reise",
    "titel": "2 Wochen im Frankia-Premium-Wohnmobil inkl. Woche Campingplatz Čikat (Kroatien)",
@@ -57,19 +44,6 @@
    "url": "https://www.promobil.de/neuheiten/frankia-reisemobile-lesertest-2027/",
    "hinweis": "Lesertest Ende April/Anfang Mai 2027, Abholung mit Werksführung in Marktschorgast. Formular auf der Seite. Wert vom Veranstalter nicht genannt (ca.-Angabe aus Gewinnspiel-Verzeichnis).",
    "neu": "2026-12-02"
-  },
-  {
-   "id": "advent-motel-one",
-   "art": "advent",
-   "preisart": "reise",
-   "titel": "12 Hotel-Gutscheine für je 2 Nächte mit Frühstück",
-   "veranstalter": "Motel One",
-   "wert": 2000,
-   "start": "2026-12-01",
-   "bis": "2026-12-30",
-   "url": "https://www.motel-one.com/de/adventskalender/",
-   "hinweis": "Jedes Türchen bleibt 7 Tage offen. Vermutlich kostenloses beOne-Konto nötig.",
-   "neu": "2026-12-04"
   },
   {
    "id": "advent-alternate",
@@ -95,17 +69,6 @@
    "bis": "2026-12-31",
    "url": "https://selection.faz.net/adventskalender/",
    "hinweis": "Kleines Rätsel pro Türchen, nachspielbar bis 31.12. Früher teils nur für Abonnenten.",
-   "neu": "2026-12-04"
-  },
-  {
-   "id": "haribo-otto",
-   "art": "geld",
-   "titel": "Otto-Gutscheine bis 500 € (über 1.700 Gewinne)",
-   "veranstalter": "HARIBO",
-   "wert": 500,
-   "bis": "2026-12-30",
-   "url": "https://www.otto.haribo.com/",
-   "hinweis": "Kauf nötig: Code innen in der Aktionstüte eingeben, Sofortgewinn. Mehrfach möglich.",
    "neu": "2026-12-04"
   },
   {
@@ -704,6 +667,96 @@
    "loesung": "2028",
    "hinweis": "Name, Adresse, Geburtsdatum, E-Mail; Newsletter freiwillig, ab 18. Dazu Kalender und Gutscheine.",
    "neu": "2026-12-30"
+  },
+  {
+   "id": "rewe-disneyland-paris",
+   "art": "reise",
+   "titel": "3× Disneyland Paris für bis zu 4: 2 Nächte im Hotel New York + 3-Tages-Tickets",
+   "veranstalter": "REWE",
+   "wert": 1800,
+   "bis": "2027-01-17",
+   "url": "https://www.rewe.de/aktionen/treuepunkte/",
+   "hinweis": "Spielfrage auf der Seite beantworten. Anreise nicht inklusive. Wert geschätzt.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "tennismagazin-verlosung",
+   "art": "hotel",
+   "titel": "Hotelaufenthalte u. a. 2 Nächte Stanglwirt-Suite, Andreus Resort und Tenniswoche im Tannenhof",
+   "veranstalter": "Tennis Magazin",
+   "wert": 1500,
+   "bis": "2027-04-14",
+   "url": "https://www.tennismagazin.de/gewinn/gewinnspiel-special-2026-grosse-verlosung/",
+   "hinweis": "Mehrere Preise, dazu VIP-Tickets für den Porsche Tennis Grand Prix. Name und E-Mail, ab 18; eventuell mit Werbeeinwilligung. Wert geschätzt.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "seehotel-adler-1500",
+   "art": "hotel",
+   "titel": "Hotelgutschein über 1.500 € am Bodensee",
+   "veranstalter": "Seehotel Adler, Bodman-Ludwigshafen",
+   "wert": 1500,
+   "bis": "2027-08-01",
+   "url": "https://www.15jahre-adler.de/",
+   "hinweis": "Für Übernachtung und Restaurant. Name und E-Mail; Newsletter freiwillig. Ab 18, Wohnsitz DE/AT/CH, kein Kauf nötig.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "cleverreisen-harz",
+   "art": "hotel",
+   "titel": "5 Nächte für 2 im Mühl Vital Resort, Bad Lauterberg im Harz (1.450 €)",
+   "veranstalter": "Clever reisen!",
+   "wert": 1450,
+   "bis": "2027-03-15",
+   "url": "https://cleverreisen.club/2026/12/18/reisegewinnen-2/",
+   "hinweis": "Halbpension und Wellness, eigene Anreise, nicht in den Schulferien. Name und E-Mail; die Frage zur Urlaubsart ist Geschmackssache. Newsletter freiwillig. Ab 18, Wohnsitz Deutschland.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "erwachsenenhotels-chalet",
+   "art": "hotel",
+   "titel": "2 Nächte für 2 im Luxus-Chalet Innergebirg mit Private Spa, Großarltal",
+   "veranstalter": "erwachsenenhotels.com",
+   "wert": 1160,
+   "bis": "2027-01-31",
+   "url": "https://www.erwachsenenhotels.com/gewinnspiel.html",
+   "frage": "Wie heißen die Chalets vom ONKL XONNA?",
+   "loesung": "Chalet Innergebirg",
+   "hinweis": "Name und E-Mail Pflicht, Telefon und Newsletter freiwillig. Wert geschätzt.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "lsb-sportreise",
+   "art": "reise",
+   "titel": "Sportreise im Wert von 2.000 €",
+   "veranstalter": "LandesSportBund Niedersachsen",
+   "wert": 2000,
+   "bis": "2027-01-20",
+   "url": "https://balldessports.com/sport-achat/",
+   "hinweis": "Bei der Wahl der Sportler des Jahres abstimmen und die Stimme innerhalb von 24 Stunden per Mail-Link bestätigen. Name und E-Mail, ab 18, Wohnsitz Deutschland.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "centerparcs-vip-ferienhaus",
+   "art": "reise",
+   "titel": "3× VIP-Ferienhaus bei Center Parcs für bis zu 6 (je ca. 600 €)",
+   "veranstalter": "Center Parcs",
+   "wert": 600,
+   "bis": "2027-01-18",
+   "url": "https://www.centerparcs.de/de-de/gewinnspiel_ms",
+   "hinweis": "Wochenende oder Wochenmitte, ohne Anreise. Newsletter ist Pflicht (abbestellbar). Ab 18, Wohnsitz DE/AT/CH.",
+   "neu": "2026-12-31"
+  },
+  {
+   "id": "boeklunder-bauernhof",
+   "art": "reise",
+   "titel": "2 Gutscheine über je 500 € für Urlaub auf dem Bauernhof",
+   "veranstalter": "Böklunder",
+   "wert": 500,
+   "bis": "2027-03-31",
+   "url": "https://www.boeklunder.de/gewinnspiele/gewinnspiel-prinzessin-lillifee",
+   "hinweis": "Name, Adresse, E-Mail. Ab 18, Wohnsitz Deutschland, eine Teilnahme pro Haushalt. Kein Kauf nötig.",
+   "neu": "2026-12-31"
   }
  ]
 }
