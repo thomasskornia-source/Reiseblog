@@ -6299,69 +6299,6 @@
    "sicherheit": "hoch",
    "modell": "gemini-3.7-flash",
    "tokens": 147837
-  },
-  {
-   "id": "l17P53ro9vs",
-   "titel": "Micron liefert den KI-Hammer. Kursgewinne entstehen aber woanders.",
-   "datum": "2026-10-01",
-   "zeit": "2026-10-01T13:49:50+00:00",
-   "art": "opening",
-   "score": -15,
-   "pfeil": "runter",
-   "thema": "Analyse der Wall-Street-Lage zwischen Zins- und Inflationssorgen, anhaltenden Energieengpässen und einer extrem engen Marktbreite.",
-   "gesamtstimmung": "Markus Koch blickt vorsichtig auf das Marktumfeld, da die scheinbare Indexstärke fast ausschließlich von wenigen Mega-Cap-Tech-Werten getragen wird. Gleichzeitig mahnen hohe Anleiherenditen, steigende Kraftstoffpreise und hartnäckige Inflationssignale zur Zurückhaltung.",
-   "begruendung": "Zwar bietet der Rücksetzer im September eine bereinigte Ausgangslage und weniger Hebel im Markt, doch die Fundamentaldaten rund um Zinsen und Energie bleiben belastend. Die massive Diskrepanz zwischen den wenigen Indexschwergewichten und der schwachen Marktbreite birgt zudem spürbare Abwärtsrisiken.",
-   "indikatoren": [
-    {
-     "kategorie": "Anleihen & Renditen",
-     "name": "US-Staatsanleiherenditen",
-     "lage": "verharren auf hohem Niveau",
-     "pfeil": "runter",
-     "rolle": "Hohe Renditen setzen die breite Aktienbewertung und insbesondere Finanzwerte kontinuierlich unter Druck."
-    },
-    {
-     "kategorie": "Öl & Rohstoffe",
-     "name": "Öl- und Dieselpreise",
-     "lage": "ziehen weiter an",
-     "pfeil": "runter",
-     "rolle": "Steigende Energiekosten schüren neue Inflationsängste und belasten die Gewinnmargen vieler Unternehmen."
-    },
-    {
-     "kategorie": "Marktbreite & Sektoren",
-     "name": "Marktbreite (S&P 500 vs. Equal Weight)",
-     "lage": "extrem gering, nur 25 % der Aktien über 50-Tage-Linie",
-     "pfeil": "runter",
-     "rolle": "Die Rally steht auf wackeligen Beinen, da nur eine Handvoll Tech-Giganten die Indizes nach oben zieht."
-    },
-    {
-     "kategorie": "Inflation",
-     "name": "Inflationsdynamik",
-     "lage": "robuster als erhofft",
-     "pfeil": "runter",
-     "rolle": "Hartnäckige Teuerungsraten dämpfen Hoffnungen auf rasche Zinssenkungen der Notenbanken."
-    },
-    {
-     "kategorie": "Stimmung & Volatilität",
-     "name": "Marktpositionierung und Hebel",
-     "lage": "im September deutlich abgebaut",
-     "pfeil": "hoch",
-     "rolle": "Ein bereinigter Markt und niedrigere Bewertungen bieten eine bessere Ausgangsbasis für das vierte Quartal."
-    },
-    {
-     "kategorie": "Konjunktur",
-     "name": "Industrie- und Exportdaten (Asien & USA)",
-     "lage": "überraschend stark",
-     "pfeil": "seitwaerts",
-     "rolle": "Eine robuste Wirtschaft stützt zwar die Umsätze, hält aber auch den Zinsdruck hoch."
-    }
-   ],
-   "zitate": [
-    "der Aktienmarkt ist nicht die Wirtschaft",
-    "die Lage unter der Oberfläche des Marktes sehr angespannt bleibt"
-   ],
-   "sicherheit": "hoch",
-   "modell": "gemini-3.8-flash",
-   "tokens": 151435
   }
  ],
  "gesehen": [
@@ -6484,7 +6421,7 @@
   "F51X5Lh6Jg8",
   "f603uhbzfAc"
  ],
- "stand": "2026-12-30T20:56Z",
+ "stand": "2026-12-31T01:20Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
