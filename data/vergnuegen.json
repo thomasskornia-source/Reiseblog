@@ -1893,183 +1893,163 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-e20d0501f7",
+  "id": "tv-094a70167c",
   "rubrik": "tv",
-  "titel": "2026 - Das Quiz",
-  "ort": "Das Erste",
+  "titel": "Queen: Rock Montreal",
+  "ort": "3sat",
   "adresse": "",
-  "datum": "2026-12-30",
+  "datum": "2026-12-31",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Kai Pflaume präsentiert den Rateshow-Klassiker mit Günther Jauch, Barbara Schöneberger, Florian Silbereisen und Jan Josef Liefers. Programm kann sich ändern.",
+  "kurz": "Legendärer Konzertmitschnitt der britischen Band Queen aus Montreal von 1981 in Original-Viererbesetzung. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-31",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-ed16e2d2ec",
+  "rubrik": "tv",
+  "titel": "The Rolling Stones: Live at the Max",
+  "ort": "3sat",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Konzertmitschnitt der Rolling Stones während ihrer Urban-Jungle-Europatournee 1990 im IMAX-Großformat. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.3sat.de/",
+  "stand": "2026-12-31",
+  "thema": "3sat"
+ },
+ {
+  "id": "tv-560e76c4c9",
+  "rubrik": "tv",
+  "titel": "Der letzte Befehl",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Western mit John Wayne: Ein Kavallerie-Colonel soll im Sezessionskrieg hinter den feindlichen Linien Nachschub kappen. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-31",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-6b1287040c",
+  "rubrik": "tv",
+  "titel": "Silvester-Schlagerbooom 2027 live - Die Wunderlichtershow!",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Florian Silbereisen feiert mit vielen Stars den Jahresausklang in einer großen Eurovisions-Party live aus München. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "tvinfo.de",
   "url": "https://www.daserste.de/",
-  "stand": "2026-12-30",
+  "stand": "2026-12-31",
   "thema": "Das Erste"
  },
  {
-  "id": "tv-c848c9b5c0",
+  "id": "tv-ddbd301f2f",
   "rubrik": "tv",
-  "titel": "Der Kommissar und der See - Spätlese",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "In den Weinbergen am Bodensee wird eine junge Frau ermordet; die Eltern verdächtigen einen Landstreicher, der jedoch schweigt. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-30",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-5936cd2c8b",
-  "rubrik": "tv",
-  "titel": "Die Anstalt",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "21:46",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Politsatire aus Deutschland aus dem Jahr 2026. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-30",
-  "thema": "3sat"
- },
- {
-  "id": "tv-60810e4fd1",
-  "rubrik": "tv",
-  "titel": "Die Seenotretter",
+  "titel": "Dinner for One oder Der 90. Geburtstag",
   "ort": "NDR",
   "adresse": "",
-  "datum": "2026-12-30",
+  "datum": "2026-12-31",
   "datum_bis": "",
-  "zeit": "20:15",
+  "zeit": "19:40",
   "preis": "",
   "dauer": "",
-  "kurz": "Großeinsatz vor Juist: Eine Schwimmerin gerät in eine lebensgefährliche Strömung und muss von den Seenotrettern gerettet werden. Programm kann sich ändern.",
+  "kurz": "Kultiger Silvester-Sketch mit Freddie Frinton und May Warden am festlich gedeckten Tisch. Programm kann sich ändern.",
   "tags": [
-   "Doku"
+   "Show"
   ],
   "quelle": "ndr.de",
   "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-30",
+  "stand": "2026-12-31",
   "thema": "NDR"
  },
  {
-  "id": "tv-d12e7f24ed",
+  "id": "tv-577a3c6801",
   "rubrik": "tv",
-  "titel": "Elizabeth",
-  "ort": "ARTE",
+  "titel": "Ohnsorg-Theater: Tratsch im Treppenhaus",
+  "ort": "NDR",
   "adresse": "",
-  "datum": "2026-12-30",
+  "datum": "2026-12-31",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Britisches Historiendrama aus dem Jahr 1998. Programm kann sich ändern.",
+  "kurz": "Klassische Theateraufzeichnung des Ensembles rund um Streit und Gerüchte im Mietshaus. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Show"
   ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-30",
-  "thema": "ARTE"
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2026-12-31",
+  "thema": "NDR"
  },
  {
-  "id": "tv-a74b5a0b03",
+  "id": "tv-f6346684f2",
   "rubrik": "tv",
-  "titel": "FC Hollywood - Der FC Bayern und die verrückten 90er",
-  "ort": "BR",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "21:35",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Fußballdokumentation über den FC Bayern München und die turbulenten 1990er-Jahre. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.br.de/fernsehen/",
-  "stand": "2026-12-30",
-  "thema": "BR"
- },
- {
-  "id": "tv-5b03b461c1",
-  "rubrik": "tv",
-  "titel": "Quarks",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "21:00",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Wissenschaftsmagazin aus Deutschland aus dem Jahr 2026. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2026-12-30",
-  "thema": "SWR"
- },
- {
-  "id": "tv-e5c36633ca",
-  "rubrik": "tv",
-  "titel": "Tatort",
+  "titel": "100 Silvester-Kracher - Die Countdown-Show 2026",
   "ort": "WDR",
   "adresse": "",
-  "datum": "2026-12-30",
-  "datum_bis": "",
-  "zeit": "20:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimireihe aus Deutschland aus dem Jahr 2016. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-30",
-  "thema": "WDR"
- },
- {
-  "id": "tv-fe6e240841",
-  "rubrik": "tv",
-  "titel": "Urban Priol: TILT 2026 - Der Jahresrückblick",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-30",
+  "datum": "2026-12-31",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Kabarettistischer Jahresrückblick von und mit Urban Priol auf das Jahr 2026. Programm kann sich ändern.",
+  "kurz": "Musikalische Countdown-Show zur Einstimmung auf den bevorstehenden Jahreswechsel. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
   "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-30",
-  "thema": "3sat"
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2026-12-31",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-550dae1601",
+  "rubrik": "tv",
+  "titel": "Der Quiz-Champion - Das Silvester-Special",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2026-12-31",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Johannes B. Kerner gibt früher knapp gescheiterten Kandidaten die Chance auf den Sieg und 100.000 Euro. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2026-12-31",
+  "thema": "ZDF"
  }
 ]
