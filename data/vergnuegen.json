@@ -1698,26 +1698,26 @@
   "thema": "Amazon Prime"
  },
  {
-  "id": "stream-inside-man",
+  "id": "stream-der-bergdoktor-20",
   "rubrik": "stream",
-  "titel": "Inside Man",
-  "ort": "Netflix",
+  "titel": "Der Bergdoktor (Staffel 20)",
+  "ort": "ZDF Mediathek",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Ein Banküberfall in New York läuft nach einem Plan, den der Ermittler lange nicht durchschaut. Spike Lee mit Denzel Washington.",
+  "kurz": "Martin Gruber trifft erstmals seinen Sohn Johann. Erste Folge seit 30. Dezember vorab in der Mediathek, im TV ab 7. Januar.",
   "tags": [
-   "Film",
-   "Krimi",
-   "Thriller"
+   "Serie",
+   "Drama",
+   "Familie"
   ],
-  "quelle": "JustWatch: Neu bei Netflix",
-  "url": "https://www.netflix.com/de",
+  "quelle": "fernsehserien.de: Neu in der ZDF Mediathek",
+  "url": "https://www.zdf.de",
   "stand": "2026-12-31",
-  "thema": "Netflix"
+  "thema": "ZDF Mediathek"
  },
  {
   "id": "stream-die-herbstzeitlosen",
@@ -1763,25 +1763,69 @@
   "thema": "3sat Mediathek"
  },
  {
-  "id": "stream-ozeane-mit-david-attenborough",
+  "id": "stream-high-korea",
   "rubrik": "stream",
-  "titel": "Ozeane mit David Attenborough",
-  "ort": "ARTE Mediathek",
+  "titel": "High Korea: Im Sog der Drogen",
+  "ort": "Netflix",
   "adresse": "",
   "datum": "",
   "datum_bis": "",
   "zeit": "",
   "preis": "",
   "dauer": "",
-  "kurz": "Der große Naturfilmer zeigt, was das Meer bedroht und wie schnell es sich erholen kann. Bis 7. März.",
+  "kurz": "Dokuserie über den wachsenden Drogenhandel in Südkorea. Neu seit 29. Dezember.",
+  "tags": [
+   "Serie",
+   "Doku",
+   "Krimi"
+  ],
+  "quelle": "JustWatch: Neu bei Netflix",
+  "url": "https://www.netflix.com/de",
+  "stand": "2026-12-31",
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-inside-man",
+  "rubrik": "stream",
+  "titel": "Inside Man",
+  "ort": "Netflix",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ein Banküberfall in New York läuft nach einem Plan, den der Ermittler lange nicht durchschaut. Spike Lee mit Denzel Washington.",
   "tags": [
    "Film",
-   "Doku"
+   "Krimi",
+   "Thriller"
   ],
-  "quelle": "filmdienst: Filme in den Mediatheken",
-  "url": "https://www.arte.tv/de/",
+  "quelle": "JustWatch: Neu bei Netflix",
+  "url": "https://www.netflix.com/de",
   "stand": "2026-12-31",
-  "thema": "ARTE Mediathek"
+  "thema": "Netflix"
+ },
+ {
+  "id": "stream-inspector-barnaby",
+  "rubrik": "stream",
+  "titel": "Inspector Barnaby",
+  "ort": "ZDF Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Britischer Dauerbrenner: In den hübschesten Dörfern Englands wird erstaunlich viel gemordet, Barnaby bleibt gelassen. Verfügbarkeit bitte prüfen.",
+  "tags": [
+   "Serie",
+   "Krimi"
+  ],
+  "quelle": "fernsehserien.de: Neu in der ZDF Mediathek",
+  "url": "https://www.zdf.de",
+  "stand": "2026-12-31",
+  "thema": "ZDF Mediathek"
  },
  {
   "id": "stream-onkel-ruben",
@@ -1806,6 +1850,27 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "stream-ozeane-mit-david-attenborough",
+  "rubrik": "stream",
+  "titel": "Ozeane mit David Attenborough",
+  "ort": "ARTE Mediathek",
+  "adresse": "",
+  "datum": "",
+  "datum_bis": "",
+  "zeit": "",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Der große Naturfilmer zeigt, was das Meer bedroht und wie schnell es sich erholen kann. Bis 7. März.",
+  "tags": [
+   "Film",
+   "Doku"
+  ],
+  "quelle": "filmdienst: Filme in den Mediatheken",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2026-12-31",
+  "thema": "ARTE Mediathek"
+ },
+ {
   "id": "stream-sam-ein-sachse",
   "rubrik": "stream",
   "titel": "Sam – Ein Sachse",
@@ -1826,71 +1891,6 @@
   "url": "https://www.ardmediathek.de",
   "stand": "2026-12-31",
   "thema": "ARD Mediathek"
- },
- {
-  "id": "stream-der-bergdoktor-20",
-  "rubrik": "stream",
-  "titel": "Der Bergdoktor (Staffel 20)",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Martin Gruber trifft erstmals seinen Sohn Johann. Erste Folge seit 30. Dezember vorab in der Mediathek, im TV ab 7. Januar.",
-  "tags": [
-   "Serie",
-   "Drama",
-   "Familie"
-  ],
-  "quelle": "fernsehserien.de: Neu in der ZDF Mediathek",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-31",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-inspector-barnaby",
-  "rubrik": "stream",
-  "titel": "Inspector Barnaby",
-  "ort": "ZDF Mediathek",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Britischer Dauerbrenner: In den hübschesten Dörfern Englands wird erstaunlich viel gemordet, Barnaby bleibt gelassen. Verfügbarkeit bitte prüfen.",
-  "tags": [
-   "Serie",
-   "Krimi"
-  ],
-  "quelle": "fernsehserien.de: Neu in der ZDF Mediathek",
-  "url": "https://www.zdf.de",
-  "stand": "2026-12-31",
-  "thema": "ZDF Mediathek"
- },
- {
-  "id": "stream-high-korea",
-  "rubrik": "stream",
-  "titel": "High Korea: Im Sog der Drogen",
-  "ort": "Netflix",
-  "adresse": "",
-  "datum": "",
-  "datum_bis": "",
-  "zeit": "",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Dokuserie über den wachsenden Drogenhandel in Südkorea. Neu seit 29. Dezember.",
-  "tags": [
-   "Serie",
-   "Doku",
-   "Krimi"
-  ],
-  "quelle": "JustWatch: Neu bei Netflix",
-  "url": "https://www.netflix.com/de",
-  "stand": "2026-12-31",
-  "thema": "Netflix"
  },
  {
   "id": "tv-e20d0501f7",
