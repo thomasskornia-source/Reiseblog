@@ -1893,163 +1893,203 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-f6346684f2",
+  "id": "tv-d442383399",
   "rubrik": "tv",
-  "titel": "100 Silvester-Kracher - Die Countdown-Show 2026",
-  "ort": "WDR",
+  "titel": "Louis van Beethoven",
+  "ort": "3sat",
   "adresse": "",
-  "datum": "2026-12-31",
+  "datum": "2027-01-01",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Musikalische Countdown-Show zur Einstimmung auf den bevorstehenden Jahreswechsel. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2026-12-31",
-  "thema": "WDR"
- },
- {
-  "id": "tv-550dae1601",
-  "rubrik": "tv",
-  "titel": "Der Quiz-Champion - Das Silvester-Special",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Johannes B. Kerner gibt früher knapp gescheiterten Kandidaten die Chance auf den Sieg und 100.000 Euro. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2026-12-31",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-560e76c4c9",
-  "rubrik": "tv",
-  "titel": "Der letzte Befehl",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Western mit John Wayne: Ein Kavallerie-Colonel soll im Sezessionskrieg hinter den feindlichen Linien Nachschub kappen. Programm kann sich ändern.",
+  "kurz": "Historische Filmbiografie über das Leben und Schaffen des Komponisten Ludwig van Beethoven. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2026-12-31",
-  "thema": "ARTE"
- },
- {
-  "id": "tv-ddbd301f2f",
-  "rubrik": "tv",
-  "titel": "Dinner for One oder Der 90. Geburtstag",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "19:40",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kultiger Silvester-Sketch mit Freddie Frinton und May Warden am festlich gedeckten Tisch. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-31",
-  "thema": "NDR"
- },
- {
-  "id": "tv-577a3c6801",
-  "rubrik": "tv",
-  "titel": "Ohnsorg-Theater: Tratsch im Treppenhaus",
-  "ort": "NDR",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Klassische Theateraufzeichnung des Ensembles rund um Streit und Gerüchte im Mietshaus. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2026-12-31",
-  "thema": "NDR"
- },
- {
-  "id": "tv-094a70167c",
-  "rubrik": "tv",
-  "titel": "Queen: Rock Montreal",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2026-12-31",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Legendärer Konzertmitschnitt der britischen Band Queen aus Montreal von 1981 in Original-Viererbesetzung. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tvinfo.de",
+  "quelle": "hoerzu.de",
   "url": "https://www.3sat.de/",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "thema": "3sat"
  },
  {
-  "id": "tv-6b1287040c",
+  "id": "tv-c7aa8859b6",
   "rubrik": "tv",
-  "titel": "Silvester-Schlagerbooom 2027 live - Die Wunderlichtershow!",
+  "titel": "Being Sven Hannawald (2/3)",
   "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-12-31",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "19:30",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zweiter Teil der Dokumentation über das Leben und die Karriere des ehemaligen Skispringers Sven Hannawald. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2027-01-01",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-5284253d77",
+  "rubrik": "tv",
+  "titel": "Tatort: Schützenfest",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2027-01-01",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Florian Silbereisen feiert mit vielen Stars den Jahresausklang in einer großen Eurovisions-Party live aus München. Programm kann sich ändern.",
+  "kurz": "Kriminalfilm aus der Tatort-Reihe mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
-   "Show"
+   "Film"
   ],
-  "quelle": "tvinfo.de",
+  "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "thema": "Das Erste"
  },
  {
-  "id": "tv-ed16e2d2ec",
+  "id": "tv-d739e1e47d",
   "rubrik": "tv",
-  "titel": "The Rolling Stones: Live at the Max",
-  "ort": "3sat",
+  "titel": "Maria Wern, Kripo Gotland - In dunkler Nacht",
+  "ort": "Das Erste",
   "adresse": "",
-  "datum": "2026-12-31",
+  "datum": "2027-01-01",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Konzertmitschnitt der Rolling Stones während ihrer Urban-Jungle-Europatournee 1990 im IMAX-Großformat. Programm kann sich ändern.",
+  "kurz": "Bei einem Ausflug verschwindet nachts ein zwölfjähriger Pfadfinder spurlos im Wald. Maria Wern leitet die Ermittlungen. Programm kann sich ändern.",
+  "tags": [
+   "Serie"
+  ],
+  "quelle": "tvinfo.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2027-01-01",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-166339898f",
+  "rubrik": "tv",
+  "titel": "35 Jahre DAS! - Ab aufs Rote Sofa",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Jubiläumssendung zum 35-jährigen Bestehen des roten Sofas mit Gästen und Höhepunkten. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2027-01-01",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-77bc43f454",
+  "rubrik": "tv",
+  "titel": "Das Lustigste aus der NDR Talk Show",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Zusammenschnitt der amüsantesten Gespräche und Momente aus der Talkshow. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2027-01-01",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-f3667eb21f",
+  "rubrik": "tv",
+  "titel": "Schlager-Spaß mit Andy Borg - Das Beste",
+  "ort": "SWR",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Musikalische Höhepunkte und Gäste aus der Schlagershow mit Andy Borg. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.swrfernsehen.de/",
+  "stand": "2027-01-01",
+  "thema": "SWR"
+ },
+ {
+  "id": "tv-9d99ad9a31",
+  "rubrik": "tv",
+  "titel": "UDO Rebell. Rockstar. Ikone.",
+  "ort": "WDR",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Künstlerporträt über das Leben und Wirken von Rocksänger Udo Lindenberg. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www1.wdr.de/fernsehen/",
+  "stand": "2027-01-01",
+  "thema": "WDR"
+ },
+ {
+  "id": "tv-0db7739790",
+  "rubrik": "tv",
+  "titel": "Das Traumschiff",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Romantische Reihe mit einer Laufzeit von anderthalb Stunden. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2027-01-01",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-775b95bdc6",
+  "rubrik": "tv",
+  "titel": "Kreuzfahrt ins Glück Hochzeitsreise nach Norwegen",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2027-01-01",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Die Reise führt nach Norwegen, wo Braut Stefanie ihrer adligen Familie beweisen will, dass sie ihr Glück verdient. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
   "quelle": "tvinfo.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2026-12-31",
-  "thema": "3sat"
+  "url": "https://www.zdf.de/",
+  "stand": "2027-01-01",
+  "thema": "ZDF"
  }
 ]
