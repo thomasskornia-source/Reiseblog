@@ -6222,83 +6222,6 @@
    "sicherheit": "hoch",
    "modell": "gemini-3.7-flash",
    "tokens": 142131
-  },
-  {
-   "id": "6K6GAqqqIk0",
-   "titel": "Jobmarkt kippt! Fed-Hike im Oktober vom Tisch?",
-   "datum": "2026-10-02",
-   "zeit": "2026-10-02T13:52:33+00:00",
-   "art": "opening",
-   "score": 30,
-   "pfeil": "hoch",
-   "thema": "Markus Koch analysiert die schwächeren US-Arbeitsmarktdaten, sinkende Zinserwartungen der Fed sowie geopolitische Risiken und deren Auswirkungen auf die Märkte.",
-   "gesamtstimmung": "Die Stimmung ist verhalten optimistisch, da der abkühlende Arbeitsmarkt und sinkende Renditen die Aktienkurse stützen. Dennoch mahnt Koch zur Vorsicht angesichts bevorstehender Inflationsdaten und geopolitischer Spannungen.",
-   "begruendung": "Der schwächere Arbeitsmarkt senkt den Druck auf die Zinsen und begünstigt eine Zinssenkung der Fed, was die Wall Street kurzfristig beflügelt. Gleichzeitig begrenzen anhaltende Inflationsrisiken, geopolitische Konflikte und schwache Marktbreite das Aufwärtspotenzial.",
-   "indikatoren": [
-    {
-     "kategorie": "Arbeitsmarkt",
-     "name": "US-Arbeitsmarktdaten",
-     "lage": "Schwächer als erwartet mit Abwärtsrevisionen",
-     "pfeil": "hoch",
-     "rolle": "Ein abkühlender Arbeitsmarkt nimmt den Zinsdruck von der Fed und wird von den Aktienmärkten positiv aufgenommen."
-    },
-    {
-     "kategorie": "Zinsen & Notenbank",
-     "name": "Fed-Zinserwartungen",
-     "lage": "Wahrscheinlichkeit für Zinsanhebungen sinkt drastisch",
-     "pfeil": "hoch",
-     "rolle": "Taubenhaftere Töne von Notenbankern stützen die Risikobereitschaft der Anleger."
-    },
-    {
-     "kategorie": "Anleihen & Renditen",
-     "name": "US-Staatsanleiherenditen",
-     "lage": "Leichter Rücklauf von den Wochenhochs",
-     "pfeil": "hoch",
-     "rolle": "Sinkende Renditen entlasten die Aktienmärkte und verringern den Refinanzierungsdruck."
-    },
-    {
-     "kategorie": "Öl & Rohstoffe",
-     "name": "Ölpreise",
-     "lage": "Rückläufig trotz geopolitischer Spannungen",
-     "pfeil": "hoch",
-     "rolle": "Niedrigere Energiepreise dämpfen den allgemeinen Inflationsdruck an den Märkten."
-    },
-    {
-     "kategorie": "Inflation",
-     "name": "Bevorstehende Inflationsdaten (CPI)",
-     "lage": "Erwartung heißer Zahlen durch hohe Vormonats-Indikatoren",
-     "pfeil": "runter",
-     "rolle": "Anhaltende Preissorgen könnten die Erholung am Anleihe- und Aktienmarkt dämpfen."
-    },
-    {
-     "kategorie": "Marktbreite & Sektoren",
-     "name": "Marktbreite",
-     "lage": "Starke Abhängigkeit von wenigen Tech- und KI-Werten",
-     "pfeil": "runter",
-     "rolle": "Ohne KI-Aktien zeigt der breite Markt deutliche Schwächezeichen."
-    },
-    {
-     "kategorie": "Saisonalität & Chart",
-     "name": "Q4-Saisonalität & Positionierung",
-     "lage": "Saisonal günstige Phase und bereinigte Positionierungen",
-     "pfeil": "hoch",
-     "rolle": "Historisch bietet das vierte Quartal nach bereinigten CTA-Positionen Rückenwind für Aktien."
-    },
-    {
-     "kategorie": "Geopolitik",
-     "name": "Nahost & Ukraine-Krieg",
-     "lage": "Eskalationsrisiken und erhöhte Truppenpräsenz",
-     "pfeil": "runter",
-     "rolle": "Geopolitische Unsicherheiten bleiben ein ständiger Belastungsfaktor für das Marktumfeld."
-    }
-   ],
-   "zitate": [
-    "Schlechter ist genau das, was die Wall Street sehen wollte.",
-    "Die Erholung wird nicht linear verlaufen."
-   ],
-   "sicherheit": "hoch",
-   "modell": "gemini-3.7-flash",
-   "tokens": 147837
   }
  ],
  "gesehen": [
@@ -6421,7 +6344,7 @@
   "F51X5Lh6Jg8",
   "f603uhbzfAc"
  ],
- "stand": "2026-12-31T01:20Z",
+ "stand": "2027-01-01T01:40Z",
  "quelle": "Markus Koch (YouTube). Eigene Auswertung der Stimmung, kein Transkript, keine Anlageberatung.",
  "kategorien": [
   "Arbeitsmarkt",
