@@ -1,2 +1,42 @@
-Feed nicht lesbar: HTTP Error 503: Service Unavailable
-Nichts Neues.
+Feed: 15 Videos
+   _Ubm5jT8N_k 2027-01-02 Microsofts KI-Chef schlägt Alarm.  Was uns 2027 bevorsteht!
+   F51X5Lh6Jg8 2026-12-30 Microsoft's AI-CEO warnt vor 2027.
+   f603uhbzfAc 2026-12-30 Microsofts KI-Chef schlägt Alarm.  Was uns 2027 bevorsteht!
+   W35xJDkmSuA 2026-12-29 Renditen rauf. Wachstum runter. Macht die FED einen Fehler?
+   -DP1-_8Veic 2026-12-29 Schlechtes Omen für 2027? Tech wackelt, Zinsen steigen!
+   sIF6Vj4JTXE 2026-12-29 Trump & Taiwan: Grünes Licht für China?
+   pz_5fUvuw3o 2026-12-29 Trump: Taiwan ist Teil Chinas! Was heißt das für Tech?
+   adYhvxlqHnE 2026-12-29 S&P 500: Ein einziger Wochentag rettet das Börsenjahr!
+Werte aus: _Ubm5jT8N_k Microsofts KI-Chef schlägt Alarm.  Was uns 2027 bevorsteht! 2027-01-02 closing
+gemini-3.8-flash: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+gemini-3.7-flash: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+gemini-flash-latest: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+  nicht ausgewertet (neuer Versuch beim nächsten Lauf): gemini-flash-latest: HTTP 403 {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
