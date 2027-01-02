@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "gesamt": {
   "score": 50,
   "pfeil": "hoch",
@@ -80,7 +80,7 @@
     17.69
    ],
    "datum": "2026-12-31",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "kurve",
@@ -155,7 +155,7 @@
     0.893
    ],
    "datum": "2026-12-31",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "breite",
@@ -230,7 +230,7 @@
     0.295
    ],
    "datum": "2026-12-31",
-   "alter_tage": 1
+   "alter_tage": 2
   },
   {
    "id": "pc",
@@ -305,7 +305,7 @@
     1.05
    ],
    "datum": "2019-10-04",
-   "alter_tage": 2646,
+   "alter_tage": 2647,
    "veraltet": true
   },
   {
@@ -319,7 +319,6 @@
    "quelle": "CNN Business",
    "url": "https://edition.cnn.com/markets/fear-and-greed",
    "reihe": [
-    43.514,
     45.229,
     45.6,
     28.786,
@@ -377,10 +376,11 @@
     50.714,
     51.257,
     47.229,
-    40.771,
-    40.771
+    40.686,
+    40.686,
+    40.686
    ],
-   "datum": "2026-12-31",
+   "datum": "2027-01-01",
    "alter_tage": 1
   }
  ],
@@ -388,10 +388,10 @@
   {
    "id": "oel",
    "name": "Rohöl (WTI)",
-   "wert": 80.64,
+   "wert": 80.87,
    "einheit": " $",
    "pfeil": "seitwaerts",
-   "text": "20 Tage: -7,3 %",
+   "text": "20 Tage: -7,0 %",
    "erklaerung": "Preis für US-Rohöl (nächster Terminkontrakt). Starke Anstiege belasten Margen und nähren Inflationsangst; starke Rückgänge können aber auch Konjunktursorgen zeigen, deshalb ist der Pfeil nur eine Faustregel.",
    "quelle": "Yahoo (CL=F)",
    "url": "https://finance.yahoo.com/quote/CL=F",
@@ -455,11 +455,11 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ],
    "datum": "2026-12-31",
    "max_alter": 7,
-   "alter_tage": 1
+   "alter_tage": 2
   }
  ],
  "verlauf": [
@@ -681,6 +681,10 @@
   },
   {
    "d": "2027-01-01",
+   "score": 50
+  },
+  {
+   "d": "2027-01-02",
    "score": 50
   }
  ],
