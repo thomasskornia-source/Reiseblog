@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027",
+ "stand": "02.01.2027",
  "skala": 11,
  "aktien": [
   {
@@ -140,7 +140,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "GOOGL",
@@ -292,7 +292,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "BRK-B",
@@ -443,7 +443,7 @@
     }
    },
    "ampel_vorher": "Up",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "NVDA",
@@ -584,7 +584,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "TTWO",
@@ -725,7 +725,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "AMZN",
@@ -864,8 +864,8 @@
      ]
     }
    },
-   "ampel_vorher": "Up",
-   "stand": "01.01.2027"
+   "ampel_vorher": "Medium",
+   "stand": "02.01.2027"
   },
   {
    "ticker": "INTC",
@@ -1014,7 +1014,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   },
   {
    "ticker": "UBER",
@@ -1147,7 +1147,7 @@
     }
    },
    "ampel_vorher": "Down",
-   "stand": "01.01.2027"
+   "stand": "02.01.2027"
   }
  ]
 }

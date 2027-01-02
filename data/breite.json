@@ -1,4 +1,4 @@
-{"stand": "01.01.2027", "n": 499, "megacaps": [{"t": "AAPL", "name": "Apple Inc.", "ueber8": false, "ueber21": false, "abstand8_pct": -0.9},
+{"stand": "02.01.2027", "n": 499, "megacaps": [{"t": "AAPL", "name": "Apple Inc.", "ueber8": false, "ueber21": false, "abstand8_pct": -0.9},
  {"t": "MSFT", "name": "Microsoft", "ueber8": false, "ueber21": false, "abstand8_pct": -0.3},
  {"t": "GOOGL", "name": "Alphabet Inc. (Class A)", "ueber8": false, "ueber21": false, "abstand8_pct": -1.1},
  {"t": "AMZN", "name": "Amazon", "ueber8": false, "ueber21": true, "abstand8_pct": -0.1},
