@@ -1893,203 +1893,163 @@
   "thema": "ARD Mediathek"
  },
  {
-  "id": "tv-166339898f",
+  "id": "tv-43ed933435",
   "rubrik": "tv",
-  "titel": "35 Jahre DAS! - Ab aufs Rote Sofa",
-  "ort": "NDR",
+  "titel": "Küchen der Welt",
+  "ort": "ARTE",
   "adresse": "",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "19:40",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Dokumentationsreihe über kulinarische Traditionen weltweit. Programm kann sich ändern.",
+  "tags": [
+   "Doku"
+  ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2027-01-02",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-2f47658468",
+  "rubrik": "tv",
+  "titel": "Yellowstone - Park der Extreme",
+  "ort": "ARTE",
+  "adresse": "",
+  "datum": "2027-01-02",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Jubiläumssendung zum 35-jährigen Bestehen des roten Sofas mit Gästen und Höhepunkten. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "ndr.de",
-  "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2027-01-01",
-  "thema": "NDR"
- },
- {
-  "id": "tv-c7aa8859b6",
-  "rubrik": "tv",
-  "titel": "Being Sven Hannawald (2/3)",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "19:30",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Zweiter Teil der Dokumentation über das Leben und die Karriere des ehemaligen Skispringers Sven Hannawald. Programm kann sich ändern.",
+  "kurz": "Naturdokumentation über den Yellowstone-Nationalpark. Programm kann sich ändern.",
   "tags": [
    "Doku"
   ],
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
+  "stand": "2027-01-02",
+  "thema": "ARTE"
+ },
+ {
+  "id": "tv-4fdcd45823",
+  "rubrik": "tv",
+  "titel": "Lotto am Samstag",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "19:57",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Ziehung der Lottozahlen am Samstagabend. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.daserste.de/",
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "thema": "Das Erste"
  },
  {
-  "id": "tv-77bc43f454",
+  "id": "tv-d82ea9364c",
   "rubrik": "tv",
-  "titel": "Das Lustigste aus der NDR Talk Show",
+  "titel": "Klein gegen Groß - Das unglaubliche Duell",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielshow mit einer Sendedauer von 3 Stunden und 15 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2027-01-02",
+  "thema": "Das Erste"
+ },
+ {
+  "id": "tv-7056121e33",
+  "rubrik": "tv",
+  "titel": "Rosen und Reis",
   "ort": "NDR",
   "adresse": "",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielfilm mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "ndr.de",
+  "url": "https://www.ndr.de/fernsehen/",
+  "stand": "2027-01-02",
+  "thema": "NDR"
+ },
+ {
+  "id": "tv-4ee72568a7",
+  "rubrik": "tv",
+  "titel": "Schule am Meer - Frischer Wind",
+  "ort": "NDR",
+  "adresse": "",
+  "datum": "2027-01-02",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Zusammenschnitt der amüsantesten Gespräche und Momente aus der Talkshow. Programm kann sich ändern.",
+  "kurz": "Spielfilm mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
-   "Show"
+   "Film"
   ],
   "quelle": "ndr.de",
   "url": "https://www.ndr.de/fernsehen/",
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "thema": "NDR"
  },
  {
-  "id": "tv-0db7739790",
+  "id": "tv-5e9f26d133",
   "rubrik": "tv",
-  "titel": "Das Traumschiff",
+  "titel": "Ein starkes Team - Der König vom Prenzlauer Berg",
   "ort": "ZDF",
   "adresse": "",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Romantische Reihe mit einer Laufzeit von anderthalb Stunden. Programm kann sich ändern.",
+  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
   "quelle": "tv-programmheute.de",
   "url": "https://www.zdf.de/",
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "thema": "ZDF"
  },
  {
-  "id": "tv-775b95bdc6",
+  "id": "tv-f3da6ef076",
   "rubrik": "tv",
-  "titel": "Kreuzfahrt ins Glück Hochzeitsreise nach Norwegen",
+  "titel": "Erzgebirgskrimi - Wintermord",
   "ort": "ZDF",
   "adresse": "",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "datum_bis": "",
   "zeit": "21:45",
   "preis": "",
   "dauer": "",
-  "kurz": "Die Reise führt nach Norwegen, wo Braut Stefanie ihrer adligen Familie beweisen will, dass sie ihr Glück verdient. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2027-01-01",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-d442383399",
-  "rubrik": "tv",
-  "titel": "Louis van Beethoven",
-  "ort": "3sat",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Historische Filmbiografie über das Leben und Schaffen des Komponisten Ludwig van Beethoven. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.3sat.de/",
-  "stand": "2027-01-01",
-  "thema": "3sat"
- },
- {
-  "id": "tv-d739e1e47d",
-  "rubrik": "tv",
-  "titel": "Maria Wern, Kripo Gotland - In dunkler Nacht",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Bei einem Ausflug verschwindet nachts ein zwölfjähriger Pfadfinder spurlos im Wald. Maria Wern leitet die Ermittlungen. Programm kann sich ändern.",
-  "tags": [
-   "Serie"
-  ],
-  "quelle": "tvinfo.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2027-01-01",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-f3667eb21f",
-  "rubrik": "tv",
-  "titel": "Schlager-Spaß mit Andy Borg - Das Beste",
-  "ort": "SWR",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Musikalische Höhepunkte und Gäste aus der Schlagershow mit Andy Borg. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.swrfernsehen.de/",
-  "stand": "2027-01-01",
-  "thema": "SWR"
- },
- {
-  "id": "tv-5284253d77",
-  "rubrik": "tv",
-  "titel": "Tatort: Schützenfest",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Kriminalfilm aus der Tatort-Reihe mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "kurz": "Krimi-Thriller mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
   "tags": [
    "Film"
   ],
   "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2027-01-01",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-9d99ad9a31",
-  "rubrik": "tv",
-  "titel": "UDO Rebell. Rockstar. Ikone.",
-  "ort": "WDR",
-  "adresse": "",
-  "datum": "2027-01-01",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Künstlerporträt über das Leben und Wirken von Rocksänger Udo Lindenberg. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www1.wdr.de/fernsehen/",
-  "stand": "2027-01-01",
-  "thema": "WDR"
+  "url": "https://www.zdf.de/",
+  "stand": "2027-01-02",
+  "thema": "ZDF"
  }
 ]
