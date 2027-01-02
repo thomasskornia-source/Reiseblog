@@ -1,6 +1,82 @@
 {
  "beitraege": [
   {
+   "id": "znYvyzW5qkw",
+   "titel": "Ich habe meine Trades 2026 nachgerechnet – das Ergebnis überrascht mich selbst",
+   "datum": "2026-12-31",
+   "zeit": "2026-12-31T11:00:12+00:00",
+   "thema": "Jahresbilanz des Optionsbriefs 2026 mit vollständiger Schließung aller Positionen und statistischer Auswertung der Trades.",
+   "marktlage": "Rückblickend ein anstrengendes Börsenjahr mit geopolitischen Spannungen (Iran-Krise), Sommerloch und einem KI-Rücksetzer im Spätherbst.",
+   "regeln": [
+    {
+     "bereich": "Ausstieg & Gewinnmitnahme",
+     "regel": "Alle offenen Optionspositionen zum Jahreswechsel ausnahmslos glattstellen",
+     "zahl": "Jahresende",
+     "begruendung": "Es sollen keine Buchverluste oder Altlasten unbemerkt ins nächste Jahr mitgeschleppt werden, um volle Transparenz zu gewährleisten.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Prämie & Rendite",
+     "regel": "Prämieneinnahmen von 10 % bis 25 % auf den Kontraktwert anstreben",
+     "zahl": "10-25 %",
+     "begruendung": "Niedrige Prämien von 1 bis 3 % bieten zu wenig Ertrag für das eingegangene Risiko; hohe Prämien federn Gegenbewegungen ab.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Laufzeit",
+     "regel": "Bevorzugt LEAPs bzw. langlaufende Optionen am Geld verkaufen",
+     "zahl": "LEAPs",
+     "begruendung": "Langläufer bieten wesentlich mehr zeitlichen Spielraum und Puffer bei Drawdowns als kurzlaufende Optionen.",
+     "art": "regel"
+    },
+    {
+     "bereich": "Strike & Delta",
+     "regel": "Puts bei fundamental soliden Werten nahe am Geld an Bodenbildungen verkaufen",
+     "zahl": "am Geld",
+     "begruendung": "Das Verkaufen am Geld maximiert die Prämieneinnahme bei gleichzeitig hoher Sicherheitsmarge durch die lange Laufzeit.",
+     "art": "gewohnheit"
+    },
+    {
+     "bereich": "Wheel & Einstieg",
+     "regel": "Keine Zuteilung von Aktien aus unprofitablen Puts akzeptieren",
+     "zahl": "",
+     "begruendung": "Das Einbuchen von Verlierer-Aktien bindet Kapital und verschleiert oft die tatsächliche Performance.",
+     "art": "warnung"
+    },
+    {
+     "bereich": "Volatilität & Marktphase",
+     "regel": "Vola-Trades nur bei eindeutigem Signal eröffnen und notfalls wochenlang an der Seitenlinie bleiben",
+     "zahl": "",
+     "begruendung": "Ohne klares Vola-Signal besteht kein Handlungsdruck, da man für Dollar-Erträge und nicht für die Trade-Frequenz bezahlt wird.",
+     "art": "regel"
+    }
+   ],
+   "indikatoren": [
+    {
+     "name": "Vola-Barometer",
+     "art": "Werkzeug",
+     "wozu": "Einschätzung des aktuellen Volatilitätsregimes für Vola-Trades im Optionsbrief.",
+     "lage": ""
+    }
+   ],
+   "quellen": [
+    {
+     "name": "Optionsbrief",
+     "wozu": "Börsenbrief von Eichhorn Coaching mit regelmäßigen Options-Trade-Ideen, Scoreboard und Updates."
+    },
+    {
+     "name": "Claude",
+     "wozu": "KI-Werkzeug zur statistischen Auswertung und Diagrammerstellung der Jahresergebnisse."
+    }
+   ],
+   "zitate": [
+    "Wir lassen uns keine Aktien andienen."
+   ],
+   "sicherheit": "hoch",
+   "modell": "gemini-3.8-flash",
+   "tokens": 88858
+  },
+  {
    "id": "9cQtFyxW9NA",
    "titel": "Gold im Minus: Verkaufen startet die Jahresfrist neu",
    "datum": "2026-12-29",
@@ -2874,7 +2950,8 @@
   "wuKjTFVxwf0",
   "8c0Uf516vqs",
   "IooYW6moQBQ",
-  "9cQtFyxW9NA"
+  "9cQtFyxW9NA",
+  "znYvyzW5qkw"
  ],
  "quelle": "Eichhorn Coaching (YouTube-Podcast). Eigene Auswertung in eigenen Worten, kein Transkript, keine Anlageberatung.",
  "bereiche": [
@@ -2891,5 +2968,5 @@
   "Steuern & Broker",
   "Sonstiges"
  ],
- "stand": "2026-12-29T13:50Z"
+ "stand": "2027-01-02T12:43Z"
 }
