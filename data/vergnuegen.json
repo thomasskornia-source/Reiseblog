@@ -1893,6 +1893,66 @@
   "thema": "ARD Mediathek"
  },
  {
+  "id": "tv-5e9f26d133",
+  "rubrik": "tv",
+  "titel": "Ein starkes Team - Der König vom Prenzlauer Berg",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2027-01-02",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-f3da6ef076",
+  "rubrik": "tv",
+  "titel": "Erzgebirgskrimi - Wintermord",
+  "ort": "ZDF",
+  "adresse": "",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "21:45",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Krimi-Thriller mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Film"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.zdf.de/",
+  "stand": "2027-01-02",
+  "thema": "ZDF"
+ },
+ {
+  "id": "tv-d82ea9364c",
+  "rubrik": "tv",
+  "titel": "Klein gegen Groß - Das unglaubliche Duell",
+  "ort": "Das Erste",
+  "adresse": "",
+  "datum": "2027-01-02",
+  "datum_bis": "",
+  "zeit": "20:15",
+  "preis": "",
+  "dauer": "",
+  "kurz": "Spielshow mit einer Sendedauer von 3 Stunden und 15 Minuten. Programm kann sich ändern.",
+  "tags": [
+   "Show"
+  ],
+  "quelle": "tv-programmheute.de",
+  "url": "https://www.daserste.de/",
+  "stand": "2027-01-02",
+  "thema": "Das Erste"
+ },
+ {
   "id": "tv-43ed933435",
   "rubrik": "tv",
   "titel": "Küchen der Welt",
@@ -1913,26 +1973,6 @@
   "thema": "ARTE"
  },
  {
-  "id": "tv-2f47658468",
-  "rubrik": "tv",
-  "titel": "Yellowstone - Park der Extreme",
-  "ort": "ARTE",
-  "adresse": "",
-  "datum": "2027-01-02",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Naturdokumentation über den Yellowstone-Nationalpark. Programm kann sich ändern.",
-  "tags": [
-   "Doku"
-  ],
-  "quelle": "hoerzu.de",
-  "url": "https://www.arte.tv/de/",
-  "stand": "2027-01-02",
-  "thema": "ARTE"
- },
- {
   "id": "tv-4fdcd45823",
   "rubrik": "tv",
   "titel": "Lotto am Samstag",
@@ -1944,26 +1984,6 @@
   "preis": "",
   "dauer": "",
   "kurz": "Ziehung der Lottozahlen am Samstagabend. Programm kann sich ändern.",
-  "tags": [
-   "Show"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.daserste.de/",
-  "stand": "2027-01-02",
-  "thema": "Das Erste"
- },
- {
-  "id": "tv-d82ea9364c",
-  "rubrik": "tv",
-  "titel": "Klein gegen Groß - Das unglaubliche Duell",
-  "ort": "Das Erste",
-  "adresse": "",
-  "datum": "2027-01-02",
-  "datum_bis": "",
-  "zeit": "20:15",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Spielshow mit einer Sendedauer von 3 Stunden und 15 Minuten. Programm kann sich ändern.",
   "tags": [
    "Show"
   ],
@@ -2013,43 +2033,23 @@
   "thema": "NDR"
  },
  {
-  "id": "tv-5e9f26d133",
+  "id": "tv-2f47658468",
   "rubrik": "tv",
-  "titel": "Ein starkes Team - Der König vom Prenzlauer Berg",
-  "ort": "ZDF",
+  "titel": "Yellowstone - Park der Extreme",
+  "ort": "ARTE",
   "adresse": "",
   "datum": "2027-01-02",
   "datum_bis": "",
   "zeit": "20:15",
   "preis": "",
   "dauer": "",
-  "kurz": "Krimi mit einer Laufzeit von 1 Stunde und 30 Minuten. Programm kann sich ändern.",
+  "kurz": "Naturdokumentation über den Yellowstone-Nationalpark. Programm kann sich ändern.",
   "tags": [
-   "Film"
+   "Doku"
   ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
+  "quelle": "hoerzu.de",
+  "url": "https://www.arte.tv/de/",
   "stand": "2027-01-02",
-  "thema": "ZDF"
- },
- {
-  "id": "tv-f3da6ef076",
-  "rubrik": "tv",
-  "titel": "Erzgebirgskrimi - Wintermord",
-  "ort": "ZDF",
-  "adresse": "",
-  "datum": "2027-01-02",
-  "datum_bis": "",
-  "zeit": "21:45",
-  "preis": "",
-  "dauer": "",
-  "kurz": "Krimi-Thriller mit einer Sendedauer von 90 Minuten. Programm kann sich ändern.",
-  "tags": [
-   "Film"
-  ],
-  "quelle": "tv-programmheute.de",
-  "url": "https://www.zdf.de/",
-  "stand": "2027-01-02",
-  "thema": "ZDF"
+  "thema": "ARTE"
  }
 ]
